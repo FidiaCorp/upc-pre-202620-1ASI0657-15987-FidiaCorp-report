@@ -56,3 +56,22 @@ La implementación incorpora cinco microservicios, gateway, outbox/inbox y las c
 - [Estructura Maven del backend](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9/pom.xml).
 - [Recorridos del Sprint 4](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/blob/e8fbd7566711090ff63168c521125ed6baec68bf/tests/e2e/sprint4-acceptance.spec.js).
 - [Instrumentos y registros de calidad](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9/experiments/README.md).
+
+## Revisión documental del 29 de noviembre
+
+Las doce tareas solicitadas se completan como cambios del repositorio. Done documental no significa que se hayan ejecutado los despliegues, las entrevistas o las pruebas técnicas abiertas del tablero.
+
+| ID | Tarea | Estado | Rama de trabajo | Evidencia |
+| --- | --- | --- | --- | --- |
+| DOC-01 | Completar el Kanban en Markdown | Done documental | feature/report-kanban | [Resultado](KANBAN.md); [Integración 5603561](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/5603561). |
+| DOC-02 | Consolidar la trazabilidad del backlog | Done documental | feature/report-traceability | [Resultado](TRAZABILIDAD.md); [Integración 8386e11](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/8386e11). |
+| DOC-03 | Corregir las afirmaciones de cierre | Done documental | feature/report-acceptance-review | [Resultado](../../README.md#34-product-backlog); [Integración a0d66b2](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/a0d66b2). |
+| DOC-04 | Precisar los resultados de calidad | Done documental | feature/report-quality-evidence | [Resultado](CALIDAD.md); [Integración 7739157](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/7739157). |
+| DOC-05 | Actualizar la documentación de GitFlow | Done documental | feature/report-scm-update | [Resultado](SCM.md); [Integración 0cf8138](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/0cf8138). |
+| DOC-06 | Consolidar las evidencias de colaboración | Done documental | feature/report-collaboration | [Resultado](COLABORACION.md); [Integración c9b3e33](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/c9b3e33). |
+| DOC-07 | Depurar los apartados históricos | Done documental | feature/report-sprint-history | [Resultado](../../README.md#53-microservices-implementation); [Integración f7ac9b1](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/f7ac9b1). |
+| DOC-08 | Revisar arquitectura frente a implementación | Done documental | feature/report-architecture-review | [Resultado](ARQUITECTURA.md); [Integración 47e2d70](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/47e2d70). |
+| DOC-09 | Ordenar la evidencia de investigación | Done documental | feature/report-research-review | [Resultado](INVESTIGACION.md); [Integración fa7b610](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/fa7b610). |
+| DOC-10 | Revisar enlaces y referencias | Done documental | feature/report-links-review | [Resultado](ENLACES.md); [Integración dcb434c](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/dcb434c). |
+| DOC-11 | Revisar conclusiones y roadmap | Done documental | feature/report-conclusions | [Resultado](../../README.md#conclusiones); [Integración 29d4edd](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/29d4edd). |
+| DOC-12 | Realizar la revisión editorial final | Done documental | feature/report-editorial-review | [Resultado](../../README.md#registro-de-versiones-del-informe); [Historial de integración](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commits/develop/). |
