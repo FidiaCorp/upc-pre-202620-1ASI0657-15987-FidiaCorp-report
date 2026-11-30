@@ -3052,23 +3052,15 @@ Sitios oficiales de las herramientas: Java/OpenJDK (https://openjdk.org), Apache
 
 ### 5.2.2. Source Code Management
 
-| **Entregable** | **Repositorio** | **Rama y revisión observadas** |
+La gestión de configuración utiliza Git y GitHub con ramas main, develop y feature/<alcance>. Las convenciones GitFlow, Semantic Versioning y Conventional Commits se documentan en el [registro SCM del TF1](Resources/revision-tf1/SCM.md).
+
+| Repositorio | Revisión de referencia | Alcance acreditado |
 | --- | --- | --- |
-| Informe | [FidiaCorp-report](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report) | Base main en ca499d3; develop local sincronizado con esa revisión antes de completar este documento. |
-| Backend | [FidiaCorp-backend](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend) | Corte TP1: main, revisión 90e52b6. Cierre TF1: feature/tf1-jgs, de 15386d3 a 706fbff (cabeza publicada). |
-| Frontend | [FidiaCorp-FrontEnd](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd) | Corte TP1: develop, revisión c446221. Cierre TF1: feature/tf1-jgs, de d7c69e3 a e8fbd75 (cabeza publicada). |
+| Informe | bacd2b8 y mejoras documentales posteriores en develop | Importación del Word y revisión documental publicadas mediante features. |
+| Backend | 706fbff en feature/tf1-jgs | Código TF1 inspeccionado; su integración en main no está acreditada. |
+| Frontend | e8fbd75 en feature/tf1-jgs | Código TF1 inspeccionado; su integración en main no está acreditada. |
 
-Se adopta la convención main para versiones integradas, develop para integración del trabajo, feature/\<funcionalidad\> para cambios acotados, release/\<versión\> para estabilizar una entrega antes de integrarla en main y hotfix/\<incidencia\> para correcciones urgentes que parten de main y se integran de vuelta en main y develop (modelo GitFlow; Driessen, 2010). Las ramas existentes no acreditan por sí solas un proceso completo de revisión: la aprobación de pull requests, protección de ramas y ejecución de controles automáticos requiere evidencia adicional. Las versiones liberadas en las ramas release/\* y sus etiquetas Git siguen la especificación Semantic Versioning 2.0.0 (vMAJOR.MINOR.PATCH, por ejemplo v1.0.0 para el núcleo monolítico inicial y v2.0.0 para la arquitectura de cinco microservicios del TF1; Preston-Werner, s.f.).
-
-Los cambios se agrupan por responsabilidad, se revisan mediante el diff y se acompañan de una descripción de su verificación. Los mensajes de commit deben identificar el alcance, por ejemplo feat, fix, refactor o docs, sin atribuir a un cambio funcionalidades ajenas. Los lockfiles y archivos de construcción se conservan para reproducibilidad. El informe permite versionar README.md, .gitignore y Resources/, excluyendo archivos locales de IDE y del sistema.
-
-**Sincronización de este avance.** Se consultó el remoto del informe y se comprobó que origin/develop era antecesor de origin/main. El avance rápido llevó develop local de 79d5f0a a ca499d3, sin crear un commit de merge. Los cambios documentales posteriores quedan pendientes del commit y publicación del equipo; esto no significa que origin/develop ya haya sido actualizado.
-
-**Actualización al cierre del Sprint 4 (TF1)**
-
-Las historias del Sprint 3 se integraron el 15 de noviembre en develop con merge --no-ff desde las ramas feature del equipo (develop en 4b76c06 en el backend y en 5b93bc9 en el frontend). El trabajo posterior (estabilización del Sprint 3, Sprint 4, experimentos e IaC) se consolidó el 27 de noviembre en la rama feature/tf1-jgs, con un commit por repositorio sobre develop: 15386d3 en el backend y d7c69e3 en el frontend. Sobre ellos se registraron commits atómicos en Conventional Commits: ec9e82c, a834be5, 6038d4f, 2f2a458, 5041b9f, 0a7ca8f, 705f96b, de23dbf y 706fbff en el backend, y 9c95ed5 y e8fbd75 en el frontend. Las ramas intermedias feature/stage1-\* y feature/stage2-\* ya no existen; sus identificadores se sustituyeron en este informe por los de feature/tf1-jgs.
-
-Repositorios del proyecto: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report, https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend y https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd.
+La publicación e integración del informe no libera el producto. No se atribuyen aprobaciones de PR, releases ni etiquetas que no consten en las referencias verificadas. Las revisiones del código utilizadas como evidencia se enlazan mediante identificadores de commit para evitar que un cambio de rama altere la fuente del informe.
 
 ### 5.2.3. Source Code Style Guide & Conventions
 
@@ -3677,7 +3669,7 @@ El tablero siguiente representa el estado documental del corte del 30 de octubre
 
 El Sprint 3 corresponde al Avance 4 (TB4). Completa las historias de suscripción y pago, legitimidad registral, exportación XLSX, asistente hipotecario y mensajería, y corrige las brechas de autorización detectadas en la revisión del Avance 3. La arquitectura sigue siendo el backend Spring Boot hexagonal y la aplicación Vue; la descomposición en microservicios se realiza en el Sprint 4.
 
-El corte técnico se realiza el 24 de noviembre de 2026. Las historias del sprint se integraron el 15 de noviembre en develop desde las ramas feature del equipo (4b76c06 en el backend y 5b93bc9 en el frontend). La estabilización del 24 de noviembre se consolidó el 27 de noviembre, junto con el Sprint 4, en un único commit por repositorio en la rama feature/tf1-jgs: 15386d3 (backend) y d7c69e3 (frontend).
+El corte técnico se realiza el 24 de noviembre de 2026. Las historias del sprint se integraron el 15 de noviembre en develop desde las ramas feature del equipo (4b76c06 en el backend y 5b93bc9 en el frontend). La estabilización del 24 de noviembre se consolidó el 28 de noviembre, junto con el Sprint 4, en un único commit por repositorio en la rama feature/tf1-jgs: 15386d3 (backend) y d7c69e3 (frontend).
 
 | **Repositorio** | **Rama y revisión** | **Base del contraste** |
 | --- | --- | --- |
@@ -3809,7 +3801,7 @@ El tablero siguiente representa el estado documental del corte del 24 de noviemb
 
 El Sprint 4 corresponde al Trabajo Final (TF1). Transforma el backend en cinco microservicios desplegables por separado, agrega el API Gateway, la mensajería con RabbitMQ y la tolerancia a fallos con Resilience4j, incorpora las capacidades US19–US22 y contrasta los cuatro escenarios de calidad con alcance parcial. La evidencia no cierra el escenario 2 de US20 ni todas las medidas de calidad.
 
-El corte técnico se realiza el 25 de noviembre de 2026. El 27 de noviembre el trabajo se consolidó en la rama feature/tf1-jgs y se volvió a verificar con mvn clean verify en los siete módulos, las pruebas unitarias del frontend y los 15 recorridos E2E contra el stack Docker.
+El corte técnico se realiza el 25 de noviembre de 2026. El 28 de noviembre el trabajo se consolidó en la rama feature/tf1-jgs y se volvió a verificar con mvn clean verify en los siete módulos, las pruebas unitarias del frontend y los 15 recorridos E2E contra el stack Docker.
 
 | **Repositorio** | **Rama y revisión** | **Base del contraste** |
 | --- | --- | --- |
@@ -3892,7 +3884,7 @@ Repositorio de pruebas: las suites viven junto al código en FidiaCorp-backend (
 | FidiaCorp-FrontEnd | feature/tf1-jgs | 9c95ed5 | feat(deploy): configuración de Azure Static Web Apps | Incluye tests/staticwebapp-config.test.js: fallback SPA, exclusiones de assets, imágenes y /api, cabeceras de seguridad y caché. | 27/11/2026 |
 | FidiaCorp-FrontEnd | feature/tf1-jgs | e8fbd75 | feat(simulations): indicador de origen de las tasas de referencia (EN VIVO / RESPALDO SBS) | Incluye tests/bank-rates-status.test.js: estado EN VIVO, RESPALDO SBS (fallbackActive o FALLBACK\_CACHED), respuesta vacía o inválida y error de red silencioso. | 27/11/2026 |
 
-Resultado del Quality Gate 2 (25/11/2026, Figura 5.26): mvn clean verify aprobó los siete módulos con 298 pruebas, sin fallos ni errores; el frontend aprobó 56 pruebas unitarias y 15 recorridos Playwright en Chrome contra http://localhost:8080/api/v1. Tras los commits del 27/11/2026 la misma verificación suma 301 pruebas backend y 68 unitarias del frontend, con los 15 recorridos E2E aprobados.
+Resultado del Quality Gate 2 (25/11/2026, Figura 5.26): mvn clean verify aprobó los siete módulos con 298 pruebas, sin fallos ni errores; el frontend aprobó 56 pruebas unitarias y 15 recorridos Playwright en Chrome contra http://localhost:8080/api/v1. Tras los commits del 28/11/2026 la misma verificación suma 301 pruebas backend y 68 unitarias del frontend, con los 15 recorridos E2E aprobados.
 
 Nota: Las figuras 5.26, 5.29, 5.33, 5.34, 5.35, 5.36 y 5.39 presentan la salida textual exacta de los registros generados durante el Quality Gate 2 y de los experimentos de experiments/ en el repositorio del backend, formateada para facilitar su lectura en el informe.
 
