@@ -33,7 +33,7 @@ Una captura histórica con tarjetas en Done no prueba la aceptación de la histo
 | EXT-VIDEO | Sprint Reviews y About-the-Team | To-do | Grabación y publicación | No hay enlaces de video acreditados para esas revisiones. |
 | EXT-PERF | Performance Reports TB4 y TF1 | To-do | Evaluación y aprobación del equipo | [Anexo C](../../README.md#anexo-c--individual-member-performance-report). |
 | EXT-ACCEPT | Aceptación del incremento por el equipo | To-do | Revisión por criterio | Código y pruebas no sustituyen una decisión de aceptación registrada. |
-| EXT-BOARD | Tablero de CrediCasa en Trello | Done documental | Enlace directo en Trello | 18 tarjetas del Sprint 4 verificadas el 29/11/2026. La captura del cierre original sigue sin verificarse. [Tablero de Trello](https://trello.com/b/fG7FzBvK/kanban-fidiacorp) · [Evidencias del Sprint 4](../../README.md#5348-kanban-board) |
+| EXT-BOARD | Tablero de CrediCasa en Trello | Done documental | Enlace directo en Trello | 18 tarjetas del Sprint 4 verificadas el 29/11/2026. Se incorporaron dos capturas del estado al 30/11/2026. La captura del cierre original sigue sin verificarse. [Tablero de Trello](https://trello.com/b/fG7FzBvK/kanban-fidiacorp) · [Evidencias del Sprint 4](../../README.md#5348-kanban-board) |
 
 No hay ejecución en curso acreditada para las actividades To-do de este corte.
 

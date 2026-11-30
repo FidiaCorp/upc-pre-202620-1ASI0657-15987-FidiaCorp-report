@@ -4124,7 +4124,15 @@ La revisión del TF1 conserva el estado documental del 25 de noviembre, reconcil
 | Testing done 🎉 | 3 | [S4-T08](https://trello.com/c/J9vTyjG5), [S4-T09](https://trello.com/c/OfM8vt08), [TF1-QG2](https://trello.com/c/R8Ydnhwp) |
 | Done 🎉 | 1 | [DOC-01](https://trello.com/c/rH3v4vrG) |
 
-Las tarjetas documentan el seguimiento cargado en la fecha indicada. La captura contemporánea al cierre original del Sprint 4 sigue sin verificarse.
+Las capturas del 30/11/2026 muestran el estado del Sprint 4 en Trello durante la revisión del TF1. La captura del cierre original sigue sin verificarse.
+
+![Vista general de Kanban FidiaCorp con las columnas y tarjetas del Sprint 4](Resources/revision-tf1/trello-sprint4-tablero.jpg)
+
+*Vista general del tablero de Trello al 30/11/2026.*
+
+![Detalle de la tarjeta TF1-QG2 en Trello](Resources/revision-tf1/trello-sprint4-quality-gate-2.jpg)
+
+*Tarjeta de verificación del Quality Gate 2 al 30/11/2026.*
 
 ## 5.4. Microservices Deployment
 
