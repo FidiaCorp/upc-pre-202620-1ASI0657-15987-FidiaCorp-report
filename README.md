@@ -1629,6 +1629,8 @@ La identidad y la autorización son dependencias transversales de estas historia
 
 ### 4.2.3. Quality Attribute Scenarios
 
+El [contraste de calidad y sus fuentes](Resources/revision-tf1/CALIDAD.md) fija el alcance de cada veredicto. Los cuatro escenarios conservan condiciones sin demostrar; aprobar un experimento parcial no equivale a cumplir íntegramente el escenario.
+
 Los escenarios siguientes incluyen las seis partes estándar y definen medidas verificables.
 
 #### QA-01. Rendimiento del cálculo financiero
@@ -3912,6 +3914,8 @@ Nota: Las figuras 5.26, 5.29, 5.33, 5.34, 5.35, 5.36 y 5.39 presentan la salida 
 
 #### 5.3.4.4. Execution Evidence for Sprint Review
 
+La [revisión de los registros de calidad](Resources/revision-tf1/CALIDAD.md) distingue métricas de la fase sostenida, límites de auditoría y condiciones aún sin demostrar. Durante la revisión documental no se repitieron los experimentos.
+
 La aplicación se ejecutó sobre el stack de diez contenedores. Las capturas muestran el simulador con selector TEA/TNA, el detalle de una oferta DEMO y las colas de RabbitMQ usadas por las notificaciones.
 
 ![Figura 5.30. Simulador con selector de tipo de tasa TEA/TNA (US19).](Resources/tf1/word-4a1ad3fd6d03.png)
@@ -3932,10 +3936,10 @@ Los experimentos se ejecutaron el 25 de noviembre de 2026 sobre el stack local (
 
 | **Experimento** | **Estímulo** | **Resultado medido** | **Veredicto** |
 | --- | --- | --- | --- |
-| QA-01 Rendimiento y exactitud (k6) | Calentamiento de 5 iteraciones/s por 15 s y carga sostenida de 20 iteraciones/s por 60 s; simulaciones de 360 cuotas con gracia total, balón y seguros vía gateway. | 1277 simulaciones; 5108/5108 checks; 0.00 % de errores. Fase sostenida (1201 solicitudes): P50 114.26 ms, P95 155.88 ms (umbral 350 ms), máximo 491.70 ms (umbral 800 ms). Saldo final 0.00 en todas. | Cumple en laboratorio (60 s vía gateway; corrida de 15 min sobre 2 vCPU/4 GiB pendiente en Azure) |
-| QA-02 Disponibilidad (caos) | docker stop de external-bank-mock y, en una segunda parte, de communication-notification-service. | Circuito CLOSED → OPEN con 60 % de fallos; fallback FALLBACK\_CACHED con P95 de 5.3 ms; simulación 201 en 76.8 ms durante la caída; recuperación OPEN → HALF\_OPEN → CLOSED. Oferta emitida con MS-5 detenido (201, 125 ms) y exactamente una notificación entregada al reiniciarlo. 8/8 comprobaciones. | Cumple en su parte estructural (caída sostenida de 10 min pendiente) |
-| QA-03 Seguridad (Newman) | 20 vectores adversariales: BOLA/IDOR, BFLA, JWT inválido o revocado, API interna y path traversal. | 20/20 solicitudes y 21/21 aserciones aprobadas; tiempo total 721 ms (promedio 19.4 ms); sin fugas de datos ni trazas de pila. | Cumple 20/20 (evento de auditoría por rechazo parcial) |
-| QA-04 Modificabilidad (ArchUnit) | Inyección de una dependencia ilegal del dominio hacia application.dto en FrenchAmortizationEngine. | Línea base 35/35 reglas; la mutación hizo fallar la regla en 2.34 s (2 violaciones) y el build terminó en FAILURE (11.45 s); tras restaurar, 7/7 reglas aprobadas. | Cumple en lo estructural (plazo regulatorio no medido; RuleSets en Roadmap) |
+| QA-01 Rendimiento y exactitud (k6) | Calentamiento de 5 iteraciones/s por 15 s y carga sostenida de 20 iteraciones/s por 60 s; simulaciones de 360 cuotas con gracia total, balón y seguros vía gateway. | 1277 simulaciones; 5108/5108 checks; 0.00 % de errores. Fase sostenida (1201 solicitudes): P50 114.27 ms, P95 155.88 ms (umbral 350 ms), máximo 491.71 ms; el resumen no exporta p99 numérico. Saldo final 0.00 en todas. | Umbrales aprobados en laboratorio durante 60 s; escenario completo no acreditado. |
+| QA-02 Disponibilidad (caos) | docker stop de external-bank-mock y, en una segunda parte, de communication-notification-service. | Circuito CLOSED → OPEN con 60 % de fallos; fallback FALLBACK\_CACHED con P95 de 5.3 ms; simulación 201 en 76.8 ms durante la caída; recuperación OPEN → HALF\_OPEN → CLOSED. Oferta emitida con MS-5 detenido (201, 125 ms) y exactamente una notificación entregada al reiniciarlo. 8/8 comprobaciones. | Degradación y recuperación comprobadas; caída de 10 min no acreditada. |
+| QA-03 Seguridad (Newman) | 20 vectores adversariales: BOLA/IDOR, BFLA, JWT inválido o revocado, API interna y path traversal. | 20/20 solicitudes y 21/21 aserciones aprobadas; tiempo total 721 ms (promedio 19.4 ms); sin fugas de datos ni trazas de pila. | 20 vectores aprobados; auditoría por cada rechazo no acreditada. |
+| QA-04 Modificabilidad (ArchUnit) | Inyección de una dependencia ilegal del dominio hacia application.dto en FrenchAmortizationEngine. | Línea base 35/35 reglas; la mutación hizo fallar la regla en 2.34 s (2 violaciones) y el build terminó en FAILURE (11.45 s); tras restaurar, 7/7 reglas aprobadas. | Restricción estructural comprobada; cambio regulatorio y plazo no medidos. |
 
 ![Figura 5.33. Resultado del experimento QA-01 con k6.](Resources/tf1/word-afbfe7133f8d.png)
 
@@ -4164,7 +4168,7 @@ CrediCasa presenta implementaciones y pruebas asociadas a las 22 historias del b
 
 La descomposición en cinco microservicios con bases aisladas, API Gateway y librería compartida materializó los bounded contexts del capítulo IV. ArchUnit (35/35 reglas) y 301 pruebas automatizadas, con cobertura de líneas entre 91.73 % y 100 % por módulo, sostienen esa estructura en cada build.
 
-Los cuatro escenarios de calidad se contrastaron empíricamente en laboratorio: QA-01 obtuvo un P95 de 155.88 ms frente a un umbral de 350 ms y QA-03 bloqueó los 20 vectores adversariales, por lo que ambos cumplen sus umbrales operativos; QA-02 mostró la apertura y recuperación del circuito y la entrega diferida sin pérdida, y QA-04 detuvo una dependencia ilegal en el dominio, de modo que ambos se verificaron en su parte estructural. Quedan como riesgo residual la corrida de 15 minutos y la caída sostenida de 10 minutos en Azure, así como el plazo de un cambio regulatorio.
+Los registros de calidad respaldan resultados acotados: QA-01 obtuvo p95 de 155.88 ms en 60 segundos de carga local; QA-02 mostró fallback y recuperación; QA-03 aprobó los 20 vectores y 21 aserciones; QA-04 bloqueó una dependencia ilegal. Ninguno acredita íntegramente todas las condiciones de su escenario: faltan duración y recursos de referencia, caída sostenida, auditoría por cada rechazo y medición del cambio regulatorio, respectivamente. El contraste de calidad identifica las fuentes y los límites de cada resultado.
 
 Los Sprints 3 y 4 confirmaron que revisar seguridad y contratos durante el desarrollo es más barato que corregir al final: las brechas BOLA/IDOR y los desajustes entre frontend y backend se detectaron y cerraron con pruebas.
 
