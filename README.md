@@ -3392,13 +3392,15 @@ Los contratos, pruebas y correcciones descritos en este sprint permiten revisar 
 
 #### 5.3.1.8. Kanban Board
 
-El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-1) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
+La captura histórica versionada muestra 2 tarjetas en To-do, 3 en In-Process, 10 en To-Review y 7 en Done. La imagen permite comprobar esos recuentos. Su correspondencia con el tablero privado, el estado histórico de las tarjetas en Trello y la aceptación por historia quedan sin confirmar. [Registro documental del Sprint 1](Resources/revision-tf1/KANBAN.md#sprint-1)
 
-Se conserva la captura aportada del tablero del Sprint 1 como registro de seguimiento. Sus estados visibles deben contrastarse con las tareas y evidencias de aceptación. El tablero del capítulo IV pertenece al diseño arquitectónico y no sustituye este seguimiento de implementación. La publicación del enlace operativo y la revisión de responsables siguen sujetas a confirmación del equipo.
+![Captura histórica del tablero del Sprint 1 con 22 tarjetas en cuatro columnas](Resources/tf1/word-2b15e99855b8.png)
 
-Captura aportada del tablero de Sprint 1: dos tareas en To-do, tres en In-Process, diez en To-Review y siete en Done. Done identifica el estado de tarjetas en la imagen y no demuestra por sí solo la aceptación de una historia completa.
+**Seguimiento del Sprint 1 (TP1).** La tabla resume las tarjetas visibles de la captura por actividad.
 
-![Ilustración de CrediCasa](Resources/tf1/word-2b15e99855b8.png)
+| **To-do** | **In-Process** | **To-Review** | **Done en la captura** |
+| --- | --- | --- | --- |
+| S1-07 y S1-18: integración de la pasarela y envío, persistencia y recepción de mensajes. | S1-06, S1-08 y S1-19: selección del procesador, pruebas de pago e integración del chat en Vue. | S1-01, S1-03 a S1-05, S1-09, S1-10, S1-12, S1-16, S1-17 y S1-20: acceso, entorno de pagos, registro, búsqueda y mensajería. | S1-02, S1-11, S1-13 a S1-15, S1-T01 y S1-T02: formularios, catálogo, búsqueda y tareas de seguimiento y contratos. |
 
 ### 5.3.2. Sprint 2
 
@@ -3660,9 +3662,9 @@ Los contratos, pruebas y correcciones descritos en este sprint permiten revisar 
 
 #### 5.3.2.8. Kanban Board
 
-El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-2) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
+La revisión del Avance 3 conserva el estado documental del 30 de octubre. La tabla registra el arranque y la compilación web, la ejecución de las suites técnicas y la revisión pendiente de las capacidades implementadas. En Trello quedaron sin verificar tanto la captura histórica como los estados de las tarjetas del Sprint 2. [Registro documental del Sprint 2](Resources/revision-tf1/KANBAN.md#sprint-2)
 
-El tablero siguiente representa el estado documental del corte del 30 de octubre. Su función es organizar la revisión del Avance 3 con base en código y verificaciones reproducidas; no se presenta como captura de un tablero externo ni como historial de movimientos durante el sprint.
+**Seguimiento del Sprint 2 (Avance 3).** Las columnas sintetizan el corte del informe. Done técnico identifica tareas con evidencia de ejecución.
 
 | **To-do** | **In-Process** | **To-Review** | **Done técnico** |
 | --- | --- | --- | --- |
@@ -3794,9 +3796,9 @@ Los contratos, pruebas y correcciones descritos en este sprint permiten revisar 
 
 #### 5.3.3.8. Kanban Board
 
-El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-3) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
+La revisión del Avance 4 conserva el estado documental del 24 de noviembre. La tabla registra las tareas técnicas S3-T01 a S3-T06 y el Quality Gate 1 (5/5 pasos). En Trello quedaron sin verificar tanto la captura histórica como los estados de las tarjetas del Sprint 3. [Registro documental del Sprint 3](Resources/revision-tf1/KANBAN.md#sprint-3)
 
-El tablero siguiente representa el estado documental del corte del 24 de noviembre.
+**Seguimiento del Sprint 3 (TB4).** Las columnas sintetizan el corte del informe. Done técnico identifica tareas con evidencia de ejecución.
 
 | **To-do** | **In-Process** | **To-Review** | **Done técnico** |
 | --- | --- | --- | --- |
@@ -4104,13 +4106,31 @@ Los contratos, pruebas y correcciones descritos en este sprint permiten revisar 
 
 #### 5.3.4.8. Kanban Board
 
-El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-4) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
+La revisión del TF1 conserva el estado documental del 25 de noviembre, reconciliado con la revisión del 29 de noviembre. La tabla registra las tareas técnicas S4-T01 a S4-T09 y el Quality Gate 2 (7/7 pasos). El diagnóstico de US20 y la aceptación por historia siguen abiertos. El estado de las tarjetas de CrediCasa y la captura de cierre del Sprint 4 quedaron sin verificar en Trello. [Registro documental del Sprint 4](Resources/revision-tf1/KANBAN.md#sprint-4)
 
-Estado documental del corte del 25 de noviembre, reconciliado con la revisión del 29 de noviembre: hay evidencia técnica asociada a las 22 historias; el diagnóstico de US20 y la aceptación por historia permanecen abiertos en el registro de seguimiento documental.
+**Seguimiento del Sprint 4 (TF1).** Las columnas sintetizan el corte del informe. Done técnico identifica tareas con evidencia de ejecución.
 
 | **To-do** | **In-Process** | **To-Review** | **Done técnico** |
 | --- | --- | --- | --- |
 | Despliegue en Azure, push de develop y publicación del tablero externo. | Sin actividad en curso acreditada en el corte. | Aceptación organizativa de US19–US22. | S4-T01 a S4-T09; Quality Gate 2 aprobado (7/7 pasos). |
+
+**Consulta de Trello (29/11/2026, hora de Lima).** El tablero es privado y requiere acceso concedido en Trello. [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp)
+
+| Columna | Tarjetas visibles |
+| --- | ---: |
+| How to use this Board | 3 |
+| Backlog | 1 |
+| Committed backlog | 1 |
+| Dev | 1 |
+| Dev done 🎉 | 1 |
+| Code Review | 1 |
+| Code Review Done 🎉 | 0 |
+| Testing | 0 |
+| Testing done 🎉 | 0 |
+| Deployed - How did it go? 🎉 | 1 |
+| Done 🎉 | 2 |
+
+Las 11 tarjetas visibles corresponden a la plantilla Corrello. Entre ellas figuran la guía de inicio, un ejemplo de bloqueo en Dev y un ejemplo de despliegue en Done. Los tres adjuntos encontrados son ilustraciones de las tarjetas de guía. La consulta de tarjetas abiertas y archivadas no devolvió tareas de CrediCasa, y el historial consultado no devolvió movimientos que permitieran reconstruir los sprints. [Guía de inicio](https://trello.com/c/o2amStlA) · [Tarjeta de ejemplo en Dev](https://trello.com/c/hXK00IhY) · [Tarjeta de ejemplo en Done](https://trello.com/c/nLT0lFLQ)
 
 ## 5.4. Microservices Deployment
 
@@ -4192,7 +4212,7 @@ El cierre de la entrega y la evolución del producto tienen condiciones distinta
 | Investigación y artefactos | Cuatro sesiones restantes, fichas completas y evidencia de las herramientas requeridas. | EXT-INT y EXT-UX. |
 | Evidencias audiovisuales | Sprint Reviews y About-the-Team publicados con resumen y tiempos reales. | EXT-VIDEO. |
 | Participación y aceptación | Performance Reports respaldados y decisiones de aceptación por historia. | EXT-PERF y EXT-ACCEPT. |
-| Gestión externa y liberación | Enlace y captura del tablero de Trello; revisión e integración del código TF1 y release cuando corresponda. | EXT-BOARD y registro SCM. |
+| Gestión externa y liberación | Evidencia histórica del tablero por sprint; revisión e integración del código TF1 y release cuando corresponda. | EXT-BOARD y registro SCM. |
 
 El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md) mantiene el estado de esas actividades. Los cambios documentales no ejecutan un despliegue, no sustituyen entrevistas y no crean decisiones humanas de aceptación.
 
@@ -5045,5 +5065,6 @@ La [verificación de enlaces](Resources/revision-tf1/ENLACES.md) registra destin
 | Entrevista INM-01 (YouTube) | [https://youtu.be/THMsHq\_-tks](https://youtu.be/THMsHq_-tks) |
 | Código TF1 del Backend | [Revisión 706fbff](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9) |
 | Código TF1 del Frontend | [Revisión e8fbd75](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/e8fbd7566711090ff63168c521125ed6baec68bf) |
+| Trello | [Kanban FidiaCorp (acceso privado)](https://trello.com/b/fG7FzBvK/kanban-fidiacorp) |
 | Seguimiento documental | [Registro de la revisión TF1](Resources/revision-tf1/KANBAN.md) |
 | Trazabilidad por criterio | [Historias, escenarios y evidencias](Resources/revision-tf1/TRAZABILIDAD.md) |
