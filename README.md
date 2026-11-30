@@ -1196,6 +1196,8 @@ Estado técnico del TF1: existen implementaciones y escenarios asociados a US01�
 
 # Capítulo IV: Product Architecture Design
 
+La [matriz de reconciliación arquitectónica](Resources/revision-tf1/ARQUITECTURA.md) contrasta las figuras y ADR con las revisiones TF1 del código. Distingue diseño objetivo, implementación local e infraestructura cloud definida como código.
+
 ## 4.1 Design Concepts, ViewPoints & ER Diagrams
 
 La arquitectura propuesta utiliza microservicios delimitados mediante Domain-Driven Design (Newman, 2021; Richardson, 2018). Cada servicio posee sus reglas de negocio, contratos de integración y almacenamiento. Dentro de los servicios se aplica Clean Architecture para separar el dominio de los mecanismos de comunicación, persistencia y despliegue.
@@ -1266,7 +1268,7 @@ Las dependencias del código apuntan hacia el dominio. En particular, el núcleo
 
 REST se utiliza cuando el solicitante necesita una respuesta inmediata: consultar una propiedad, ejecutar una simulación o recuperar una cotización.
 
-La comunicación Event-Driven con RabbitMQ se utiliza para acciones desacopladas: notificar la emisión de una propuesta, generar documentos y propagar cambios de estado.
+En el diseño, Event-Driven con RabbitMQ desacopla notificaciones, generación de documentos y propagación de estados. En el TF1 se implementó outbox/inbox para los avisos de ofertas y versiones; la exportación de documentos permanece síncrona (ADR-003).
 
 | **Operación** | **Mecanismo** | **Justificación** |
 | --- | --- | --- |
@@ -1488,7 +1490,7 @@ Las versiones emitidas no se actualizan. Una modificación origina una nueva ver
 
 **Modelo implementado: una base de datos por microservicio**
 
-En la versión 2.0 cada microservicio administra su propia base PostgreSQL 16 con un usuario y migraciones Flyway independientes. Las referencias entre contextos se guardan como UUID lógicos y se validan por la API interna; no existen claves foráneas entre bases (PA-05, ADR-001).
+En el stack local de la versión 2.0 cada microservicio administra su propia base PostgreSQL 16 con un usuario y migraciones Flyway independientes, dentro de una misma instancia. La plantilla Azure utiliza un administrador compartido para las cinco bases; no reproduce ese aislamiento de usuarios. Las referencias entre contextos se guardan como UUID lógicos y se validan por la API interna; no existen claves foráneas entre bases (PA-05, ADR-001).
 
 ![Ilustración de CrediCasa](Resources/tf1/word-d92c77ed6652.png)
 
