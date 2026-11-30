@@ -1,173 +1,244 @@
-<div align="center">
-
-  <img src="Resources/UPC_logo.png" alt="Logo-UPC" width="150">
+![Logo UPC](Resources/UPC_logo.png)
 
 **Universidad Peruana de Ciencias Aplicadas**
 
 **Ingeniería de Software**
 
-**1ASI0657 | Fundamentos de Arquitectura de Software**<br>
+**1ASI0657 Fundamentos de Arquitectura de Software**
+
 **202620**
 
 **NRC: 15987**
 
-
 **Profesor: Wilder Aurelio Vega Calero**
 
-## Trabajo Final
+**Coordinador del curso: Jorge Luis Delgado Vite**
 
-**Nombre del producto: CrediCasa**
+# Trabajo Final
+
+**Nombre del Producto** : **CrediCasa**
+
+**Nombre del Startup** : **FidiaCorp**
 
 **Integrantes:**
 
-| Código | Apellidos y nombres |
-|---|---|
-| u202312912 | Jonseck Choque, Oliver |
-| u20251c350 | Godoy Santillan, Jesus Andres |
-| u202219266 | Pumahualcca Garcia, Diego Rodrigo |
-| u202224130 | Ramos Hinostroza, Diego Antonio |
-| u202310349 | Rubio Ortiz, Luis Sebastián |
+| Alumno | Código |
+| --- | --- |
+| Jonseck Choque, Oliver | u202312912 |
+| Godoy Santillan, Jesus Andres | u20251c350 |
+| Pumahualcca Garcia, Diego Rodrigo | u202219266 |
+| Ramos Hinostroza, Diego Antonio | u202224130 |
+| Rubio Ortiz, Luis Sebastián | u202310349 |
 
-<div align="justify">
-
-
-<div style="page-break-after: always;"></div>
+**Noviembre 2026**
 
 # Registro de Versiones del Informe
 
-| Versión | Fecha | Autor(es) | Descripción de modificación |
-|---|---|---|---|
-| 1.0 | 03/09/2026 | Diego Antonio Ramos Hinostroza | Creación del documento y estructura base |
-| 1.0.0.1 | 03/09/2026 | Luis Sebastián Rubio Ortiz | Modificación de nombre y agregado de código de estudiante |
-| 1.0.0.2 | 06/09/2026 | Diego Antonio Ramos Hinostroza | Se añadió todo el contenido del Capitulo I |
-| 1.0.0.3 | 17/09/2026 | Grupo FidiaCorp | Se completó las últimas mejoras con formato y capítulos pendientes AV1 |
-| 1.0.0.4 | 22/09/2026 | Grupo FidiaCorp | Se completo las ultimas mejoras con formato e capitulos pendientes AV2. |
-| 1.0.0.5 | 08/10/2026 | Grupo FidiaCorp | Se completo las ultimas mejoras con formato e capitulos pendientes TP1. |
-| 1.0.0.6 | 25/10/2026 | Grupo FidiaCorp | Incorporación de la planificación del Sprint 2: objetivo, alcance, dependencias, criterios de aceptación y backlog propuesto para el Avance 3. |
-| 1.0.0.7 | 02/11/2026 | Grupo FidiaCorp | Incorporación de evidencias de implementación del Sprint 2: backlogs oficiales de 8 columnas, desarrollo GitFlow, suites de testing (BDD Gherkin, JUnit 5, Playwright E2E), OpenAPI 3.0 (24 endpoints), despliegue de contenedores y migraciones Flyway V1-V7, collaboration insights y video About-The-Team. |
-| 1.0.0.8 | 15/11/2026 | Grupo FidiaCorp | Incorporación integral del Avance 4 (Sprint 3): 18 tareas técnicas en Sprint Backlog 3 (US06, US09, US12, US15, US17, US18), desarrollo GitFlow con hashes reales en backend y frontend, suites de testing BDD Cucumber (12/12) y pruebas unitarias/E2E frontend (42/42), OpenAPI 3.0 con 37 operaciones documentadas, despliegue con Flyway V8 y V9, reflexiones Student Outcome TB4 y tablero Kanban de cierre. |
-
-## **Project Report Collaboration Insights**
-
-El equipo organizó y distribuyó de forma colaborativa la investigación, el diseño arquitectónico y la redacción del informe técnico a través de reuniones de sincronización semanales y revisiones cruzadas de pull requests en GitHub:
-
-- **TB1 (17/09/2026):** El equipo definió la visión del producto FinTech/PropTech CrediCasa, distribuyendo la investigación y redacción de los Capítulos I, II y III. Se realizaron entrevistas a profundidad en ambos segmentos (compradores residenciales y promotoras inmobiliarias) y se estructuraron los User Personas, Empathy Mapping, User Journey, As-Is/To-Be Scenario Mapping y el Product Backlog inicial priorizado.
-- **TB2 (22/09/2026):** El equipo ejecutó el diseño arquitectónico bajo la metodología Attribute-Driven Design (ADD 3.0), estructurando 3 iteraciones formales (estructura global, motor financiero determinista y trazabilidad de cotizaciones). Se modelaron diagramas C4 (Contexto, Contenedores, Componentes), diagramas de secuencia UML, máquinas de estado y modelos de datos relacionales, compilando el código fuente Mermaid reproducible en el Anexo A.
-- **TP1 (08/10/2026):** Se inició la implementación del núcleo financiero determinista bajo Arquitectura Hexagonal en Spring Boot 3.3.4 (Java 21). Se construyó el motor de amortización francés (`FrenchAmortizationEngine`), resolviendo la liquidación del saldo a 0.00 exacto (AC-02), períodos de gracia, cuotas balón y métricas TCEA/TIR por bisección. Se automatizaron las primeras 9 pruebas (JUnit 5 y ArchUnit) y se preparó la base del frontend en Vue 3.
-- **TB3 / Avance 3 (02/11/2026):** Se implementaron 7 historias de usuario del Sprint 2 (US02, US03, US04, US08, US10, US11, US14), incorporando autenticación 2FA TOTP con cifrado AES-256-GCM, revocación persistente de JWT en logout, filtros combinados AND en el catálogo inmobiliario, centro de notificaciones con sondeo reactivo cada 5s y cronogramas de oferta persistidos. Se documentaron 24 endpoints OpenAPI 3.0 y se integraron 7 migraciones Flyway con PostgreSQL 16.
-- **TB4 / Avance 4 (15/11/2026):** El equipo ejecutó y documentó el incremento completo del Sprint 3 (US06, US09, US12, US15, US17, US18), consolidando la monetización SaaS con verificación de comprobantes bancarios, la interoperabilidad registral con SUNARP mediante certificados SHA-256, el motor nativo OpenXML para exportación de hojas de cálculo .xlsx, el motor heurístico determinista de recomendación hipotecaria alineado a la normativa prudencial de la SBS (ratio cuota/ingreso no mayor al 35%), y los controles de privacidad y bloqueo en mensajería privada con exportación de historiales en texto y JSON. Se expandió la API a 37 operaciones y se alcanzó una cobertura automatizada del 100% con 12 escenarios BDD Cucumber y 42 pruebas frontend.
-- **TB3 / Avance 3 (02/11/2026):** El equipo completó la implementación integral del Sprint 2: autenticación con persistencia de cuentas, gestión de perfil propio, segundo factor TOTP (RFC 6238 con cifrado AES-256-GCM), revocación persistente de tokens JWT al cerrar sesión, catálogo de inmuebles con filtros AND y borrado lógico autorizado, emisión de ofertas bancarias DEMO con notificaciones en tiempo real por sondeo (polling de 5 segundos), y generación idempotente de cronogramas. Se automatizaron suites de pruebas BDD Gherkin (`sprint2.feature`), 36 pruebas unitarias en Node.js, 6 recorridos de aceptación E2E con Playwright, y la documentación OpenAPI 3.0 de 24 endpoints.
-
-
-
-
-<div style="page-break-after: always;"></div>
+| **Versión** | **Fecha** | **Autor** | **Descripción de modificación** |
+| --- | --- | --- | --- |
+| 1.0 | 03/09/2026 | Grupo FidiaCorp | Creación del documento y estructura base |
+| 1.0.0.1 | 03/09/2026 | Grupo FidiaCorp | Modificación de nombre y agregado de código de estudiante |
+| 1.0.0.2 | 06/09/2026 | Grupo FidiaCorp | Se añadió todo el contenido del Capítulo I |
+| 1.0.0.3 | 17/09/2026 | Grupo FidiaCorp | Se completaron las últimas mejoras de formato y los capítulos pendientes del TB1. |
+| 1.0.0.4 | 22/09/2026 | Grupo FidiaCorp | Se completaron las últimas mejoras de formato y los capítulos pendientes del TB2. |
+| 1.0.0.5 | 08/10/2026 | Grupo FidiaCorp | Backlog con puntos propuestos; US19–US22 y equivalencias de drivers; tareas y horas de Sprint 1; ErrorResponse y diferencia 400/404. |
+| 1.0.0.6 | 08/10/2026 | Grupo FidiaCorp | Orden del backlog por valor; separación de prioridad y sprint; tablero local editable y propuesta de responsables; control de aceptación por historia. |
+| 1.0.0.7 | 30/10/2026 | Grupo FidiaCorp | Consolidación del Avance 3: Sprint 2 y ocho apartados; versiones develop, pruebas reproducidas, capturas de ejecución y pendientes de cierre. |
+| 1.0.0.8 | 24/11/2026 | Grupo FidiaCorp | Consolidación del Avance 4 (TB4 / Sprint 3): pasarelas sandbox US05/US06, verificación SUNARP con SHA-256 (US09), exportación XLSX (US12), asistente IA con BigDecimal (US15), mensajería con UUID (US16–US18), cierre de brechas OWASP BOLA/IDOR, errores RFC 7807 y Quality Gate 1 (158 pruebas, 97.60 % de líneas, 12/12 E2E). |
+| 2.0.0 | 25/11/2026 | Grupo FidiaCorp | Consolidación del Trabajo Final (TF1 / Sprint 4): descomposición en cinco microservicios Maven multi-módulo con credicasa-shared-kernel y api-gateway, RabbitMQ Outbox/Inbox, Resilience4j, US19–US22 (298 pruebas, 10/10 contenedores healthy, 15/15 E2E), validación empírica de QA-01 a QA-04, arquitectura cloud en Azure con IaC Bicep (5.4.1 y 5.4.2), Anexo B (ética) y Anexo C (Performance Report). |
+| 2.1.0 | 27/11/2026 | Grupo FidiaCorp | Reconciliación arquitectónica y documental del TF1: incorporación de ADR-006 (aislamiento por propietario/participante) y ADR-007 (JWT HS256 y TOTP), notas de verificación en QA-01 a QA-04, enmienda CON-03, actualización a 301 pruebas backend y 68 unitarias frontend, Anexo D con las cinco especificaciones Gherkin (.feature), tablas de commits en formato de seis columnas, ajustes de IaC Azure (VNet, probes, CORS y costos reales), contraste Lean UX con Roadmap, estructura de Video About-the-Team, encabezado ABET SO-7 y actualización de Tabla de Contenidos. |
+| 2.2.0 | 28/11/2026 | Grupo FidiaCorp | Revisión integral de formato y trazabilidad del TF1: completado del cuadro Student Outcome (ABET SO-7) con acciones individuales y conclusiones grupales independientes para TB2, TP1 y TB3 (nomenclatura TB1–TF1); formalización de perfiles del equipo (1.1.2); incorporación de pregunta guía, marketing/costos y matriz SWOT comparativa de los cuatro actores (2.1.1); migración de User Stories al formato de cinco columnas y actualización del estado del Product Backlog (3.2 y 3.4); adición de notas de alcance y trazabilidad verificada en el Capítulo IV (PA-04, AC-03, Repository Pattern e iteraciones ADD); actualización del Nivel 3, matriz de pruebas (18/18 aprobadas) y tabla de trazabilidad en 5.1; incorporación de herramientas SaaS (5.2.1), Semantic Versioning 2.0.0 (5.2.2), tabla de commits de pruebas del Sprint 1 (5.3.1.3) y actualización de la Tabla de Contenidos. |
+| 2.3.0 | 28/11/2026 | Grupo FidiaCorp | Cierre documental del TF1 (versiones v4 y v5 del informe): Capítulo I reescrito con fuentes verificables (BID, BCRP, Agencia Andina, El Peruano y SBS) y cifras sin respaldo reformuladas como hipótesis; restauración de las 53 ecuaciones; corrección de las figuras 1b, 2c y 6b; retiro de la imagen ArchiMate, de las capturas de interfaz del Sprint 1 y de las capturas duplicadas 5.12 a 5.19; notas de reconciliación con el diseño v1.0 en 4.1.2, 4.1.7, 4.3.1.5, 4.3.2.5 y 4.3.3.5; mapa de vistas 4+1; veredictos de QA-01 a QA-04 acotados a lo medido; drivers del Capítulo V alineados con QA-01 a QA-04; ADR-002, ADR-003 y ADR-005 actualizados (solver, concurrencia e idempotencia, deuda de la IaC); análisis preliminar de entrevistas (n = 1 por segmento); matriz de sprint planificado y de cierre; citas APA en todos los capítulos y metadatos del documento. |
+| 2.3.1 | 29/11/2026 | Grupo FidiaCorp | Sincronización del reporte Markdown con TF_final_v6: incorporación del cierre técnico TF1, correcciones documentales, evidencias e imágenes; normalización de tablas, fórmulas e índice y retiro de instrucciones de edición. |
 
 # Contenido
 
-- [Project Report Collaboration Insights](#project-report-collaboration-insights)
 - [Student Outcome](#student-outcome)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
-	- [1.1. Startup Profile](#11-startup-profile)
-		- [1.1.1. Descripción de la startup](#111-descripción-de-la-startup)
-		- [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
-	- [1.2. Solution Profile](#12-solution-profile)
-		- [1.2.1. Nombre del producto](#121-nombre-del-producto)
-		- [1.2.2. Antecedentes y problemática](#122-antecedentes-y-problemática)
-		- [1.2.3. Lean UX Process](#123-lean-ux-process)
-			- [1.2.3.1. Lean UX Problem Statement](#1231-lean-ux-problem-statement)
-			- [1.2.3.2. Lean UX Assumptions](#1232-lean-ux-assumptions)
-			- [1.2.3.3. Lean UX Hypothesis](#1233-lean-ux-hypothesis)
-			- [1.2.3.4. Lean UX Canvas](#1234-lean-ux-canvas)
-	- [1.3. Segmentos objetivo](#13-segmentos-objetivo)
+  - [1.1. Startup Profile](#11-startup-profile)
+    - [1.1.1. Descripción de la startup](#111-descripción-de-la-startup)
+    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
+  - [1.2. Solution Profile](#12-solution-profile)
+    - [1.2.1. Nombre del producto](#121-nombre-del-producto)
+    - [1.2.2. Antecedentes y problemática](#122-antecedentes-y-problemática)
+    - [1.2.3. Lean UX Process](#123-lean-ux-process)
+      - [1.2.3.1. Lean UX Problem Statement](#1231-lean-ux-problem-statement)
+      - [1.2.3.2. Lean UX Assumptions](#1232-lean-ux-assumptions)
+      - [1.2.3.3. Lean UX Hypothesis](#1233-lean-ux-hypothesis)
+      - [1.2.3.4. Lean UX Canvas](#1234-lean-ux-canvas)
+  - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
 - [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
-	- [2.1. Competidores](#21-competidores)
-		- [2.1.1. Análisis competitivo](#211-análisis-competitivo)
-		- [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
-	- [2.2. Entrevistas](#22-entrevistas)
-		- [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
-		- [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
-		- [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-	- [2.3. Needfinding](#23-needfinding)
-		- [2.3.1. User Personas](#231-user-personas)
-		- [2.3.2. User Task Matrix](#232-user-task-matrix)
-		- [2.3.3. User Journey Mapping](#233-user-journey-mapping)
-		- [2.3.4. Empathy Mapping](#234-empathy-mapping)
-		- [2.3.5. As-Is Scenario Mapping](#235-as-is-scenario-mapping)
-	- [2.4. Big Picture EventStorming](#24-big-picture-eventstorming)
-	- [2.5. Ubiquitous Language](#25-ubiquitous-language)
+  - [2.1. Competidores](#21-competidores)
+    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
+    - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
+  - [2.2. Entrevistas](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
+    - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
+    - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
+  - [2.3. Needfinding](#23-needfinding)
+    - [2.3.1. User Personas](#231-user-personas)
+    - [2.3.2. User Task Matrix](#232-user-task-matrix)
+    - [2.3.3. User Journey Mapping](#233-user-journey-mapping)
+    - [2.3.4. Empathy Mapping](#234-empathy-mapping)
+    - [2.3.5. As-Is Scenario Mapping](#235-as-is-scenario-mapping)
+  - [2.4. Big Picture EventStorming](#24-big-picture-eventstorming)
+  - [2.5. Ubiquitous Language](#25-ubiquitous-language)
 - [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
-	- [3.1. To-Be Scenario Mapping](#31-to-be-scenario-mapping)
-	- [3.2. User Stories](#32-user-stories)
-	- [3.3. Impact Map](#33-impact-map)
-	- [3.4. Product Backlog](#34-product-backlog)
+  - [3.1. To-Be Scenario Mapping](#31-to-be-scenario-mapping)
+  - [3.2. User Stories](#32-user-stories)
+  - [3.3. Impact Map](#33-impact-map)
+  - [3.4. Product Backlog](#34-product-backlog)
 - [Capítulo IV: Product Architecture Design](#capítulo-iv-product-architecture-design)
-	- [4.1. Design Concepts, ViewPoints & ER Diagrams](#41-design-concepts-viewpoints--er-diagrams)
-		- [4.1.1. Principles Statements](#411-principles-statements)
-		- [4.1.2. Approaches Statements Architectural Styles & Patterns](#412-approaches-statements-architectural-styles--patterns)
-		- [4.1.3. Context Diagram](#413-context-diagram)
-		- [4.1.4. Approach Driven ViewPoints Diagrams](#414-approach-driven-viewpoints-diagrams)
-		- [4.1.5. Relational/Non Relational Database Diagram](#415-relationalnon-relational-database-diagram)
-		- [4.1.6. Design Patterns](#416-design-patterns)
-		- [4.1.7. Tactics](#417-tactics)
-	- [4.2. Architectural Drivers](#42-architectural-drivers)
-		- [4.2.1. Design Purpose](#421-design-purpose)
-		- [4.2.2. Primary Functionality](#422-primary-functionality)
-		- [4.2.3. Quality Attribute Scenarios](#423-quality-attribute-scenarios)
-		- [4.2.4. Constraints](#424-constraints)
-		- [4.2.5. Architectural Concerns](#425-architectural-concerns)
-	- [4.3. ADD Iterations — Attribute-Driven Design](#43-add-iterations--attribute-driven-design)
-		- [4.3.1. Iteration 1: Estructura Global del Sistema y Asignación de Responsabilidades](#431-iteration-1-estructura-global-del-sistema-y-asignación-de-responsabilidades)
-		- [4.3.2. Iteration 2: Diseño y Refinamiento del Núcleo Financiero](#432-iteration-2-diseño-y-refinamiento-del-núcleo-financiero)
-		- [4.3.3. Iteration 3: Trazabilidad, Versionado y Exportación de Cotizaciones](#433-iteration-3-trazabilidad-versionado-y-exportación-de-cotizaciones)
+  - [4.1 Design Concepts, ViewPoints & ER Diagrams](#41-design-concepts-viewpoints--er-diagrams)
+    - [4.1.1. Principles Statements](#411-principles-statements)
+    - [4.1.2. Approaches Statements Architectural Styles & Patterns](#412-approaches-statements-architectural-styles--patterns)
+      - [Estilo arquitectónico de microservicios](#estilo-arquitectónico-de-microservicios)
+      - [Domain-Driven Design](#domain-driven-design)
+      - [Clean Architecture](#clean-architecture)
+      - [Comunicación híbrida REST/Event-Driven](#comunicación-híbrida-restevent-driven)
+      - [API Gateway](#api-gateway)
+    - [4.1.3. Context Diagram](#413-context-diagram)
+    - [4.1.4. Approach Driven ViewPoints Diagrams](#414-approach-driven-viewpoints-diagrams)
+      - [Vista C4 de nivel 2: contenedores](#vista-c4-de-nivel-2-contenedores)
+      - [Mapeo de bounded contexts](#mapeo-de-bounded-contexts)
+      - [Mapeo de bounded contexts implementado (v2.0)](#mapeo-de-bounded-contexts-implementado-v20)
+      - [Relaciones estratégicas de DDD](#relaciones-estratégicas-de-ddd)
+      - [Vista de aislamiento por tenant](#vista-de-aislamiento-por-tenant)
+    - [4.1.5. Relational/Non Relational Database Diagram](#415-relationalnon-relational-database-diagram)
+      - [Estrategia de persistencia](#estrategia-de-persistencia)
+      - [Diagrama entidad-relación](#diagrama-entidad-relación)
+      - [Tipos y restricciones físicas](#tipos-y-restricciones-físicas)
+      - [Integridad y conservación histórica](#integridad-y-conservación-histórica)
+    - [4.1.6. Design Patterns](#416-design-patterns)
+      - [Strategy Pattern para algoritmos de amortización](#strategy-pattern-para-algoritmos-de-amortización)
+      - [Factory Method para cronogramas](#factory-method-para-cronogramas)
+      - [Repository Pattern para persistencia](#repository-pattern-para-persistencia)
+      - [Circuit Breaker con Resilience4j](#circuit-breaker-con-resilience4j)
+    - [4.1.7. Tactics](#417-tactics)
+  - [4.2. Architectural Drivers](#42-architectural-drivers)
+    - [4.2.1. Design Purpose](#421-design-purpose)
+    - [4.2.2. Primary Functionality](#422-primary-functionality)
+    - [4.2.3. Quality Attribute Scenarios](#423-quality-attribute-scenarios)
+      - [QA-01. Rendimiento del cálculo financiero](#qa-01-rendimiento-del-cálculo-financiero)
+      - [QA-02. Disponibilidad mediante degradación controlada](#qa-02-disponibilidad-mediante-degradación-controlada)
+      - [QA-03. Seguridad contra IDOR/BOLA](#qa-03-seguridad-contra-idorbola)
+      - [QA-04. Modificabilidad frente a cambios regulatorios](#qa-04-modificabilidad-frente-a-cambios-regulatorios)
+    - [4.2.4. Constraints](#424-constraints)
+      - [Restricciones normativas](#restricciones-normativas)
+      - [Restricciones técnicas](#restricciones-técnicas)
+      - [Restricciones ACID](#restricciones-acid)
+    - [4.2.5. Architectural Concerns](#425-architectural-concerns)
+      - [AC-01. Auditoría de fórmulas](#ac-01-auditoría-de-fórmulas)
+      - [AC-02. Ajuste del saldo final](#ac-02-ajuste-del-saldo-final)
+      - [AC-03. Aislamiento multi-tenancy](#ac-03-aislamiento-multi-tenancy)
+      - [AC-04. Riesgo numérico de TCEA/TIR](#ac-04-riesgo-numérico-de-tceatir)
+      - [AC-05. Consistencia comercial](#ac-05-consistencia-comercial)
+  - [4.3. ADD Iterations — Attribute-Driven Design](#43-add-iterations--attribute-driven-design)
+    - [4.3.1. Iteration 1: Estructura Global del Sistema y Asignación de Responsabilidades](#431-iteration-1-estructura-global-del-sistema-y-asignación-de-responsabilidades)
+      - [4.3.1.1. Architectural Design Backlog 1](#4311-architectural-design-backlog-1)
+      - [4.3.1.2. Establish Iteration Goal by Selecting Drivers](#4312-establish-iteration-goal-by-selecting-drivers)
+      - [4.3.1.3. Choose One or More Elements of the System to Refine](#4313-choose-one-or-more-elements-of-the-system-to-refine)
+      - [4.3.1.4. Choose One or More Design Concepts That Satisfy the Selected Drivers](#4314-choose-one-or-more-design-concepts-that-satisfy-the-selected-drivers)
+      - [4.3.1.5. Instantiate Architectural Elements, Allocate Responsibilities, and Define Interfaces](#4315-instantiate-architectural-elements-allocate-responsibilities-and-define-interfaces)
+      - [4.3.1.6. Sketch Views — C4 & UML — and Record Design Decisions](#4316-sketch-views--c4--uml--and-record-design-decisions)
+      - [4.3.1.7. Analysis of Current Design and Review Iteration Goal](#4317-analysis-of-current-design-and-review-iteration-goal)
+    - [4.3.2. Iteration 2: Diseño y Refinamiento del Núcleo Financiero](#432-iteration-2-diseño-y-refinamiento-del-núcleo-financiero)
+      - [4.3.2.1. Architectural Design Backlog 2](#4321-architectural-design-backlog-2)
+      - [4.3.2.2. Establish Iteration Goal by Selecting Drivers](#4322-establish-iteration-goal-by-selecting-drivers)
+      - [4.3.2.3. Choose One or More Elements of the System to Refine](#4323-choose-one-or-more-elements-of-the-system-to-refine)
+      - [4.3.2.4. Choose One or More Design Concepts That Satisfy the Selected Drivers](#4324-choose-one-or-more-design-concepts-that-satisfy-the-selected-drivers)
+      - [Modelo financiero](#modelo-financiero)
+      - [4.3.2.5. Instantiate Architectural Elements, Allocate Responsibilities, and Define Interfaces](#4325-instantiate-architectural-elements-allocate-responsibilities-and-define-interfaces)
+      - [4.3.2.6. Sketch Views — C4 & UML — and Record Design Decisions](#4326-sketch-views--c4--uml--and-record-design-decisions)
+      - [4.3.2.7. Analysis of Current Design and Review Iteration Goal](#4327-analysis-of-current-design-and-review-iteration-goal)
+    - [4.3.3. Iteration 3: Trazabilidad, Versionado y Exportación de Cotizaciones](#433-iteration-3-trazabilidad-versionado-y-exportación-de-cotizaciones)
+      - [4.3.3.1. Architectural Design Backlog 3](#4331-architectural-design-backlog-3)
+      - [4.3.3.2. Establish Iteration Goal by Selecting Drivers](#4332-establish-iteration-goal-by-selecting-drivers)
+      - [4.3.3.3. Choose One or More Elements of the System to Refine](#4333-choose-one-or-more-elements-of-the-system-to-refine)
+      - [4.3.3.4. Choose One or More Design Concepts That Satisfy the Selected Drivers](#4334-choose-one-or-more-design-concepts-that-satisfy-the-selected-drivers)
+      - [4.3.3.5. Instantiate Architectural Elements, Allocate Responsibilities, and Define Interfaces](#4335-instantiate-architectural-elements-allocate-responsibilities-and-define-interfaces)
+      - [4.3.3.6. Sketch Views — C4 & UML — and Record Design Decisions](#4336-sketch-views--c4--uml--and-record-design-decisions)
+      - [4.3.3.7. Analysis of Current Design and Review Iteration Goal](#4337-analysis-of-current-design-and-review-iteration-goal)
+  - [4.4. Diseño y prototipado de interfaces](#44-diseño-y-prototipado-de-interfaces)
+    - [4.4.1. Prototipo de aplicación web](#441-prototipo-de-aplicación-web)
+    - [4.4.2. Prototipo de aplicación móvil](#442-prototipo-de-aplicación-móvil)
+    - [4.4.3. User Flow Diagrams](#443-user-flow-diagrams)
 - [Capítulo V: Product Implementation, Validation & Deployment](#capítulo-v-product-implementation-validation--deployment)
-	- [5.1. Testing Suites & General Patterns](#51-testing-suites--general-patterns)
-		- [5.1.1. Backend Application Core Testing Suite](#511-backend-application-core-testing-suite)
-		- [5.1.2. Pattern Based Backend Application(s)](#512-pattern-based-backend-applications)
-		- [5.1.3. Pattern Based Custom Software Library](#513-pattern-based-custom-software-library)
-		- [5.1.4. Framework Pattern Driven Refactoring Report](#514-framework-pattern-driven-refactoring-report)
-	- [5.2. Software Configuration Management](#52-software-configuration-management)
-		- [5.2.1. Software Development Environment Configuration](#521-software-development-environment-configuration)
-		- [5.2.2. Source Code Management](#522-source-code-management)
-		- [5.2.3. Source Code Style Guide & Conventions](#523-source-code-style-guide--conventions)
-		- [5.2.4. Software Deployment Configuration](#524-software-deployment-configuration)
-	- [5.3. Microservices Implementation](#53-microservices-implementation)
-		- [5.3.1. Sprint 1](#531-sprint-1)
-			- [5.3.1.1. Sprint Backlog 1](#5311-sprint-backlog-1)
-			- [5.3.1.2. Development Evidence for Sprint Review](#5312-development-evidence-for-sprint-review)
-			- [5.3.1.3. Testing Suite Evidence for Sprint Review](#5313-testing-suite-evidence-for-sprint-review)
-			- [5.3.1.4. Execution Evidence for Sprint Review](#5314-execution-evidence-for-sprint-review)
-			- [5.3.1.5. Microservices Documentation Evidence for Sprint Review](#5315-microservices-documentation-evidence-for-sprint-review)
-			- [5.3.1.6. Software Deployment Evidence for Sprint Review](#5316-software-deployment-evidence-for-sprint-review)
-			- [5.3.1.7. Team Collaboration Insights during Sprint](#5317-team-collaboration-insights-during-sprint)
-			- [5.3.1.8. Kanban Board → TP1](#5318-kanban-board--tp1)
-		- [5.3.2. Sprint 2](#532-sprint-2)
-			- [5.3.2.1. Sprint Backlog 2](#5321-sprint-backlog-2)
-			- [5.3.2.2. Development Evidence for Sprint Review](#5322-development-evidence-for-sprint-review)
-			- [5.3.2.3. Testing Suite Evidence for Sprint Review](#5323-testing-suite-evidence-for-sprint-review)
-			- [5.3.2.4. Execution Evidence for Sprint Review](#5324-execution-evidence-for-sprint-review)
-			- [5.3.2.5. Microservices Documentation Evidence for Sprint Review](#5325-microservices-documentation-evidence-for-sprint-review)
-			- [5.3.2.6. Software Deployment Evidence for Sprint Review](#5326-software-deployment-evidence-for-sprint-review)
-			- [5.3.2.7. Team Collaboration Insights during Sprint](#5327-team-collaboration-insights-during-sprint)
-			- [5.3.2.8. Kanban Board → Avance 3](#5328-kanban-board--avance-3)
-		- [5.3.3. Sprint 3](#533-sprint-3)
-			- [5.3.3.1. Sprint Backlog 3](#5331-sprint-backlog-3)
-			- [5.3.3.2. Development Evidence for Sprint Review](#5332-development-evidence-for-sprint-review)
-			- [5.3.3.3. Testing Suite Evidence for Sprint Review](#5333-testing-suite-evidence-for-sprint-review)
-			- [5.3.3.4. Execution Evidence for Sprint Review](#5334-execution-evidence-for-sprint-review)
-			- [5.3.3.5. Microservices Documentation Evidence for Sprint Review](#5335-microservices-documentation-evidence-for-sprint-review)
-			- [5.3.3.6. Software Deployment Evidence for Sprint Review](#5336-software-deployment-evidence-for-sprint-review)
-			- [5.3.3.7. Team Collaboration Insights during Sprint](#5337-team-collaboration-insights-during-sprint)
-			- [5.3.3.8. Kanban Board → Avance 4](#5338-kanban-board--avance-4)
+  - [5.1. Testing Suites & General Patterns](#51-testing-suites--general-patterns)
+    - [5.1.1. Backend Application Core Testing Suite](#511-backend-application-core-testing-suite)
+      - [Enfoque de Pruebas: Estrategia de Pirámide de Testing](#enfoque-de-pruebas-estrategia-de-pirámide-de-testing)
+      - [Matriz de Pruebas del Núcleo](#matriz-de-pruebas-del-núcleo)
+    - [5.1.2. Pattern Based Backend Application(s)](#512-pattern-based-backend-applications)
+      - [Implementación de Patrones de Diseño Arquitectónico y de Software](#implementación-de-patrones-de-diseño-arquitectónico-y-de-software)
+      - [Trazabilidad Táctica - Driver Arquitectónico](#trazabilidad-táctica---driver-arquitectónico)
+    - [5.1.3. Pattern Based Custom Software Library](#513-pattern-based-custom-software-library)
+    - [5.1.4. Framework Pattern Driven Refactoring Report](#514-framework-pattern-driven-refactoring-report)
+  - [5.2. Software Configuration Management](#52-software-configuration-management)
+    - [5.2.1. Software Development Environment Configuration](#521-software-development-environment-configuration)
+    - [5.2.2. Source Code Management](#522-source-code-management)
+    - [5.2.3. Source Code Style Guide & Conventions](#523-source-code-style-guide--conventions)
+    - [5.2.4. Software Deployment Configuration](#524-software-deployment-configuration)
+  - [5.3. Microservices Implementation](#53-microservices-implementation)
+    - [5.3.1. Sprint 1](#531-sprint-1)
+      - [5.3.1.1. Sprint Backlog 1](#5311-sprint-backlog-1)
+      - [5.3.1.2. Development Evidence for Sprint Review](#5312-development-evidence-for-sprint-review)
+      - [5.3.1.3. Testing Suite Evidence for Sprint Review](#5313-testing-suite-evidence-for-sprint-review)
+      - [5.3.1.4. Execution Evidence for Sprint Review](#5314-execution-evidence-for-sprint-review)
+      - [5.3.1.5. Microservices Documentation Evidence for Sprint Review](#5315-microservices-documentation-evidence-for-sprint-review)
+      - [5.3.1.6. Software Deployment Evidence for Sprint Review](#5316-software-deployment-evidence-for-sprint-review)
+      - [5.3.1.7. Team Collaboration Insights during Sprint](#5317-team-collaboration-insights-during-sprint)
+      - [5.3.1.8. Kanban Board](#5318-kanban-board)
+    - [5.3.2. Sprint 2](#532-sprint-2)
+      - [5.3.2.1. Sprint Backlog 2](#5321-sprint-backlog-2)
+      - [5.3.2.2. Development Evidence for Sprint Review](#5322-development-evidence-for-sprint-review)
+      - [5.3.2.3. Testing Suite Evidence for Sprint Review](#5323-testing-suite-evidence-for-sprint-review)
+      - [5.3.2.4. Execution Evidence for Sprint Review](#5324-execution-evidence-for-sprint-review)
+      - [5.3.2.5. Microservices Documentation Evidence for Sprint Review](#5325-microservices-documentation-evidence-for-sprint-review)
+      - [5.3.2.6. Software Deployment Evidence for Sprint Review](#5326-software-deployment-evidence-for-sprint-review)
+      - [5.3.2.7. Team Collaboration Insights during Sprint](#5327-team-collaboration-insights-during-sprint)
+      - [5.3.2.8. Kanban Board](#5328-kanban-board)
+    - [5.3.3. Sprint 3](#533-sprint-3)
+      - [5.3.3.1. Sprint Backlog 3](#5331-sprint-backlog-3)
+      - [5.3.3.2. Development Evidence for Sprint Review](#5332-development-evidence-for-sprint-review)
+      - [5.3.3.3. Testing Suite Evidence for Sprint Review](#5333-testing-suite-evidence-for-sprint-review)
+      - [5.3.3.4. Execution Evidence for Sprint Review](#5334-execution-evidence-for-sprint-review)
+      - [5.3.3.5. Microservices Documentation Evidence for Sprint Review](#5335-microservices-documentation-evidence-for-sprint-review)
+      - [5.3.3.6. Software Deployment Evidence for Sprint Review](#5336-software-deployment-evidence-for-sprint-review)
+      - [5.3.3.7. Team Collaboration Insights during Sprint](#5337-team-collaboration-insights-during-sprint)
+      - [5.3.3.8. Kanban Board](#5338-kanban-board)
+    - [5.3.4. Sprint 4](#534-sprint-4)
+      - [5.3.4.1. Sprint Backlog 4](#5341-sprint-backlog-4)
+      - [5.3.4.2. Development Evidence for Sprint Review](#5342-development-evidence-for-sprint-review)
+      - [5.3.4.3. Testing Suite Evidence for Sprint Review](#5343-testing-suite-evidence-for-sprint-review)
+      - [5.3.4.4. Execution Evidence for Sprint Review](#5344-execution-evidence-for-sprint-review)
+      - [5.3.4.5. Microservices Documentation Evidence for Sprint Review](#5345-microservices-documentation-evidence-for-sprint-review)
+      - [5.3.4.6. Software Deployment Evidence for Sprint Review](#5346-software-deployment-evidence-for-sprint-review)
+      - [5.3.4.7. Team Collaboration Insights during Sprint](#5347-team-collaboration-insights-during-sprint)
+      - [5.3.4.8. Kanban Board](#5348-kanban-board)
+  - [5.4. Microservices Deployment](#54-microservices-deployment)
+    - [5.4.1. Cloud Architecture Diagram](#541-cloud-architecture-diagram)
+    - [5.4.2. Cloud Architecture Deployment](#542-cloud-architecture-deployment)
 - [Conclusiones](#conclusiones)
+  - [Contraste de los resultados con el enfoque Lean UX](#contraste-de-los-resultados-con-el-enfoque-lean-ux)
 - [Recomendaciones](#recomendaciones)
-- [Video About-The-Team](#video-about-the-team)
+  - [Roadmap del producto](#roadmap-del-producto)
+- [Video About-the-Team](#video-about-the-team)
 - [Referencias Bibliográficas](#referencias-bibliográficas)
 - [Anexos](#anexos)
-	- [Anexo A — Código fuente de los diagramas Mermaid](#anexo-a--código-fuente-de-los-diagramas-mermaid)
+  - [Anexo A — Código fuente de los diagramas Mermaid](#anexo-a--código-fuente-de-los-diagramas-mermaid)
+    - [A.1. Código Mermaid de la figura 1](#a1-código-mermaid-de-la-figura-1)
+    - [A.2. Código Mermaid de la figura 2](#a2-código-mermaid-de-la-figura-2)
+    - [A.3. Código Mermaid de la figura 3](#a3-código-mermaid-de-la-figura-3)
+    - [A.4. Código Mermaid de la figura 4](#a4-código-mermaid-de-la-figura-4)
+    - [A.5. Código Mermaid de la figura 5](#a5-código-mermaid-de-la-figura-5)
+    - [A.6. Código Mermaid de la figura 6](#a6-código-mermaid-de-la-figura-6)
+    - [A.7. Código Mermaid de la figura 7](#a7-código-mermaid-de-la-figura-7)
+    - [A.8. Código Mermaid de la figura 8](#a8-código-mermaid-de-la-figura-8)
+    - [A.9. Código Mermaid de la figura 9](#a9-código-mermaid-de-la-figura-9)
+  - [Anexo B — Ética y Responsabilidad: Términos y Condiciones de Servicio (ACM/IEEE, CIP y Ley 29733)](#anexo-b--ética-y-responsabilidad-términos-y-condiciones-de-servicio-acmieee-cip-y-ley-29733)
+  - [Anexo C — Individual Member Performance Report](#anexo-c--individual-member-performance-report)
+  - [Anexo D — Especificaciones Gherkin (.feature) de los microservicios](#anexo-d--especificaciones-gherkin-feature-de-los-microservicios)
 - [Links](#links)
-
-<div style="page-break-after: always;"></div>
 
 # Student Outcome
 
@@ -669,23 +740,23 @@ Se aplicará codificación temática y agrupación por afinidad sobre notas y tr
 
 **Comprador (COM-01, Carlos):**
 
-• HC-01, consistente (1/1): COM-01 describe cargos imprevistos (seguros de desgravamen y del inmueble) y una cuota real en agencia mayor que la simulada; la cuota aislada no le permitió anticipar el pago final.
+- HC-01, consistente (1/1): COM-01 describe cargos imprevistos (seguros de desgravamen y del inmueble) y una cuota real en agencia mayor que la simulada; la cuota aislada no le permitió anticipar el pago final.
 
-• HC-02, consistente (1/1): para comparar utilizó los simuladores web de BCP y Scotiabank y armó comparativas en Excel, es decir, reconstruyó datos de varias fuentes.
+- HC-02, consistente (1/1): para comparar utilizó los simuladores web de BCP y Scotiabank y armó comparativas en Excel, es decir, reconstruyó datos de varias fuentes.
 
-• HC-03, sin evidencia directa (0/1): COM-01 descartó ofertas con cuotas dobles por la variabilidad de sus ingresos, pero su resumen no aborda la gracia ni los pagos extraordinarios; la hipótesis queda abierta.
+- HC-03, sin evidencia directa (0/1): COM-01 descartó ofertas con cuotas dobles por la variabilidad de sus ingresos, pero su resumen no aborda la gracia ni los pagos extraordinarios; la hipótesis queda abierta.
 
-• Confianza: COM-01 condiciona su confianza en un simulador independiente al respaldo de la SBS y a desgloses gráficos mes a mes, lo que refuerza la necesidad candidata de HC-01.
+- Confianza: COM-01 condiciona su confianza en un simulador independiente al respaldo de la SBS y a desgloses gráficos mes a mes, lo que refuerza la necesidad candidata de HC-01.
 
 **Inmobiliaria/Banca (INM-01, Wen, asesora inmobiliaria):**
 
-• HI-01, consistente (1/1): describe un «triple trabajo» manual al ingresar los datos del cliente en el CRM, en hojas de Excel desactualizadas y en los formularios del banco.
+- HI-01, consistente (1/1): describe un «triple trabajo» manual al ingresar los datos del cliente en el CRM, en hojas de Excel desactualizadas y en los formularios del banco.
 
-• HI-02, parcial (1/1): exige que los cálculos estén sincronizados con la SBS para no ofrecer tasas erróneas, lo que respalda registrar la fuente y vigencia de las condiciones; el resumen no aborda el manejo de versiones.
+- HI-02, parcial (1/1): exige que los cálculos estén sincronizados con la SBS para no ofrecer tasas erróneas, lo que respalda registrar la fuente y vigencia de las condiciones; el resumen no aborda el manejo de versiones.
 
-• HI-03, consistente (1/1): relata una venta perdida por una espera de 15 días de la respuesta del analista y clientes que se molestan cuando la cuota final del banco supera la simulada por seguros y tasas de riesgo no contemplados.
+- HI-03, consistente (1/1): relata una venta perdida por una espera de 15 días de la respuesta del analista y clientes que se molestan cuando la cuota final del banco supera la simulada por seguros y tasas de riesgo no contemplados.
 
-• Requisitos de adopción: integración directa con los bancos, PDF formal con el logo de la constructora y cálculos sincronizados con la SBS. La integración bancaria real queda fuera del MVP (adaptadores simulados, 5.3) y el PDF formal se atiende parcialmente con US22.
+- Requisitos de adopción: integración directa con los bancos, PDF formal con el logo de la constructora y cálculos sincronizados con la SBS. La integración bancaria real queda fuera del MVP (adaptadores simulados, 5.3) y el PDF formal se atiende parcialmente con US22.
 
 Estas observaciones orientan la priorización de US19 a US22, pero no validan las hipótesis. La validación requiere las sesiones COM-02, COM-03, INM-02 e INM-03 (esta última con el ejecutivo hipotecario); los casos contradictorios se registrarán al completarlas.
 
@@ -1468,13 +1539,13 @@ Estos valores deben ajustarse mediante pruebas y contratos del proveedor. El Cir
 
 **Fallback por operación:**
 
-• Condiciones referenciales: utilizar una versión previamente validada y permitida por la política de vigencia, identificando su fecha y fuente.
+- Condiciones referenciales: utilizar una versión previamente validada y permitida por la política de vigencia, identificando su fecha y fuente.
 
-• RENIEC: registrar PENDING_VERIFICATION; no afirmar identidad validada.
+- RENIEC: registrar PENDING_VERIFICATION; no afirmar identidad validada.
 
-• Pagos: registrar estado pendiente de conciliación; no conceder una suscripción pagada por un timeout.
+- Pagos: registrar estado pendiente de conciliación; no conceder una suscripción pagada por un timeout.
 
-• Notificaciones: conservar el envío para reintento.
+- Notificaciones: conservar el envío para reintento.
 
 Los fallback no crean resultados positivos ficticios ni modifican el costo financiero para ocultar un fallo.
 
@@ -1643,19 +1714,19 @@ El método francés y la convención 30/360 son restricciones financieras del pr
 
 #### Restricciones técnicas
 
-• Los servicios financieros y transaccionales se desarrollan en Spring Boot.
+- Los servicios financieros y transaccionales se desarrollan en Spring Boot.
 
-• communication-notification-service se implementó en Java 21/Spring Boot 3.3 (enmienda ADR-004) y no recalcula importes.
+- communication-notification-service se implementó en Java 21/Spring Boot 3.3 (enmienda ADR-004) y no recalcula importes.
 
-• Docker encapsula la ejecución y la configuración por ambiente.
+- Docker encapsula la ejecución y la configuración por ambiente.
 
-• PostgreSQL conserva los datos transaccionales.
+- PostgreSQL conserva los datos transaccionales.
 
-• RabbitMQ administra los eventos y trabajos asíncronos.
+- RabbitMQ administra los eventos y trabajos asíncronos.
 
-• Los importes y tasas se transmiten como cadenas decimales, junto con moneda y semántica.
+- Los importes y tasas se transmiten como cadenas decimales, junto con moneda y semántica.
 
-• Los clientes presentan los resultados del servidor y no generan cronogramas oficiales mediante aritmética binaria.
+- Los clientes presentan los resultados del servidor y no generan cronogramas oficiales mediante aritmética binaria.
 
 #### Restricciones ACID
 
@@ -1669,19 +1740,19 @@ Una consulta fallida a Pricing antes de obtener el snapshot impide emitir la cot
 
 Cada escenario debe identificar:
 
-• Entradas originales y normalizadas.
+- Entradas originales y normalizadas.
 
-• Tipo de tasa y período de capitalización.
+- Tipo de tasa y período de capitalización.
 
-• Convención temporal.
+- Convención temporal.
 
-• Versión del motor y RuleSet.
+- Versión del motor y RuleSet.
 
-• Políticas de seguros, cargos y redondeo.
+- Políticas de seguros, cargos y redondeo.
 
-• Resultado y hash financiero.
+- Resultado y hash financiero.
 
-• Estado, tolerancias y método del solver.
+- Estado, tolerancias y método del solver.
 
 La auditoría debe reconstruir el cálculo sin depender de condiciones bancarias actuales.
 
@@ -1693,15 +1764,15 @@ El último pago de deuda se determina a partir del saldo anterior y del interés
 
 Se verifican:
 
-• Balance de cada período.
+- Balance de cada período.
 
-• Relación entre deuda, pagos y capitalización.
+- Relación entre deuda, pagos y capitalización.
 
-• Saldo final igual a 0.00.
+- Saldo final igual a 0.00.
 
-• Correspondencia entre cronograma mostrado y flujos de TCEA/TIR.
+- Correspondencia entre cronograma mostrado y flujos de TCEA/TIR.
 
-• Ajuste dentro del límite previsto por la política de redondeo.
+- Ajuste dentro del límite previsto por la política de redondeo.
 
 Si el ajuste supera ese límite, el escenario se rechaza para revisión.
 
@@ -1756,13 +1827,13 @@ Las tres iteraciones refinan sucesivamente la estructura global, el núcleo fina
 
 Drivers seleccionados:
 
-• US19 y US21.
+- US19 y US21.
 
-• QA-03: autorización frente a IDOR/BOLA.
+- QA-03: autorización frente a IDOR/BOLA.
 
-• CON-02, CON-03 y CON-06.
+- CON-02, CON-03 y CON-06.
 
-• AC-03: multi-tenancy.
+- AC-03: multi-tenancy.
 
 La seguridad se selecciona porque condiciona el modelo de datos, los contratos y las consultas. Incorporarla después exigiría modificar transversalmente el sistema.
 
@@ -1772,17 +1843,17 @@ La seguridad se selecciona porque condiciona el modelo de datos, los contratos y
 
 Se refina el sistema completo y se identifican:
 
-• Canales Web y Android.
+- Canales Web y Android.
 
-• API Gateway.
+- API Gateway.
 
-• Identity & Access.
+- Identity & Access.
 
-• Pricing, Property, Quotation y Notification.
+- Pricing, Property, Quotation y Notification.
 
-• Almacenes de datos por contexto.
+- Almacenes de datos por contexto.
 
-• Adaptadores externos.
+- Adaptadores externos.
 
 Identity se refina con mayor detalle. Los algoritmos del simulador y las exportaciones se mantienen como interfaces que serán desarrolladas en las siguientes iteraciones.
 
@@ -1818,19 +1889,19 @@ El contexto interno incluye subject (UUID de la cuenta), roles, jti y correlatio
 
 **Política de errores:**
 
-• 400: solicitud mal formada.
+- 400: solicitud mal formada.
 
-• 401: autenticación ausente o inválida.
+- 401: autenticación ausente o inválida.
 
-• 404: recurso inexistente o no visible, según política.
+- 404: recurso inexistente o no visible, según política.
 
-• 409: conflicto de versión o de idempotencia.
+- 409: conflicto de versión o de idempotencia.
 
-• 422: escenario financiero incompatible.
+- 422: escenario financiero incompatible.
 
-• 429: límite de consumo.
+- 429: límite de consumo.
 
-• 503: dependencia necesaria indisponible.
+- 503: dependencia necesaria indisponible.
 
 #### 4.3.1.6. Sketch Views — C4 & UML — and Record Design Decisions
 
@@ -1888,13 +1959,13 @@ Persisten riesgos relacionados con la configuración del proveedor de identidad,
 
 Drivers seleccionados:
 
-• US19 y US20.
+- US19 y US20.
 
-• QA-01 y QA-04.
+- QA-01 y QA-04.
 
-• CON-01, CON-04 y CON-05.
+- CON-01, CON-04 y CON-05.
 
-• AC-01, AC-02 y AC-04.
+- AC-01, AC-02 y AC-04.
 
 La exactitud tiene prioridad sobre la entrega de un indicador aparente. Si el escenario no permite construir un cronograma válido o una raíz financiera admisible, el servicio debe explicar el problema y detener la emisión del resultado correspondiente.
 
@@ -1902,25 +1973,25 @@ La exactitud tiene prioridad sobre la entrega de un indicador aparente. Si el es
 
 Se refina Mortgage Pricing & Simulator Service en:
 
-• Normalizador y validador.
+- Normalizador y validador.
 
-• Conversor de tasas.
+- Conversor de tasas.
 
-• Resolución de condiciones y RuleSet.
+- Resolución de condiciones y RuleSet.
 
-• Estrategia de amortización.
+- Estrategia de amortización.
 
-• Políticas de gracia y pagos extraordinarios.
+- Políticas de gracia y pagos extraordinarios.
 
-• Políticas de seguros y cargos.
+- Políticas de seguros y cargos.
 
-• Constructor de flujos.
+- Constructor de flujos.
 
-• Solver de TIR/TCEA.
+- Solver de TIR/TCEA.
 
-• Política de redondeo.
+- Política de redondeo.
 
-• Repositorio y snapshot financiero.
+- Repositorio y snapshot financiero.
 
 Quotation y los clientes se mantienen como consumidores del contrato.
 
@@ -1930,17 +2001,17 @@ Se aplican Strategy, Factory Method, value objects, cálculo decimal, núcleo fu
 
 Los value objects principales son:
 
-• Money(amount, currency).
+- Money(amount, currency).
 
-• InterestRate(value, type, referencePeriod, capitalizationPeriod).
+- InterestRate(value, type, referencePeriod, capitalizationPeriod).
 
-• LoanTerm(totalPeriods, graceSequence).
+- LoanTerm(totalPeriods, graceSequence).
 
-• PaymentPlan(weights, balloonPayments).
+- PaymentPlan(weights, balloonPayments).
 
-• CalculationPolicy(dayCount, precision, roundingVersion).
+- CalculationPolicy(dayCount, precision, roundingVersion).
 
-• FinancialResult(schedule, indicators, diagnostics, versions).
+- FinancialResult(schedule, indicators, diagnostics, versions).
 
 **Precisión decimal.** Se propone MathContext.DECIMAL128 para operaciones intermedias y una política monetaria explícita para presentación. BigDecimal permite controlar precisión y redondeo (Oracle Corporation, s.f.), pero su pow estándar utiliza exponentes enteros; las conversiones con exponentes fraccionarios requieren una implementación decimal validada.
 
@@ -2092,17 +2163,17 @@ El seguro de inmueble utiliza el valor asegurable definido por el producto, que 
 
 Cada política especifica:
 
-• Base de cálculo.
+- Base de cálculo.
 
-• Tasa y período.
+- Tasa y período.
 
-• Forma de prorrateo.
+- Forma de prorrateo.
 
-• Condiciones de vigencia.
+- Condiciones de vigencia.
 
-• Tratamiento durante gracia.
+- Tratamiento durante gracia.
 
-• Inclusión en los flujos de costo.
+- Inclusión en los flujos de costo.
 
 **g. Flujos del deudor**
 
@@ -2182,19 +2253,19 @@ La solicitud contiene principal, moneda, plazo, tasa, fecha inicial, secuencia d
 
 La respuesta contiene:
 
-• Cronograma y componentes por período.
+- Cronograma y componentes por período.
 
-• TEA normalizada.
+- TEA normalizada.
 
-• TCEA/TIR y su periodicidad.
+- TCEA/TIR y su periodicidad.
 
-• VAN y tasa de descuento.
+- VAN y tasa de descuento.
 
-• Versiones y hash.
+- Versiones y hash.
 
-• Diagnósticos y advertencias.
+- Diagnósticos y advertencias.
 
-• Estado de cada indicador.
+- Estado de cada indicador.
 
 **Contrato de persistencia**
 
@@ -2272,25 +2343,25 @@ La estructura permite cambiar una política sin sobrescribir resultados anterior
 
 **Validación requerida:**
 
-• Tasas nominales y efectivas equivalentes.
+- Tasas nominales y efectivas equivalentes.
 
-• Tasa cero.
+- Tasa cero.
 
-• Gracia total, parcial y secuencias admitidas.
+- Gracia total, parcial y secuencias admitidas.
 
-• Cuotas dobles según fecha inicial.
+- Cuotas dobles según fecha inicial.
 
-• Balón adicional y sustitutorio.
+- Balón adicional y sustitutorio.
 
-• Seguros sobre bases diferentes.
+- Seguros sobre bases diferentes.
 
-• Redondeo acumulado.
+- Redondeo acumulado.
 
-• Solver sin convergencia o sin raíz admisible.
+- Solver sin convergencia o sin raíz admisible.
 
-• Reproducción de versiones históricas.
+- Reproducción de versiones históricas.
 
-• Prueba de carga definida en QA-01.
+- Prueba de carga definida en QA-01.
 
 **Kanban de cierre de diseño:**
 
@@ -2319,13 +2390,13 @@ La estructura permite cambiar una política sin sobrescribir resultados anterior
 
 Drivers seleccionados:
 
-• US21 y US22.
+- US21 y US22.
 
-• QA-02 y QA-03.
+- QA-02 y QA-03.
 
-• CON-05.
+- CON-05.
 
-• AC-01, AC-03 y AC-05.
+- AC-01, AC-03 y AC-05.
 
 La emisión se considera exitosa cuando la versión y su outbox se confirman localmente. La exportación y la entrega tienen estados propios, posteriores a esa confirmación.
 
@@ -2335,23 +2406,23 @@ La emisión se considera exitosa cuando la versión y su outbox se confirman loc
 
 Se refinan:
 
-• Agregado Quotation.
+- Agregado Quotation.
 
-• Entidad inmutable QuotationVersion.
+- Entidad inmutable QuotationVersion.
 
-• Snapshot comercial y financiero.
+- Snapshot comercial y financiero.
 
-• Máquina de estados.
+- Máquina de estados.
 
-• Outbox y publicador.
+- Outbox y publicador.
 
-• Worker de exportación.
+- Worker de exportación.
 
-• Registro de deduplicación.
+- Registro de deduplicación.
 
-• Almacenamiento de archivos.
+- Almacenamiento de archivos.
 
-• Notification Service.
+- Notification Service.
 
 La simulación se utiliza mediante su contrato; no se trasladan fórmulas a los generadores de documentos.
 
@@ -2478,23 +2549,23 @@ La arquitectura distingue la durabilidad de la cotización de la disponibilidad 
 
 **Validación requerida:**
 
-• Emitir versiones concurrentes sin sobrescritura.
+- Emitir versiones concurrentes sin sobrescritura.
 
-• Repetir una solicitud idempotente.
+- Repetir una solicitud idempotente.
 
-• Reiniciar el publicador antes y después de una confirmación.
+- Reiniciar el publicador antes y después de una confirmación.
 
-• Reentregar mensajes al worker.
+- Reentregar mensajes al worker.
 
-• Fallar después de guardar un archivo y antes de confirmar el job.
+- Fallar después de guardar un archivo y antes de confirmar el job.
 
-• Cambiar tasas y propiedades sin alterar una versión histórica.
+- Cambiar tasas y propiedades sin alterar una versión histórica.
 
-• Comparar importes entre snapshot, PDF y XLSX.
+- Comparar importes entre snapshot, PDF y XLSX.
 
-• Rechazar descargas y comparticiones no autorizadas.
+- Rechazar descargas y comparticiones no autorizadas.
 
-• Diferenciar envío pendiente, aceptación del proveedor y entrega.
+- Diferenciar envío pendiente, aceptación del proveedor y entrega.
 
 **Kanban de cierre de diseño:**
 
@@ -2595,1589 +2666,2368 @@ Los flujos de usuario resumen los recorridos implementados para el comprador y e
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
-En este capítulo se formaliza la transición desde las especificaciones arquitectónicas abstractas, diagramas conceptuales C4 y decisiones tácticas modeladas en el Capítulo IV hacia su materialización en código fuente ejecutable, verificable y desplegable. El backend de **CrediCasa** ha sido desarrollado en un repositorio independiente bajo el ecosistema de **Java 21** y **Spring Boot 3.3.4**, aplicando con rigor los principios de la **Arquitectura Hexagonal (Ports & Adapters)** y **Domain-Driven Design (DDD)**.
+Corte histórico del TP1: las secciones 5.1, 5.2 y 5.3.1 describen las versiones backend 90e52b6 y frontend c446221 y la evidencia disponible al 8 de octubre de 2026. Las capacidades y verificaciones incorporadas posteriormente se presentan en 5.3.2, con corte al 30 de octubre. Un pendiente histórico no representa necesariamente el estado actual del código.
 
-La construcción del sistema responde directamente a los tres *Architectural Drivers* priorizados para la plataforma FinTech/PropTech de FidiaCorp:
-1. **Seguridad (Driver 1: ASR-SEC):** Autenticación sin estado (Stateless) mediante JSON Web Tokens (JJWT con HMAC-SHA256) y autorización granular con Control de Acceso Basado en Roles (RBAC para `ROLE_CLIENT` y `ROLE_REALTOR`), mitigando vectores de ataque como IDOR/BOLA (QA-03).
-2. **Rendimiento y Precisión Numérica (Driver 2: ASR-PERF):** Motor computacional determinista bajo el método francés ordinario vencido (convención 30/360) utilizando aritmética de precisión arbitraria (`BigDecimal` con escala 6 para tasas y redondeo `HALF_EVEN` a 2 decimales para importes), garantizando el balance del saldo insoluto a 0.00 exacto en la última cuota (AC-02), soporte integral de períodos de gracia total/parcial, cuotas balón, cálculo de TCEA y resolución numérica de TIR mensual por bisección, complementado con caché en memoria (`@Cacheable`) para respuestas de benchmarks financieros sub-100 ms (QA-01).
-3. **Modificabilidad e Interoperabilidad (Driver 3: ASR-MOD):** Desacoplamiento estricto del núcleo de dominio respecto a detalles tecnológicos e integraciones con entidades financieras externas (BCP, Interbank y la SBS) mediante puertos canónicos y adaptadores traductores (Anti-Corruption Layer), blindando la arquitectura mediante pruebas automatizadas de bytecode con ArchUnit 1.3.0.
+Actualización del TF1: al final de cada apartado de 5.1 y 5.2 se agrega un bloque «Actualización al cierre del Sprint 4» con la implementación verificada en el Quality Gate 2 del 25 de noviembre de 2026 y la consolidación final del 27 de noviembre de 2026 (301 pruebas backend, 68 unitarias frontend y 15 recorridos E2E). El texto previo se conserva como registro histórico del corte del TP1.
 
----
+Este capítulo presenta la implementación disponible del backend de CrediCasa y la contrasta con el diseño del capítulo IV. El repositorio utiliza Java 21 y Spring Boot 3.3.4, con paquetes organizados según Arquitectura Hexagonal (Ports & Adapters). Se distingue el código existente, la evidencia aportada y las verificaciones pendientes del TP1; el diseño previsto no se presenta como una plataforma completamente implementada o desplegada.
 
-<a id="51-testing-suites--general-patterns"></a>
+La construcción del sistema responde a los drivers del Capítulo IV (QA-01 a QA-04, CON-01 a CON-06 y AC-01 a AC-05). En este capítulo se usan las equivalencias ASR-PERF = QA-01, ASR-AVL = QA-02, ASR-SEC = QA-03 y ASR-MOD = QA-04/CON-06:
+
+1\. Seguridad (ASR-SEC / QA-03): Se implementan autenticación sin estado con JWT y restricciones de acceso por roles CLIENT y REALTOR en Spring Security. JwtTokenProviderTest (TC-SEC-01 a TC-SEC-04), JwtAuthenticationFilterTest y las suites \*AdversarialIT de cada servicio verifican tokens, permisos y acceso a recursos de otros usuarios; el experimento QA-03 lo contrasta con 20 vectores (5.3.4.4).
+
+2\. Rendimiento y exactitud numérica (ASR-PERF / QA-01; AC-01, AC-02 y CON-04): El motor francés calcula solo con BigDecimal en MathContext.DECIMAL128 y redondea los importes con HALF_EVEN a dos decimales. La TEM se obtiene por iteración de Newton sobre la raíz duodécima (tolerancia 10⁻³², hasta 100 iteraciones) y la TIR por bisección acotada (tolerancia 10⁻²⁸). FinanceReferenceTest contrasta cronogramas y métricas con nueve casos de referencia independientes. QA-01 midió un P95 de 155.88 ms bajo carga sostenida (5.3.4.4).
+
+3\. Disponibilidad y resiliencia (ASR-AVL / QA-02): Los adaptadores bancarios se protegen con circuit breaker y TimeLimiter de Resilience4j y responden con la referencia SBS en caché cuando el proveedor falla; la emisión de ofertas publica sus eventos mediante Transactional Outbox y communication-notification-service los consume con Idempotent Inbox y DLQ. El experimento QA-02 verificó la apertura y recuperación del circuito y la entrega diferida de exactamente una notificación (5.3.4.4).
+
+4\. Modificabilidad e interoperabilidad (ASR-MOD / QA-04, CON-06): Los puertos aíslan el dominio de los adaptadores BCP, Interbank y SBS. Estos adaptadores trabajan con datos de demostración construidos en el código; no se acredita consumo de APIs bancarias reales ni tasas comerciales vigentes. Las reglas ArchUnit (cinco en el TP1, ampliadas a siete por microservicio en el TF1, 35/35) verifican dependencias concretas entre paquetes.
+
 ## 5.1. Testing Suites & General Patterns
 
 ### 5.1.1. Backend Application Core Testing Suite
 
 #### Enfoque de Pruebas: Estrategia de Pirámide de Testing
-La estrategia de aseguramiento de calidad del backend de CrediCasa adopta el modelo de la **pirámide de pruebas (Test Pyramid)**, calibrada específicamente para salvaguardar tanto la lógica matemática de negocio como los límites de la Arquitectura Hexagonal y la integridad de los contratos REST expuestos.
 
-```
-                  / \
-                 /   \
-                / API \             Nivel 3: Pruebas de Integración y Contratos REST
-               / & Int \            (Spring Boot Test, MockMvc, H2, Swagger OpenAPI 3.0)
-              /---------\
-             /           \
-            /  ArchUnit   \         Nivel 2: Pruebas de Gobernanza Arquitectónica
-           / Architecture  \        (ArchUnit 1.3.0, Verificación estática de bytecode)
-          /-----------------\
-         /                   \
-        /   Unit Tests Core   \     Nivel 1: Pruebas Unitarias de Dominio y Seguridad
-       /  (JUnit 5 + Mockito)  \    (Aritmética BigDecimal, Saldo 0.00, JJWT HMAC-SHA256)
-      /-------------------------\
-```
+La pirámide de pruebas organiza la cobertura del backend. En el corte del TP1 existían cuatro pruebas financieras JUnit y cinco reglas ArchUnit; las pruebas de JWT, integración y contratos REST con MockMvc se implementaron en los Sprints 3 y 4. La actualización al cierre del Sprint 4 resume la pirámide vigente.
 
-1. **Nivel 1 — Pruebas Unitarias de Dominio y Seguridad (Domain & Security Core Unit Tests):**
-   Constituyen la base de la pirámide y se ejecutan de manera ultra-rápida en memoria pura, sin levantar el contenedor de inversión de control de Spring ni dependencias externas.
-   - **Motor Financiero Francés (`FrenchAmortizationEngineTest`):** Valida la corrección del algoritmo de amortización francesa bajo convención bancaria 30/360. Verifica que cada cuota mensual cumpla estrictamente con la ecuación contable `saldoFinal = saldoInicial - amortización`, que la cuota pura iguale a `interés + amortización`, y que la cuota total incorpore con precisión las primas de seguro de desgravamen (calculadas sobre el saldo insoluto inicial del período), seguro multirriesgo de inmueble (sobre el valor comercial del bien) y gastos administrativos (portes fijos). Específicamente, verifica el criterio de aceptación **AC-02**, asegurando que el saldo insoluto en la última cuota (`m == regularMonths`) liquide exactamente a `0.00` sin discrepancias por acumulación de redondeo, tanto en escenarios estándar como en créditos con gracia total, gracia parcial y cuotas balón.
-   - **Calculador de Métricas Financieras (`FinancialMetricsCalculator`):** Evalúa la conversión exacta de Tasa Efectiva Anual (TEA) a Tasa Efectiva Mensual (TEM) mediante la equivalencia $(1 + TEA)^{1/12} - 1$, la resolución de la Tasa Interna de Retorno (TIR mensual) mediante un método numérico determinista de bisección con tolerancia $< 10^{-7}$, y la anualización hacia la Tasa de Costo Efectivo Anual (TCEA) conforme a las directivas de la SBS (Resolución SBS N.° 3274-2017).
-   - **Proveedor Criptográfico de Tokens JWT (`JwtTokenProviderTest`):** Evalúa la generación segura de tokens firmados mediante clave simétrica HMAC-SHA256 de 256 bits mínimos, la inyección y extracción de claims personalizados (identificador de usuario y roles RBAC `ROLE_CLIENT` / `ROLE_REALTOR`), y el rechazo estricto de tokens con tiempo de expiración vencido (`ExpiredJwtException`), firmas criptográficas forjadas o claves no concordantes (`SignatureException`), y estructuras malformadas (`MalformedJwtException`).
+/ \\\
+/ API \\ Nivel 3: Integración y REST\
+/ e Int \\ TF1: Spring Boot Test, MockMvc, H2\
+/---------\\\
+/ ArchUnit \\ Nivel 2: Arquitectura\
+/ 5 reglas \\ EXISTENTE: código y captura aportada\
+/---------------\\\
+/ JUnit financiero \\ Nivel 1: Dominio\
+/ 4 casos \\ EXISTENTE: código y captura aportada\
+/-----------------------\\\
+JWT: JwtTokenProviderTest (TF1)
 
-<p align="center">
-  <img src="Resources/capitulo-5/ejecucion_french_amortization_tests.png" alt="Figura 5.1. Aprobación de casos de prueba del motor financiero francés determinista en JUnit 5" width="850">
-</p>
+1\. Nivel 1 — Pruebas Unitarias de Dominio y Cobertura de Seguridad Propuesta:
 
-<p align="center"><em>Figura 5.1. Aprobación de casos de prueba del motor financiero francés determinista en JUnit 5.</em></p>
+Las cuatro pruebas existentes de FrenchAmortizationEngineTest ejercitan el motor y sus métricas en memoria, sin iniciar el contexto de Spring ni una base de datos. Las pruebas del proveedor JWT se añadieron en el TF1 (JwtTokenProviderTest).
 
-2. **Nivel 2 — Pruebas de Arquitectura como Código (ArchUnit Automated Governance):**
-   Implementadas mediante **ArchUnit 1.3.0** (`HexagonalArchitectureTest`), analizan el bytecode compilado de la aplicación para salvaguardar de forma determinista las fronteras arquitectónicas definidas en el Capítulo IV (ASR-MOD). Estas pruebas garantizan que ningún desarrollador pueda introducir acoplamientos prohibidos:
-   - El paquete `domain` (modelos, puertos y servicios de dominio) no debe depender bajo ninguna circunstancia de clases en `infrastructure`, `application` ni `interfaces`.
-   - La capa de dominio permanece 100% agnóstica de frameworks (sin anotaciones de Spring, JPA, Hibernate ni librerías de terceros, a excepción de las clases matemáticas estándar de Java).
-   - La capa `application` únicamente interactúa con componentes externos a través de interfaces de puertos de salida (`BankingIntegrationPort`, `QuotationRepositoryPort`).
-   - Las capas concéntricas respetan estrictamente la regla de dependencia de Clean Architecture (`layeredArchitecture`).
+> - Motor Financiero Francés (FrenchAmortizationEngineTest): Incluye crédito estándar de S/ 200 000 a 240 meses, gracia total, gracia parcial y cuota balón. El caso estándar comprueba las relaciones entre saldo, amortización, interés, cuota pura y cuota total, la suma de amortizaciones y métricas positivas. Los otros casos comprueban propiedades de su variante. Los cuatro verifican saldo final 0.00; esta cobertura se limita a los datos y aserciones incluidos en el código.
+>
+> - Calculador de Métricas Financieras (FinancialMetricsCalculator): Se invoca desde el motor y calcula TEM, TIR, TCEA y VAN solo con BigDecimal. FinanceReferenceTest (TF1) contrasta esos valores con nueve casos de referencia independientes, calculados con precisión Decimal(300) y otra fórmula de conversión. Las pruebas no acreditan cumplimiento regulatorio.
+>
+> - Proveedor de Tokens JWT: JwtTokenProviderTest (TF1) cubre emisión con sujeto, roles, jti y expiración; firma HMAC-SHA256 válida; token expirado; y tokens manipulados, firmados con otra clave, malformados o vacíos (TC-SEC-01 a TC-SEC-04). La autorización por recurso se verifica en las suites \*AdversarialIT.
 
-<p align="center">
-  <img src="Resources/capitulo-5/ejecucion_archunit_hexagonal_tests.png" alt="Figura 5.2. Verificación estricta de reglas de arquitectura hexagonal mediante ArchUnit" width="850">
-</p>
+![Figura 5.1. Aprobación de casos de prueba del motor financiero francés determinista en JUnit 5](Resources/tf1/word-f6b96e976e36.png)
 
-<p align="center"><em>Figura 5.2. Verificación estricta de reglas de arquitectura hexagonal mediante ArchUnit.</em></p>
+Figura 5.1. Aprobación de casos de prueba del motor financiero francés determinista en JUnit 5.
 
-3. **Nivel 3 — Pruebas de Integración y Contrato de API (Integration & REST API Contract Tests):**
-   Verifican el funcionamiento coordinado entre capas utilizando `@SpringBootTest` con perfil de prueba y base de datos relacional en memoria (H2).
-   - **Persistencia Desacoplada (`QuotationRepositoryAdapter`):** Verifica que el agregado de dominio `Quotation` y su colección de cuotas `Installment` se mapeen fielmente a las tablas relacionales (`quotations` e `installments`) mediante Spring Data JPA, validando la recuperación transaccional del cronograma completo con optimización de consulta (`findByIdWithInstallments` con join fetch) para evitar el problema de rendimiento de $N+1$ queries.
-   - **Controladores REST y OpenAPI (`SimulationController`, `BankRatesController`, `AuthController`):** Validan el correcto manejo de peticiones HTTP, el parsing de payloads JSON con validaciones declarativas Jakarta Validation (`@Valid`), la emisión de respuestas estructuradas conforme al estándar RFC 7807 (`ProblemDetail`) ante excepciones de negocio (`RestExceptionHandler`), y el filtrado de seguridad por token Bearer en el pipeline de Spring Security 6.
+2\. **Nivel 2 — Pruebas de Arquitectura como Código (ArchUnit Automated Governance):**
 
----
+HexagonalArchitectureTest contiene cinco reglas ArchUnit 1.3.0 que analizan el bytecode compilado. La evidencia aportada muestra su aprobación en el corte documentado. Las reglas comprueban las siguientes restricciones; su alcance no equivale a verificar todas las propiedades de Clean Architecture ni todos los frameworks posibles:
 
-#### Matriz de Casos de Prueba Automatizados
-La siguiente tabla consolida la suite de pruebas automatizadas del backend, relacionando cada prueba con el componente bajo análisis, el tipo de verificación, el driver arquitectónico respaldado y el resultado de su ejecución en el pipeline de Maven:
+> - Tres reglas impiden que domain dependa de infrastructure, application o interfaces, respectivamente.
+>
+> - Una regla impide que application dependa de infrastructure.
+>
+> - Una regla layeredArchitecture comprueba restricciones de acceso entre las capas declaradas, considerando las dependencias entre esas capas.
+>
+> - La ausencia de otros acoplamientos o librerías no permitidas requiere reglas adicionales o revisión del código; no está acreditada de forma universal por estas cinco reglas.
 
-| ID | Módulo / Clase bajo Prueba | Tipo de Test | Escenario / Driver Validado | Resultado Esperado | Estado |
-|---|---|---|---|---|---|
-| **TC-DOM-01** | `FrenchAmortizationEngine` | Unit Test (JUnit 5) | **Escenario Mandatorio (ASR-PERF & AC-02):** Crédito de S/. 200,000 a 20 años (240 meses) con TEA 8.50%, seguro de desgravamen (0.05% mensual sobre saldo) y seguro de inmueble (0.025% mensual). | El cronograma genera exactamente 240 cuotas; en cada período se cumple `saldoFinal = saldoInicial - amortización`; la suma de amortizaciones liquida exactamente los S/. 200,000.00; el saldo insoluto en la cuota 240 liquida a exactamente **0.00**; TCEA > TEA. | **APROBADO** (Passed) |
-| **TC-DOM-02** | `FrenchAmortizationEngine` | Unit Test (JUnit 5) | **Período de Gracia Total (ASR-PERF):** Crédito de S/. 150,000 a 10 años (120 meses) con 6 meses de gracia total. | En los primeros 6 meses la amortización es 0.00, cuota pura es 0.00 y los intereses se capitalizan al saldo insoluto; en el mes 7 se recalcula la cuota constante; la cuota 120 liquida el saldo final a exactamente **0.00**. | **APROBADO** (Passed) |
-| **TC-DOM-03** | `FrenchAmortizationEngine` | Unit Test (JUnit 5) | **Período de Gracia Parcial (ASR-PERF):** Crédito de S/. 100,000 a 5 años (60 meses) con 3 meses de gracia parcial. | En los primeros 3 meses la amortización es 0.00 y la cuota cubre exactamente el interés generado (el saldo no varía); en los meses restantes amortiza regularmente; la cuota 60 liquida el saldo final a exactamente **0.00**. | **APROBADO** (Passed) |
-| **TC-DOM-04** | `FrenchAmortizationEngine` | Unit Test (JUnit 5) | **Cuota Balón al Vencimiento (ASR-PERF):** Crédito de S/. 180,000 a 10 años (120 meses) con cuota balón de S/. 25,000 programada en el mes 120. | Las cuotas ordinarias 1 a 119 se reducen descontando el valor presente del balón; en la cuota 120 la amortización absorbe íntegramente el monto balón y el saldo insoluto final es **0.00**. | **APROBADO** (Passed) |
-| **TC-DOM-05** | `FinancialMetricsCalculator` | Unit Test (JUnit 5) | **Precisión de Indicadores SBS (ASR-PERF & AC-01):** Conversión de TEA a TEM y resolución numérica de TIR mensual y TCEA con flujos reales. | `TEM = (1 + TEA)^(1/12) - 1` con 6 decimales; el algoritmo de bisección converge en menos de 50 iteraciones con tolerancia $< 10^{-7}$; la TCEA anualizada resultante supera la TEA al incluir primas de seguros y portes. | **APROBADO** (Passed) |
-| **TC-SEC-01** | `JwtTokenProvider` | Unit Test (JUnit 5) | **Emisión de Tokens JWT y Roles (ASR-SEC):** Generación de token JWT para usuario autenticado con roles RBAC (`ROLE_REALTOR`, `ROLE_CLIENT`). | Retorna token no nulo con formato estándar de 3 segmentos (Header.Payload.Signature); `validateToken()` retorna `true`; `getUsernameFromToken()` y `getRolesFromToken()` extraen exactamente las credenciales inyectadas. | **APROBADO** (Passed) |
-| **TC-SEC-02** | `JwtTokenProvider` | Unit Test (JUnit 5) | **Rechazo de Token Expirado (ASR-SEC):** Verificación de token JWT cuyo tiempo de expiración ha transcurrido. | `validateToken()` captura la excepción `ExpiredJwtException`, registra la traza de seguridad y retorna `false`, impidiendo el acceso a los recursos del sistema. | **APROBADO** (Passed) |
-| **TC-SEC-03** | `JwtTokenProvider` | Unit Test (JUnit 5) | **Rechazo de Firma Falsificada (ASR-SEC & QA-03):** Intento de validación de token firmado con clave secreta HMAC externa no autorizada. | `validateToken()` detecta discrepancia en la firma criptográfica (`SignatureException`) y retorna `false`, previniendo ataques de falsificación o elevación de privilegios. | **APROBADO** (Passed) |
-| **TC-SEC-04** | `JwtTokenProvider` | Unit Test (JUnit 5) | **Robustez ante Tokens Malformados (ASR-SEC):** Validación de cadenas de texto vacías, nulas o con caracteres corruptos. | Retorna `false` de forma defensiva sin arrojar excepciones no controladas en el hilo de ejecución HTTP. | **APROBADO** (Passed) |
-| **TC-ARC-01** | `HexagonalArchitectureTest` | Arch Test (ArchUnit) | **Aislamiento Dominio-Infraestructura (ASR-MOD):** Regla `domainMustNotDependOnInfrastructure`. | 0 violaciones. Ninguna clase en `com.fidiacorp.credicasa.domain..` importa clases de `com.fidiacorp.credicasa.infrastructure..`. | **APROBADO** (Passed) |
-| **TC-ARC-02** | `HexagonalArchitectureTest` | Arch Test (ArchUnit) | **Aislamiento Dominio-Aplicación (ASR-MOD):** Regla `domainMustNotDependOnApplication`. | 0 violaciones. El núcleo de negocio de dominio no tiene conocimiento ni referencias a orquestadores de la capa de aplicación. | **APROBADO** (Passed) |
-| **TC-ARC-03** | `HexagonalArchitectureTest` | Arch Test (ArchUnit) | **Aislamiento Dominio-Interfaces (ASR-MOD):** Regla `domainMustNotDependOnInterfaces`. | 0 violaciones. El dominio es totalmente agnóstico de controladores REST, DTOs de transporte y anotaciones OpenAPI / Swagger. | **APROBADO** (Passed) |
-| **TC-ARC-04** | `HexagonalArchitectureTest` | Arch Test (ArchUnit) | **Desacoplamiento de Aplicación (ASR-MOD):** Regla `applicationMustNotDependOnInfrastructure`. | 0 violaciones. Los casos de uso de aplicación interactúan con infraestructura exclusivamente mediante interfaces de puertos (`BankingIntegrationPort`, `QuotationRepositoryPort`). | **APROBADO** (Passed) |
-| **TC-ARC-05** | `HexagonalArchitectureTest` | Arch Test (ArchUnit) | **Gobernanza Hexagonal en Capas (ASR-MOD):** Regla `hexagonalLayersRespectDependencies` (`layeredArchitecture`). | 0 violaciones. La dirección de las dependencias apunta estrictamente hacia el centro (inversión de dependencias). | **APROBADO** (Passed) |
-| **TC-INT-01** | `QuotationRepositoryAdapter` | Integration Test (JPA + H2) | **Persistencia de Cotización y Cronograma (ASR-PERF):** Guardado y recuperación transaccional de cotización con sus 240 cuotas de amortización. | Se inserta la cotización padre y sus 240 cuotas hijas en una única transacción atómica; la consulta optimizada `findByIdWithInstallments` carga el agregado completo en memoria sin emitir $N+1$ queries. | **APROBADO** (Passed) |
-| **TC-INT-02** | `BankingIntegrationCompositeAdapter` | Integration Test (Spring) | **Orquestación de Adaptadores Bancarios (ASR-MOD):** Despacho polimórfico de cotizaciones hacia BCP, Interbank y fallback SBS. | La llamada a `fetchBankQuote("BCP", ...)` invoca `BcpBankingAdapter`, traduce el contrato propietario `BcpExternalContractResponse` y retorna el formato canónico `BankRateBenchmark`. | **APROBADO** (Passed) |
-| **TC-API-01** | `SimulationController` | Integration Test (MockMvc) | **Cálculo de Simulación Hipotecaria (ASR-SEC & ASR-PERF):** Petición `POST /api/v1/simulations/calculate` con token JWT de rol `ROLE_CLIENT`. | Retorna código HTTP 201 Created con el payload `SimulationResponseDto` completo, verificando saldo final 0.00 y métricas TCEA/VAN/TIR calculadas. | **APROBADO** (Passed) |
-| **TC-API-02** | `BankRatesController` | Integration Test (MockMvc) | **Consulta de Benchmarks SBS con Caché (ASR-PERF):** Petición `GET /api/v1/banking/benchmarks` con medición de latencia. | Retorna código HTTP 200 OK con la cabecera `X-Response-Time-Ms`; consultas repetidas son despachadas desde memoria (`@Cacheable`) en latencias sub-100 ms. | **APROBADO** (Passed) |
+![Figura 5.2. Verificación estricta de reglas de arquitectura hexagonal mediante ArchUnit](Resources/tf1/word-074476dee224.png)
 
-<p align="center">
-  <img src="Resources/capitulo-5/reporte_surefire_mvn_test.png" alt="Figura 5.3. Ejecución exitosa de la suite de pruebas del backend en Java" width="850">
-</p>
+Figura 5.2. Evidencia aportada de las cinco reglas de arquitectura hexagonal con ArchUnit.
 
-<p align="center"><em>Figura 5.3. Ejecución exitosa de la suite de pruebas del backend en Java (reporte Maven Surefire).</em></p>
+3\. Nivel 3 — Pruebas de Integración y Contrato de API:
 
----
+En el corte histórico del TP1 no existían suites @SpringBootTest ni MockMvc. Para el cierre del TF1, este nivel fue implementado en los cinco microservicios y en api-gateway mediante MockMvc, WebTestClient, WireMock 3.9.1, OpenApiContractTest y pruebas de migración con PostgreSQL 16 (PostgresMigrationIT).
+
+> - Persistencia: ScheduleIntegrationTest y PostgresMigrationIT validan el guardado transaccional de cotizaciones y cuotas, así como las migraciones Flyway independientes por base de datos.
+>
+> - REST y seguridad: ScheduleIntegrationTest, BankingCircuitBreakerIT, OpenApiContractTest y las suites \*AdversarialIT verifican contratos JSON, validaciones, respuestas RFC 7807, caché/circuit breaker y control de acceso con Bearer Token.
+
+#### Matriz de Pruebas del Núcleo
+
+La matriz consolida los 18 escenarios base definidos desde el TP1: nueve casos iniciales aprobados en el corte del TP1 (cuatro financieros y cinco reglas ArchUnit) y los nueve casos complementarios de métricas, seguridad JWT, persistencia y contratos API que fueron implementados y aprobados en el TF1 (mvn clean verify del 27/11/2026).
+
+| **ID** | **Módulo / Clase bajo Prueba** | **Tipo de Test** | **Escenario / Driver Validado** | **Resultado Esperado** | **Estado** |
+| --- | --- | --- | --- | --- | --- |
+| **TC-DOM-01** | FrenchAmortizationEngine | Unit Test (JUnit 5) | **Escenario Mandatorio (ASR-PERF & AC-02):** Crédito de S/. 200,000 a 20 años (240 meses) con TEA 8.50%, seguro de desgravamen (0.05% mensual sobre saldo) y seguro de inmueble (0.025% mensual). | El cronograma genera exactamente 240 cuotas; en cada período se cumple saldoFinal = saldoInicial - amortización; la suma de amortizaciones liquida exactamente los S/. 200,000.00; el saldo insoluto en la cuota 240 liquida a exactamente **0.00**; TCEA \> TEA. | **APROBADO<br>Evidencia aportada** |
+| **TC-DOM-02** | FrenchAmortizationEngine | Unit Test (JUnit 5) | **Período de Gracia Total (ASR-PERF):** Crédito de S/. 150,000 a 10 años (120 meses) con 6 meses de gracia total. | En seis meses de gracia total: amortización y cuota pura cero, saldo capitalizado creciente; 120 cuotas y saldo final 0.00. | **APROBADO<br>Evidencia aportada** |
+| **TC-DOM-03** | FrenchAmortizationEngine | Unit Test (JUnit 5) | **Período de Gracia Parcial (ASR-PERF):** Crédito de S/. 100,000 a 5 años (60 meses) con 3 meses de gracia parcial. | En tres meses de gracia parcial: amortización cero, saldo sin cambio y cuota pura igual al interés; saldo final 0.00. | **APROBADO<br>Evidencia aportada** |
+| **TC-DOM-04** | FrenchAmortizationEngine | Unit Test (JUnit 5) | **Cuota Balón al Vencimiento (ASR-PERF):** Crédito de S/. 180,000 a 10 años (120 meses) con cuota balón de S/. 25,000 programada en el mes 120. | Saldo final 0.00; amortización de la última cuota igual o mayor que el balón configurado. | **APROBADO<br>Evidencia aportada** |
+| **TC-DOM-05** | FinancialMetricsCalculator | Unit Test (JUnit 5) | **Contrastar TEM, TIR, TCEA y VAN con referencias independientes y tolerancias explícitas.** | Resultados dentro de las tolerancias explícitas de cada métrica, incluidos casos de gracia, balón y COK. | **APROBADO (TF1)<br>FinanceReferenceTest** |
+| **TC-SEC-01** | JwtTokenProvider | Unit Test (JUnit 5) | **Emisión de Tokens JWT y Roles (ASR-SEC):** Generación de token JWT para usuario autenticado con roles RBAC (ROLE\_REALTOR, ROLE\_CLIENT). | Retorna token no nulo con formato estándar de 3 segmentos (Header.Payload.Signature); validateToken() retorna true; getUsernameFromToken() y getRolesFromToken() extraen exactamente las credenciales inyectadas. | **APROBADO (TF1)<br>JwtTokenProviderTest** |
+| **TC-SEC-02** | JwtTokenProvider | Unit Test (JUnit 5) | **Rechazo de Token Expirado (ASR-SEC):** Verificación de token JWT cuyo tiempo de expiración ha transcurrido. | validateToken() captura la excepción ExpiredJwtException, registra la traza de seguridad y retorna false, impidiendo el acceso a los recursos del sistema. | **APROBADO (TF1)<br>JwtTokenProviderTest** |
+| **TC-SEC-03** | JwtTokenProvider | Unit Test (JUnit 5) | **Rechazo de Firma Falsificada (ASR-SEC & QA-03):** Intento de validación de token firmado con clave secreta HMAC externa no autorizada. | validateToken() detecta discrepancia en la firma criptográfica (SignatureException) y retorna false, previniendo ataques de falsificación o elevación de privilegios. | **APROBADO (TF1)<br>JwtTokenProviderTest** |
+| **TC-SEC-04** | JwtTokenProvider | Unit Test (JUnit 5) | **Robustez ante Tokens Malformados (ASR-SEC):** Validación de cadenas de texto vacías, nulas o con caracteres corruptos. | Retorna false de forma defensiva sin arrojar excepciones no controladas en el hilo de ejecución HTTP. | **APROBADO (TF1)<br>JwtTokenProviderTest** |
+| **TC-ARC-01** | HexagonalArchitectureTest | Arch Test (ArchUnit) | Dependencia de domain respecto a infrastructure (ASR-MOD). | domain no depende de infrastructure. | **APROBADO<br>Evidencia aportada** |
+| **TC-ARC-02** | HexagonalArchitectureTest | Arch Test (ArchUnit) | Dependencia de domain respecto a application (ASR-MOD). | domain no depende de application. | **APROBADO<br>Evidencia aportada** |
+| **TC-ARC-03** | HexagonalArchitectureTest | Arch Test (ArchUnit) | Dependencia de domain respecto a interfaces (ASR-MOD). | domain no depende de interfaces. | **APROBADO<br>Evidencia aportada** |
+| **TC-ARC-04** | HexagonalArchitectureTest | Arch Test (ArchUnit) | **Dependencia de application respecto a infrastructure (ASR-MOD).** | application no depende de infrastructure. | **APROBADO<br>Evidencia aportada** |
+| **TC-ARC-05** | HexagonalArchitectureTest | Arch Test (ArchUnit) | **Restricciones de acceso entre las capas declaradas (ASR-MOD).** | Se cumplen las restricciones de layeredArchitecture sobre dependencias entre las capas incluidas. | **APROBADO<br>Evidencia aportada** |
+| **TC-INT-01** | QuotationRepositoryAdapter | Integration Test (JPA + H2) | **Persistencia de Cotización y Cronograma (ASR-PERF):** Guardado y recuperación transaccional de cotización con sus 240 cuotas de amortización. | Se inserta la cotización padre y sus 240 cuotas hijas en una única transacción atómica; la consulta optimizada findByIdWithInstallments carga el agregado completo en memoria sin emitir N+1 queries. | **APROBADO (TF1)<br>ScheduleIntegrationTest y PostgresMigrationIT** |
+| **TC-INT-02** | BankingIntegrationCompositeAdapter | Integration Test (Spring) | **Selección de adaptadores BCP, Interbank y SBS con datos simulados y mapeo al contrato canónico.** | Cada código bancario selecciona el adaptador previsto; los datos simulados se traducen correctamente. No se verifica una API bancaria real. | **APROBADO (TF1)<br>BankingAdaptersTest** |
+| **TC-API-01** | SimulationController | Integration Test (MockMvc) | **Contrato REST y validaciones de la simulación mediante MockMvc.** | Respuestas HTTP y JSON acordes al contrato en casos válidos e inválidos. La captura manual HTTP 201 no sustituye esta prueba. | **APROBADO (TF1)<br>ScheduleIntegrationTest (MockMvc)** |
+| **TC-API-02** | BankRatesController | Integration Test (MockMvc) | **Contrato de benchmarks, caché y fallback del circuito en la consulta bancaria.** | Respuesta válida con tasas simuladas, degradación controlada a caché SBS (FALLBACK\_CACHED) ante caída del proveedor y latencia de fallback verificada por debajo de 100 ms (P95 medido de 5.3 ms en QA-02, sección 5.3.4.4). | **APROBADO (TF1)<br>BankingCircuitBreakerIT (MockMvc)** |
+
+![Figura 5.3. Ejecución exitosa de la suite de pruebas del backend en Java](Resources/tf1/word-be37a8408aa8.png)
+
+Figura 5.3. Evidencia aportada de Maven Surefire: nueve pruebas, sin fallos ni errores.
+
+**Actualización al cierre del Sprint 4 (TF1)**
+
+Las pruebas propuestas en el TP1 se implementaron y hoy se ejecutan con mvn clean verify sobre los siete módulos. La tabla resume la pirámide verificada con mvn clean verify el 27 de noviembre de 2026 (Windows 10, JBR 25.0.3 con --release 21, Maven 3.9.11; las imágenes de contenedor ejecutan Eclipse Temurin 21).
+
+| **Nivel** | **Herramientas** | **Alcance verificado** | **Resultado** |
+| --- | --- | --- | --- |
+| Unitarias y dominio | JUnit 5; FinanceReferenceTest con datos de referencia independientes | Motor francés (TEA/TNA, gracia, balón, prepago), métricas, TOTP, SUNARP, pasarelas y shared kernel | Incluidas en las 301 pruebas; 0 fallos |
+| Arquitectura | ArchUnit 1.3.0 (HexagonalArchitectureTest) | Siete reglas por microservicio, incluida la prohibición de depender de otro contexto | 35/35 reglas aprobadas |
+| Integración y contrato | MockMvc, WebTestClient, WireMock 3.9.1, OpenApiContractTest, PostgreSQL 16 embebido | Endpoints, RFC 7807, circuit breakers, API interna, migraciones Flyway por servicio | 301 pruebas, 0 fallos, 0 errores |
+| Aceptación BDD | Cucumber 7.18.1 | Un .feature por microservicio; en conjunto cubren US01–US22 (36 escenarios) | Todos los escenarios aprobados |
+| Frontend | node:test y Playwright 1.64.1 (Chrome) | Contratos capturados del stack y 15 recorridos contra api-gateway | 68/68 unitarias; 15/15 E2E |
+| Atributos de calidad | qa-verify.mjs, k6, caos con Docker, Newman, mutación ArchUnit | QA-01 a QA-04 sobre los diez contenedores | 27/27 comprobaciones; ver 5.3.4.4 |
+
+**Pruebas y cobertura JaCoCo por módulo (mvn clean verify del 27/11/2026)**
+
+| **Módulo** | **Pruebas** | **Instrucciones** | **Líneas** | **Ramas** |
+| --- | --- | --- | --- | --- |
+| credicasa-shared-kernel | 46 | 99.72 % (1450/1454) | 100.00 % (264/264) | 98.73 % (156/158) |
+| api-gateway | 21 | 94.48 % (496/525) | 93.98 % (78/83) | 64.58 % (31/48) |
+| identity-subscription-service | 63 | 92.64 % (5537/5977) | 95.71 % (714/746) | 79.63 % (258/324) |
+| property-catalog-service | 47 | 90.46 % (3557/3932) | 94.74 % (450/475) | 72.97 % (162/222) |
+| mortgage-pricing-service | 69 | 93.78 % (7926/8452) | 96.13 % (1216/1265) | 82.49 % (457/554) |
+| quotation-deal-service | 29 | 92.91 % (5750/6189) | 94.33 % (649/688) | 66.37 % (150/226) |
+| communication-notification-service | 26 | 87.97 % (3524/4006) | 91.73 % (455/496) | 68.48 % (126/184) |
+| Total | 301 | — | Mínimo por módulo: 91.73 % | — |
+
+El umbral configurado es 80 % de líneas por microservicio y 90 % de líneas y ramas en la librería compartida. La cobertura de ramas del gateway y de quotation-deal-service es la más baja y queda como mejora para el siguiente ciclo.
+
+![Figura 5.4. Informe JaCoCo de mortgage-pricing-service generado en el Quality Gate 2.](Resources/tf1/word-c4dbb9f67bb6.png)
+
+*Figura 5.4. Informe JaCoCo de mortgage-pricing-service generado en el Quality Gate 2.*
+
+![Figura 5.5. Informe JaCoCo de credicasa-shared-kernel generado en el Quality Gate 2.](Resources/tf1/word-3fa3a4a7fa38.png)
+
+*Figura 5.5. Informe JaCoCo de credicasa-shared-kernel generado en el Quality Gate 2.*
 
 ### 5.1.2. Pattern Based Backend Application(s)
 
 #### Implementación de Patrones de Diseño Arquitectónico y de Software
+
 El backend de CrediCasa ha sido estructurado siguiendo patrones de diseño canónicos para garantizar que los requerimientos de calidad no dependan de buenas intenciones de codificación, sino de mecanismos formales incorporados en el diseño:
 
-```
-com.fidiacorp.credicasa/
-├── domain/                                    # Núcleo de Dominio puro (agnóstico de frameworks)
-│   ├── model/                                 # Entidades y Value Objects inmutables (Quotation, Installment, FinancialMetrics)
-│   ├── ports/
-│   │   ├── in/                                # Puertos de entrada / Casos de uso (CalculateScheduleUseCase, GetBankRatesUseCase)
-│   │   └── out/                               # Puertos de salida (BankingIntegrationPort, QuotationRepositoryPort)
-│   └── service/                               # Servicios de dominio computacionales (FrenchAmortizationEngine, FinancialMetricsCalculator)
-├── application/                               # Capa de Orquestación de Aplicación
-│   ├── dto/                                   # Data Transfer Objects de entrada y salida (Requests & Responses)
-│   └── usecase/                               # Implementación de casos de uso (CalculateCreditSimulationService, GetBankRatesService)
-├── infrastructure/                            # Adaptadores Secundarios y Detalles Técnicos
-│   ├── adapters/
-│   │   └── banking/                           # Adaptadores bancarios y regulatorio (BcpBankingAdapter, InterbankBankingAdapter, SbsAdapter)
-│   ├── persistence/                           # Adaptador de persistencia JPA (QuotationRepositoryAdapter, QuotationJpaRepository, Entities)
-│   └── security/                              # Seguridad Spring Security 6 (SecurityConfig, JwtTokenProvider, JwtAuthFilter)
-└── interfaces/                                # Adaptadores Primarios / Exposición de API
-    └── rest/                                  # Controladores REST (SimulationController, BankRatesController, AuthController, OpenApiConfig)
-```
+com.fidiacorp.credicasa/\
+├── domain/ \# Núcleo de Dominio puro (agnóstico de frameworks)\
+│ ├── model/ \# Entidades y Value Objects inmutables (Quotation, Installment,\
+FinancialMetrics)\
+│ ├── ports/\
+│ │ ├── in/ \# Puertos de entrada / Casos de uso (CalculateScheduleUseCase,\
+GetBankRatesUseCase)\
+│ │ └── out/ \# Puertos de salida (BankingIntegrationPort, QuotationRepositoryPort)\
+│ └── service/ \# Servicios de dominio computacionales (FrenchAmortizationEngine,\
+FinancialMetricsCalculator)\
+├── application/ \# Capa de Orquestación de Aplicación\
+│ ├── dto/ \# Data Transfer Objects de entrada y salida (Requests & Responses)\
+│ └── usecase/ \# Implementación de casos de uso (CalculateCreditSimulationService,\
+GetBankRatesService)\
+├── infrastructure/ \# Adaptadores Secundarios y Detalles Técnicos\
+│ ├── adapters/\
+│ │ └── banking/ \# Adaptadores bancarios y regulatorio (BcpBankingAdapter,\
+InterbankBankingAdapter, SbsAdapter)\
+│ ├── persistence/ \# Adaptador de persistencia JPA (QuotationRepositoryAdapter,\
+QuotationJpaRepository, Entities)\
+│ └── security/ \# Seguridad Spring Security 6 (SecurityConfig, JwtTokenProvider,\
+JwtAuthFilter)\
+└── interfaces/ \# Adaptadores Primarios / Exposición de API\
+└── rest/ \# Controladores REST (SimulationController, BankRatesController,\
+AuthController, OpenApiConfig)
 
-<p align="center">
-  <img src="Resources/capitulo-5/estructura_paquetes_hexagonal.png" alt="Figura 5.4. Estructura de paquetes bajo Arquitectura Hexagonal en Spring Boot" width="850">
-</p>
+![Figura 5.4. Estructura de paquetes bajo Arquitectura Hexagonal en Spring Boot](Resources/tf1/word-f62bf59d468f.png)
 
-<p align="center"><em>Figura 5.4. Estructura de paquetes bajo Arquitectura Hexagonal en Spring Boot.</em></p>
+Figura 5.6. Estructura de paquetes bajo Arquitectura Hexagonal en Spring Boot.
 
-1. **Patrón Ports & Adapters (Arquitectura Hexagonal):**
-   - **Puertos de Entrada (`domain.ports.in`):** Definen las capacidades que ofrece el núcleo de negocio al mundo exterior. Por ejemplo, `CalculateScheduleUseCase` declara el método `Quotation calculateAndIssue(CalculateScheduleCommand command)`. La capa de aplicación (`CalculateCreditSimulationService`) implementa este puerto y orquesta la ejecución sin acoplarse a protocolos de transporte como HTTP o gRPC.
-   - **Puertos de Salida (`domain.ports.out`):** Definen las dependencias que el dominio necesita del exterior. La interfaz `BankingIntegrationPort` desacopla completamente el núcleo financiero de los sistemas bancarios comerciales, definiendo métodos canónicos como `List<BankRateBenchmark> fetchMarketBenchmarks(Currency currency)` y `BankRateBenchmark fetchBankQuote(String bankCode, Currency currency, BigDecimal propertyValue, BigDecimal loanAmount, int termMonths)`.
-   - **Adaptadores de Integración Bancaria (Anti-Corruption Layer - ACL):** Cada entidad bancaria externa expone contratos propietarios dispares. El adaptador `BcpBankingAdapter` simula la llamada a la API propietaria de BCP recibiendo un `BcpExternalContractResponse` (con nomenclatura propia del banco: `cod_banco`, `desc_producto`, `tea_promedio_ponderada`, `ratio_ltv_max`) y lo traduce al modelo canónico de dominio `BankRateBenchmark` de CrediCasa mediante un método privado de mapeo (`mapToCanonicalDomain`). De igual forma opera `InterbankBankingAdapter`. El componente `BankingIntegrationCompositeAdapter` implementa directamente `BankingIntegrationPort` actuando como un despachador polimórfico y proveyendo un mecanismo de *fallback* hacia `SbsAdapter` cuando se consulta una entidad no especializada, garantizando alta resiliencia y modificabilidad (Driver 3: ASR-MOD).
+1\. **Patrón Ports & Adapters (Arquitectura Hexagonal):**
 
-<p align="center">
-  <img src="Resources/capitulo-5/adaptador_bcp_banking_mapping.png" alt="Figura 5.5. Mapeo de contratos bancarios propietarios en adaptadores desacoplados de infraestructura" width="850">
-</p>
+> - **Puertos de Entrada (domain.ports.in):** Definen las capacidades que ofrece el núcleo de negocio al mundo exterior. Por ejemplo, CalculateScheduleUseCase declara el método Quotation calculateAndIssue(CalculateScheduleCommand command). La capa de aplicación (CalculateCreditSimulationService) implementa este puerto y orquesta la ejecución sin acoplarse a protocolos de transporte como HTTP o gRPC.
+>
+> - Puertos de Salida (domain.ports.out): BankingIntegrationPort define consultas canónicas de referencias y ofertas bancarias, mientras QuotationRepositoryPort define persistencia. Estos contratos permiten sustituir adaptadores sin introducir sus formatos en el dominio. La implementación bancaria actual es de demostración y no constituye una conexión con sistemas reales.
+>
+> - Adaptadores Bancarios (ACL): BcpBankingAdapter e InterbankBankingAdapter construyen respuestas simuladas y las traducen a BankRateBenchmark. BankingIntegrationCompositeAdapter selecciona el adaptador y utiliza SbsAdapter como alternativa para entidades no especializadas. SBS también proporciona registros de demostración. La evidencia respalda el patrón Adapter y la separación de formatos; las conexiones reales, el manejo de fallos de red y la resiliencia deben validarse por separado.
 
-<p align="center"><em>Figura 5.5. Mapeo de contratos bancarios propietarios en adaptadores desacoplados de infraestructura (BcpBankingAdapter.java).</em></p>
+![Figura 5.5. Mapeo de contratos bancarios propietarios en adaptadores desacoplados de infraestructura](Resources/tf1/word-18dcd07ef8ac.png)
 
-2. **Patrón Repository:**
-   - Desacopla la lógica de negocio del mecanismo de persistencia física (PostgreSQL / H2). La interfaz de dominio `QuotationRepositoryPort` establece las operaciones de almacenamiento utilizando exclusivamente tipos de dominio (`Quotation save(Quotation quotation)`, `Optional<Quotation> findById(UUID id)`).
-   - La clase `QuotationRepositoryAdapter` implementa dicho puerto en la capa de infraestructura, inyectando `QuotationJpaRepository` (Spring Data JPA). Este adaptador asume la responsabilidad de traducir entre los agregados de dominio inmutables y las entidades mutables de persistencia relacional (`QuotationJpaEntity` y sus hijas `InstallmentJpaEntity`), gestionando transacciones atómicas mediante `@Transactional` y aislando el dominio de anotaciones de base de datos como `@Entity`, `@Table` o `@Column`.
+Figura 5.7. Traducción de una respuesta bancaria simulada al modelo canónico (BcpBankingAdapter.java).
 
-3. **Patrón Factory / Builder / Command Object:**
-   - **Command Object (`CalculateScheduleCommand`):** Encapsula todos los parámetros requeridos para el cómputo de la simulación crediticia de forma inmutable y validada, agrupando el monto del préstamo, plazo, tasa de interés, período de gracia, cuota balón, primas de seguros y datos del prestatario en un solo objeto cohesivo.
-   - **Domain Factory (`FrenchAmortizationEngine.generateQuotation`):** Actúa como una factoría de dominio que valida la coherencia matemática del comando, ejecuta la simulación período a período, calcula los indicadores financieros consolidados e instancia el agregado raíz `Quotation` con su lista inmutable de cuotas `Installment` y sus métricas `FinancialMetrics`. Este mecanismo asegura que ninguna cotización pueda nacer en un estado inconsistente o con saldos desbalanceados.
+2\. **Patrón Repository:**
 
-4. **Patrón Strategy y Motor Computacional Determinista:**
-   - La resolución de la tabla de amortización se desacopla del cálculo de indicadores consolidados. `FrenchAmortizationEngine` encapsula el algoritmo del método francés bajo convención 30/360, mientras que `FinancialMetricsCalculator` encapsula las estrategias matemáticas para calcular TEM, TCEA, VAN y TIR mensual por el método numérico de bisección. Esto permite optimizar o reemplazar el solucionador numérico de raíces en el futuro sin afectar el motor de generación de cuotas (Open/Closed Principle).
-   - **Liquidación del Saldo a Cero Absoluto (AC-02):** En la última cuota regular (`m == regularMonths`), el motor asigna de forma determinista `amortización = initialBalance`, recalculando la cuota final como `amortización + interés` y fijando el saldo final en `BigDecimal.ZERO.setScale(2, HALF_EVEN)` exacto, absorbiendo cualquier diferencia residual de redondeo y garantizando que la sumatoria de amortizaciones iguale al préstamo inicial al céntimo.
+> - QuotationRepositoryPort separa el dominio de la persistencia. PostgreSQL está configurado para la ejecución del backend; H2 figura como dependencia, sin evidencia de un perfil de pruebas activo. El puerto declara save(Quotation) y findById(UUID) con tipos de dominio.
+>
+> - La clase QuotationRepositoryAdapter implementa dicho puerto en la capa de infraestructura, inyectando QuotationJpaRepository (Spring Data JPA). Este adaptador asume la responsabilidad de traducir entre los agregados de dominio inmutables y las entidades mutables de persistencia relacional (QuotationJpaEntity y sus hijas InstallmentJpaEntity), gestionando transacciones atómicas mediante @Transactional y aislando el dominio de anotaciones de base de datos como @Entity, @Table o @Column.
 
-<p align="center">
-  <img src="Resources/capitulo-5/codigo_ajuste_saldo_cero_motor.png" alt="Figura 5.6. Implementación en código Java del ajuste determinista de balance a cero" width="850">
-</p>
+3\. **Patrón Factory / Builder / Command Object:**
 
-<p align="center"><em>Figura 5.6. Implementación en código Java del ajuste determinista de balance a cero (criterio AC-02 en FrenchAmortizationEngine.java).</em></p>
+> - **Command Object (CalculateScheduleCommand):** Encapsula todos los parámetros requeridos para el cómputo de la simulación crediticia de forma inmutable y validada, agrupando el monto del préstamo, plazo, tasa de interés, período de gracia, cuota balón, primas de seguros y datos del prestatario en un solo objeto cohesivo.
+>
+> - Domain Factory (FrenchAmortizationEngine.generateQuotation): Valida entradas, genera cuotas y métricas e instancia Quotation. Las pruebas disponibles verifican cuatro escenarios financieros; no permiten afirmar que toda combinación de parámetros haya sido validada.
 
-5. **Patrón Cache-Aside:**
-   - Implementado mediante la anotación `@Cacheable("sbsBenchmarks")` en el servicio `GetBankRatesService`. Al consultar las tasas promedio de la SBS a través de `GET /api/v1/banking/benchmarks`, el sistema consulta la memoria caché de Spring Boot. Si el dato ya fue obtenido previamente, se despacha en menos de 5 ms sin invocar al adaptador externo, satisfaciendo el requerimiento de latencia sub-100 ms (ASR-PERF / QA-01) y protegiendo el sistema ante fallas de red o indisponibilidad del regulador (QA-02).
+4\. **Patrón Strategy y Motor Computacional Determinista:**
 
-6. **Patrón Interceptor / Filter (Spring Security 6):**
-   - El filtro `JwtAuthFilter` extiende `OncePerRequestFilter` e intercepta cada petición HTTP antes de llegar a los controladores REST. Extrae el token portador del encabezado `Authorization: Bearer <token>`, valida su integridad criptográfica y expiración mediante `JwtTokenProvider`, e inyecta la autenticación con roles RBAC (`ROLE_CLIENT`, `ROLE_REALTOR`) en el `SecurityContextHolder`. Esto permite una arquitectura completamente sin estado (Stateless), escalable horizontalmente en contenedores Docker y segura ante vulnerabilidades de sesión (ASR-SEC / QA-03).
+> - Separación de responsabilidades de cálculo: FrenchAmortizationEngine genera el cronograma y FinancialMetricsCalculator calcula TEM, TIR, TCEA y VAN. Ambos operan solo con BigDecimal (MathContext.DECIMAL128). La TEM se obtiene por iteración de Newton y la TIR por bisección acotada; FinanceReferenceTest contrasta las métricas con referencias independientes.
+>
+> - Ajuste del Saldo Final (AC-02): En el último período, el motor amortiza el saldo inicial de esa cuota y fija finalBalance en 0.00 con escala monetaria. El caso estándar comprueba que las amortizaciones suman el préstamo original. Esta igualdad no se extiende a la gracia total, que capitaliza intereses e incrementa el saldo a amortizar.
 
-<p align="center">
-  <img src="Resources/capitulo-5/swagger_ui_openapi_endpoints.png" alt="Figura 5.7. Catálogo interactivo de endpoints REST en Swagger UI" width="850">
-</p>
+![Figura 5.6. Implementación en código Java del ajuste determinista de balance a cero](Resources/tf1/word-8dd41305b6bc.png)
 
-<p align="center"><em>Figura 5.7. Catálogo interactivo de endpoints REST en Swagger UI (/swagger-ui.html).</em></p>
+Figura 5.8. Implementación en código Java del ajuste determinista de balance a cero (criterio AC-02 en FrenchAmortizationEngine.java).
 
----
+5\. **Patrón Cache-Aside:**
+
+> - SbsAdapter.fetchOfficialBenchmarks utiliza @Cacheable(value = "sbsRates", key = "#currency"), con caché habilitada en la aplicación. GetBankRatesService delega la consulta; no contiene esa anotación. Se almacenan referencias simuladas por moneda. En el TF1 (sección 5.3.4.4, experimento QA-02), el fallback sobre la caché SBS registró un P95 de 5.3 ms (\< 100 ms).
+
+6\. **Patrón Interceptor / Filter (Spring Security 6):**
+
+> - JwtAuthFilter extiende OncePerRequestFilter y procesa el Bearer Token mediante JwtTokenProvider, estableciendo la autenticación en SecurityContextHolder. SecurityConfig declara sesiones STATELESS y restricciones por roles CLIENT/REALTOR. Se documenta la implementación; en el TF1, JwtAuthenticationFilterTest, JwtTokenProviderTest y las suites \*AdversarialIT verifican el rechazo de tokens inválidos y la autorización por recurso.
+
+![Figura 5.7. Catálogo interactivo de endpoints REST en Swagger UI](Resources/tf1/word-07c8f6149c75.png)
+
+Figura 5.9. Catálogo interactivo de endpoints REST en Swagger UI (/swagger-ui.html).
 
 #### Trazabilidad Táctica - Driver Arquitectónico
+
 La siguiente tabla formal establece la correspondencia directa entre cada **Driver Arquitectónico** definido en el Capítulo IV, la **Táctica Arquitectónica** seleccionada, el **Patrón de Diseño o Componente** en código y las **Clases de Referencia** en el repositorio del backend:
 
-| Driver Arquitectónico | Táctica Empleada | Patrón de Diseño / Componente en Código | Clase(s) de Referencia |
-|---|---|---|---|
-| **Driver 1: Seguridad (ASR-SEC / QA-03)** | **Autenticar Actores (Authenticate Actors):** Verificación de identidad digital sin almacenamiento de sesión en servidor. | *Stateless Authentication Pattern* & *JWT Bearer Token Filter* | `SecurityConfig`, `JwtTokenProvider`, `JwtAuthFilter`, `AuthController` |
-| **Driver 1: Seguridad (ASR-SEC / QA-03)** | **Autorizar Actores (Authorize Actors):** Restricción de acceso a recursos de simulación y cotización según perfil de usuario. | *Role-Based Access Control (RBAC)* & *Method Security* (`@PreAuthorize`) | `SecurityConfig`, `SimulationController`, `BankRatesController` |
-| **Driver 1: Seguridad (ASR-SEC / QA-03)** | **Cifrar Datos Sensibles (Encrypt Sensitive Data):** Hashing seguro de contraseñas de usuarios registrados. | *Salted Password Hashing* con algoritmo BCrypt (cost factor 10) | `SecurityConfig.passwordEncoder()`, `CustomUserDetailsService` |
-| **Driver 2: Rendimiento y Precisión (ASR-PERF / QA-01, AC-01)** | **Aritmética de Precisión Arbitraria:** Eliminación de errores de punto flotante binario en cálculos financieros. | *Value Object* inmutable & Aritmética `BigDecimal` (escala 6 para tasas, `HALF_EVEN` a 2 decimales para dinero) | `FrenchAmortizationEngine`, `Installment`, `FinancialMetrics` |
-| **Driver 2: Rendimiento y Precisión (ASR-PERF / AC-02)** | **Reconciliación de Balance Final a Cero:** Liquidación determinista del saldo insoluto en la última cuota sin ocultar desfaces. | *Final Period Balancing Algorithm* (amortización = saldo inicial en cuota final) | `FrenchAmortizationEngine.calculateSchedule()` |
-| **Driver 2: Rendimiento y Precisión (ASR-PERF / QA-01)** | **Reducción de Latencia por Caché:** Respuestas sub-100 ms para consultas frecuentes de tasas de mercado. | *Cache-Aside Pattern* (`@Cacheable("sbsBenchmarks")`) | `GetBankRatesService`, `BankRatesController` |
-| **Driver 2: Rendimiento y Precisión (ASR-PERF / AC-01)** | **Cálculo Numérico Determinista en Memoria:** Resolución rápida de raíces para TIR mensual y TCEA. | *Bisection Root-Finding Algorithm* (tolerancia $< 10^{-7}$) | `FinancialMetricsCalculator.calculateTir()` |
-| **Driver 3: Modificabilidad e Interoperabilidad (ASR-MOD / CON-06)** | **Inversión de Dependencias:** Núcleo de negocio desacoplado de bases de datos, web y servicios externos. | *Hexagonal Architecture (Ports & Adapters)* | `CalculateScheduleUseCase`, `BankingIntegrationPort`, `QuotationRepositoryPort` |
-| **Driver 3: Modificabilidad e Interoperabilidad (ASR-MOD / QA-02)** | **Encapsular Integraciones Externas:** Aislamiento de formatos propietarios de BCP e Interbank mediante capas anticorrupción. | *Adapter Pattern* & *Composite Dispatcher* con fallback a SBS | `BankingIntegrationCompositeAdapter`, `BcpBankingAdapter`, `InterbankBankingAdapter`, `SbsAdapter` |
-| **Driver 3: Modificabilidad e Interoperabilidad (ASR-MOD)** | **Desacoplamiento de Persistencia:** Intercambiabilidad del motor de persistencia relacional sin alterar casos de uso. | *Repository Pattern* con Spring Data JPA | `QuotationRepositoryPort`, `QuotationRepositoryAdapter`, `QuotationJpaRepository` |
-| **Driver 3: Modificabilidad e Interoperabilidad (ASR-MOD)** | **Verificación Automatizada de Aislamiento:** Cumplimiento continuo de reglas arquitectónicas en compilación. | *Architecture-as-Code* con ArchUnit 1.3.0 | `HexagonalArchitectureTest` |
+| **Driver Arquitectónico** | **Táctica Empleada** | **Patrón de Diseño / Componente en Código** | **Clase(s) de Referencia** |
+| --- | --- | --- | --- |
+| **QA-03 Seguridad (ASR-SEC)** | Autenticar Actores (Authenticate Actors): Verificación de identidad digital sin almacenamiento de sesión en servidor mediante JWT HS256, validada con JwtTokenProviderTest (TC-SEC-01 a TC-SEC-04) y revocación en api-gateway. | *Stateless Authentication Pattern* & *JWT Bearer Token Filter* | SecurityConfig, JwtTokenProvider, JwtAuthFilter, AuthController |
+| **QA-03 Seguridad (ASR-SEC)** | Restricción por roles CLIENT/REALTOR y autorización por propietario/participante verificada mediante \*AdversarialIT y los 20 vectores de QA-03. | RBAC en SecurityFilterChain y controles del backend. | SecurityConfig, SimulationController, BankRatesController |
+| **QA-03 Seguridad (ASR-SEC)** | Proteger contraseñas mediante hashing BCrypt; no equivale a cifrado reversible. | *Salted Password Hashing* con algoritmo BCrypt (cost factor 10) | SecurityConfig.passwordEncoder(), CustomUserDetailsService |
+| **Exactitud (AC-01, AC-02, CON-04 / ASR-PERF)** | Controlar importes y redondeo con BigDecimal en todo el cálculo; contraste con referencias independientes (FinanceReferenceTest). | *BigDecimal con MathContext.DECIMAL128 y HALF\_EVEN monetario a dos decimales; sin double ni Math.pow.* | FrenchAmortizationEngine, FinancialMetricsCalculator, Installment, FinancialMetrics |
+| **Exactitud (AC-02 / ASR-PERF)** | Reconciliación de Balance Final a Cero: Liquidación determinista del saldo insoluto en la última cuota sin ocultar desfaces. | *Final Period Balancing Algorithm* (amortización = saldo inicial en cuota final) | FrenchAmortizationEngine.calculateSchedule() |
+| **QA-02 Disponibilidad (ASR-AVL)** | Almacenar referencias simuladas por moneda en caché local (sbsRates) como respaldo ante caída externa; latencia de fallback verificada con P95 = 5.3 ms (\< 100 ms) en QA-02. | *Spring Cache: @Cacheable(value = "sbsRates", key = "#currency").* | SbsAdapter.fetchOfficialBenchmarks; caché habilitada en CrediCasaApplication. |
+| **Exactitud (AC-01 / ASR-PERF)** | Resolver TIR numéricamente con tolerancia explícita; resultados contrastados con referencias independientes. | Bisección acotada en BigDecimal para la TIR (tolerancia 10⁻²⁸, hasta 256 iteraciones) e iteración de Newton para la TEM (tolerancia 10⁻³², hasta 100 iteraciones). | FinancialMetricsCalculator: solveIrr y calculateMetrics. |
+| **QA-04 Modificabilidad (ASR-MOD / CON-06)** | Inversión de Dependencias: Núcleo de negocio desacoplado de bases de datos, web y servicios externos. | *Hexagonal Architecture (Ports & Adapters)* | CalculateScheduleUseCase, BankingIntegrationPort, QuotationRepositoryPort |
+| **CON-06 / QA-04 Interoperabilidad (ASR-MOD)** | Traducir respuestas simuladas BCP, Interbank y SBS. Conexión con APIs reales pendiente. | Adapter y Composite Dispatcher con alternativa SBS, también simulada. | BankingIntegrationCompositeAdapter, BcpBankingAdapter, InterbankBankingAdapter, SbsAdapter |
+| **QA-04 Modificabilidad (ASR-MOD)** | Desacoplamiento de Persistencia: Intercambiabilidad del motor de persistencia relacional sin alterar casos de uso. | *Repository Pattern* con Spring Data JPA | QuotationRepositoryPort, QuotationRepositoryAdapter, QuotationJpaRepository |
+| **QA-04 Modificabilidad (ASR-MOD)** | Gobernanza automatizada de dependencias entre capas con ArchUnit 1.3.0 (5 reglas en el TP1, ampliadas a 7 reglas por microservicio = 35/35 en el TF1 y validadas mediante mutación en QA-04). | *Architecture-as-Code* con ArchUnit 1.3.0 | HexagonalArchitectureTest |
 
-<p align="center">
-  <img src="Resources/capitulo-5/post_simulation_calculate_response.png" alt="Figura 5.8. Respuesta JSON con cronograma de amortización y balance verificado a cero" width="850">
-</p>
+![Figura 5.8. Respuesta JSON con cronograma de amortización y balance verificado a cero](Resources/tf1/word-ead57d2ffc0f.png)
 
-<p align="center"><em>Figura 5.8. Petición POST a /api/v1/simulations/calculate y respuesta JSON con cronograma y saldo final verificado a 0.00.</em></p>
+Figura 5.10. Petición POST a /api/v1/simulations/calculate y respuesta JSON con cronograma y saldo final verificado a 0.00.
 
----
+**Actualización al cierre del Sprint 4 (TF1)**
+
+Los patrones del TP1 se mantienen dentro de cada microservicio. La descomposición añade los siguientes, comprobables en el código del backend 2.0.0:
+
+| **Patrón** | **Implementación** | **Servicio** | **Driver** |
+| --- | --- | --- | --- |
+| Ports & Adapters | Paquetes domain, application, infrastructure e interfaces en cada servicio, verificados por HexagonalArchitectureTest. | MS-1 a MS-5 | QA-04 |
+| API Gateway | Spring Cloud Gateway con rutas /api/v1/**, CORS central, X-Correlation-Id, límite de intentos de login y bloqueo de /api/v1/internal/**. | api-gateway | QA-03 |
+| Strategy | Interfaz AmortizationStrategy implementada por FrenchAmortizationEngine. | MS-3 | QA-01, QA-04 |
+| Anti-Corruption Layer + Circuit Breaker | ExternalBankRatesClient y ResilientMarketRatesProvider con @CircuitBreaker y @TimeLimiter; adaptador SUNARP con circuito propio. | MS-2, MS-3 | QA-02 |
+| Transactional Outbox / Idempotent Inbox | outbox\_events en quotation y inbox\_events en communication; cola credicasa.notifications.dlq para mensajes inválidos. | MS-4 → MS-5 | QA-02 |
+| Database-per-Service | Cinco bases PostgreSQL con usuario propio y Flyway independiente; sin claves foráneas entre servicios. | MS-1 a MS-5 | PA-05 |
+| Immutable Snapshot | QuotationVersion sellada con SHA-256; PDF (OpenPDF) y XLSX se generan desde el mismo snapshot. | MS-4 | US21, US22 |
 
 ### 5.1.3. Pattern Based Custom Software Library
 
 Con la finalidad de promover la reutilización de código, evitar redundancias y unificar las respuestas a través de los diferentes componentes de la plataforma CrediCasa, el backend implementa componentes transversales estandarizados:
 
-1. **Gestor Canónico de Errores y Excepciones HTTP (RFC 7807 Problem Details):**
-   La clase `RestExceptionHandler` decorada con `@RestControllerAdvice` captura de manera centralizada las excepciones de validación de entrada (`MethodArgumentNotValidException`), errores de parámetros (`IllegalArgumentException`) y violaciones de seguridad. En lugar de retornar trazas de error desestructuradas o mensajes genéricos, genera respuestas tipadas basadas en el estándar industrial **RFC 7807 (Problem Details for HTTP APIs)** utilizando `org.springframework.http.ProblemDetail`. Esto garantiza que los clientes frontend (Angular/React) reciban códigos de error semánticos, marcas temporales y listas de violaciones de validación en una estructura JSON homogénea.
+1\. Gestor de errores HTTP con contrato ErrorResponse:
 
-2. **Configuración Global Reutilizable de OpenAPI 3.0 (`OpenApiConfig`):**
-   Define de forma centralizada la metadata del microservicio, incluyendo la descripción de los tres drivers arquitectónicos (ASR-SEC, ASR-PERF, ASR-MOD) y la especificación del esquema de seguridad HTTP Bearer (`BearerAuth`). Al inyectar un bean de tipo `OpenAPI`, todos los controladores REST del sistema quedan automáticamente suscritos al contrato global de autenticación, permitiendo a los desarrolladores probar endpoints protegidos directamente desde Swagger UI ingresando el token JWT obtenido del endpoint `/api/v1/auth/login`.
+RestExceptionHandler utiliza @RestControllerAdvice y un ErrorResponse propio, definido como record con los campos status, error, message, timestamp y validationErrors. No utiliza ProblemDetail ni implementa el formato RFC 7807 como contrato de respuesta. El manejador convierte IllegalArgumentException en HTTP 400 y trata errores de validación; la consistencia de los errores y los fallos de seguridad requiere las pruebas de API propuestas.
 
-3. **Value Objects Financieros Inmutables:**
-   Las clases `BalloonPayment`, `GracePeriod`, `Installment` y `FinancialMetrics` han sido diseñadas bajo el principio de inmutabilidad (Effective Java Item 17). Los métodos factoría estáticos (como `GracePeriod.none()`, `GracePeriod.of(type, months)`, `BalloonPayment.none()`) centralizan la lógica de creación y garantizan la validez del estado interno antes de ser manipulados por el motor de cálculo.
+Consulta por ID: GET /api/v1/simulations/{id} devuelve 200 cuando la cotización existe. Si el UUID es válido pero no se encuentra, getById lanza IllegalArgumentException, que RestExceptionHandler transforma en 400. Swagger documenta 404 para ese caso; por tanto, existe una discrepancia entre el contrato anotado y el código. Este comportamiento se determina por revisión estática, sin una nueva ejecución del endpoint. La corrección del backend deberá distinguir el recurso inexistente mediante una excepción específica y un manejador 404, alinear OpenAPI y agregar una prueba de contrato. En este informe se corrige la descripción; esa modificación del código sigue pendiente.
 
----
+**Nota:** esta incidencia del corte TP1 fue resuelta en los Sprints 2 y 3 al adoptar excepciones específicas 404 y respuestas RFC 7807 centralizadas en credicasa-shared-kernel, como se detalla en la actualización inferior.
+
+2\. **Configuración Global Reutilizable de OpenAPI 3.0 (OpenApiConfig):**
+
+OpenApiConfig define la información del backend core y el esquema HTTP Bearer. Springdoc genera la documentación de los controladores y Swagger UI permite enviar tokens de autenticación. Esto documenta los contratos disponibles; no acredita una separación operativa en varios microservicios.
+
+3\. **Value Objects Financieros Inmutables:**
+
+Las clases BalloonPayment, GracePeriod, Installment y FinancialMetrics han sido diseñadas bajo el principio de inmutabilidad (Effective Java Item 17). Los métodos factoría estáticos (como GracePeriod.none(), GracePeriod.of(type, months), BalloonPayment.none()) centralizan la lógica de creación y garantizan la validez del estado interno antes de ser manipulados por el motor de cálculo.
+
+**Actualización al cierre del Sprint 4 (TF1)**
+
+El gestor de errores con ErrorResponse descrito arriba fue reemplazado en el Sprint 3 por respuestas RFC 7807 (ProblemDetail, application/problem+json). En el Sprint 4 los componentes reutilizables se trasladaron a una librería Maven propia, com.fidiacorp:credicasa-shared-kernel:2.0.0-SNAPSHOT, que usan los cinco microservicios y el gateway. La librería tiene 46 pruebas, 100 % de cobertura de líneas y 98.73 % de ramas.
+
+| **Paquete** | **Contenido** | **Uso** |
+| --- | --- | --- |
+| error / web | ProblemDetailExceptionHandler (RFC 7807 con correlationId, timestamp y errores por campo), CorrelationIdFilter, InternalApiGuardFilter y OutboundHeadersInterceptor. | Errores uniformes, trazabilidad y protección de la API interna. |
+| security | JwtTokenIssuer, JwtTokenValidator, JwtAuthenticationFilter, RevocationChecker y StatelessSecuritySupport. | Autenticación sin estado idéntica en todos los servicios. |
+| money / finance / json | Money, Currency, FinancialMath y PlainDecimalSerializer. | Importes y tasas con BigDecimal serializados como cadenas exactas. |
+| events | IntegrationEvent, CreditOfferIssuedEvent, QuotationVersionIssuedEvent y EventTopology. | Contrato común de eventos en RabbitMQ. |
 
 ### 5.1.4. Framework Pattern Driven Refactoring Report
 
-Durante la fase de construcción y maduración del backend, el equipo ejecutó refactorizaciones sistemáticas guiadas por patrones arquitectónicos para asegurar que la implementación satisfaga estrictamente los drivers de calidad del Capítulo IV:
+Este apartado relaciona decisiones de implementación verificables con los patrones del diseño. El historial disponible no permite reconstruir todas las versiones anteriores; los riesgos descritos no se presentan como defectos históricos demostrados. Se diferencia el estado actual de las mejoras y validaciones pendientes.
 
-- **RF-01: Migración Integral de Punto Flotante Primitivo a Aritmética Determinista `BigDecimal`:**
-  - *Problema previo:* Las primeras versiones prototipo utilizaban tipos primitivos `double` y `float` para calcular cuotas e intereses, lo que generaba errores acumulados de representación binaria (e.g. residuos de `0.000000000004` o saldos finales como `0.02` en plazos extensos de 240 a 360 meses), violando el criterio AC-02.
-  - *Refactorización aplicada:* Se refactorizó el 100% de los cálculos matemáticos en `FrenchAmortizationEngine` y `FinancialMetricsCalculator` para operar con `BigDecimal` y `MathContext.DECIMAL128`. Se fijó la escala de tasas de interés en 6 decimales y la de valores monetarios en 2 decimales con redondeo banquero `RoundingMode.HALF_EVEN`, garantizando liquidación exacta a 0.00 al cierre del crédito (ASR-PERF).
+- RF-01: Uso de BigDecimal y eliminación de las operaciones en punto flotante:
+
+> - Riesgo identificado: Las operaciones double pueden introducir diferencias de representación y aproximación. El cierre del saldo a cero no prueba por sí solo la exactitud de todos los indicadores financieros.
+>
+> - Estado actual (TF1): FrenchAmortizationEngine y FinancialMetricsCalculator operan solo con BigDecimal en MathContext.DECIMAL128; los importes se presentan con dos decimales y HALF_EVEN y las tasas y métricas conservan la escala de su función. FinanceReferenceTest contrasta los resultados con referencias independientes, y el asistente de recomendación también pasó a BigDecimal (RF-06).
 
 - **RF-02: Aislamiento del Dominio respecto a Entidades de Persistencia JPA:**
-  - *Problema previo:* Inicialmente, las clases de modelo `Quotation` e `Installment` contenían anotaciones `@Entity`, `@Id`, `@OneToMany` y dependencias directas a `jakarta.persistence.*`, lo que provocaba que el modelo de negocio estuviese acoplado al ORM Hibernate y dificultaba las pruebas unitarias puras.
-  - *Refactorización aplicada:* Se crearon entidades de persistencia dedicadas en la capa de infraestructura (`QuotationJpaEntity`, `InstallmentJpaEntity`), manteniendo las clases de dominio (`Quotation`, `Installment`) como POJOs inmutables libres de frameworks. La clase `QuotationRepositoryAdapter` se encarga de la traducción bidireccional entre ambos mundos, satisfaciendo el principio de independencia tecnológica de la Arquitectura Hexagonal (ASR-MOD).
+
+> - Riesgo de diseño: Acoplar Quotation e Installment a anotaciones JPA dificultaría mantener el dominio independiente. No se aporta una revisión anterior que demuestre ese acoplamiento en el proyecto.
+>
+> - Estado observado: QuotationJpaEntity e InstallmentJpaEntity residen en infraestructura y QuotationRepositoryAdapter realiza el mapeo con los modelos de dominio. Las reglas ArchUnit comprueban los límites de dependencia definidos; en el TF1, ScheduleIntegrationTest y PostgresMigrationIT verifican la persistencia transaccional.
 
 - **RF-03: Modernización hacia la Cadena de Filtros Declarativa de Spring Security 6:**
-  - *Problema previo:* La arquitectura de seguridad empleaba configuraciones obsoletas basadas en la extensión de clases deprecadas (`WebSecurityConfigurerAdapter`), lo que complicaba el mantenimiento y limitaba el uso de arquitecturas nativas basadas en lambdas.
-  - *Refactorización aplicada:* Se rediseñó la clase `SecurityConfig` para exponer un bean declarativo de tipo `SecurityFilterChain`, desactivando CSRF por tratarse de una API REST stateless, configurando explícitamente `SessionCreationPolicy.STATELESS` y ubicando `JwtAuthFilter` antes de `UsernamePasswordAuthenticationFilter`. Esta refactorización garantizó que cada petición valide de forma aislada el token JWT sin crear sesiones HTTP en servidor (ASR-SEC).
+
+> - Riesgo de mantenimiento: Las configuraciones antiguas basadas en WebSecurityConfigurerAdapter no corresponden al enfoque actual de Spring Security. No se acredita que el proyecto haya utilizado previamente esa clase.
+>
+> - Estado observado: SecurityConfig expone SecurityFilterChain, configura SessionCreationPolicy.STATELESS e incorpora JwtAuthFilter antes de UsernamePasswordAuthenticationFilter. El componente está implementado; su comportamiento ante tokens y permisos se verifica en el TF1 con JwtAuthenticationFilterTest y las suites \*AdversarialIT.
 
 - **RF-04: Implementación de Gobernanza Arquitectónica como Código con ArchUnit:**
-  - *Problema previo:* La separación en capas dependía únicamente de la disciplina manual del equipo durante los pull requests, existiendo el riesgo de que accidentalmente se inyectaran repositorios o controladores dentro de los servicios de dominio.
-  - *Refactorización aplicada:* Se incorporó la suite `HexagonalArchitectureTest` utilizando ArchUnit 1.3.0 en la fase de pruebas de Maven. Se configuraron 5 reglas automáticas que fallan el build si alguna clase del dominio o aplicación viola los límites de acceso hacia infraestructura o interfaces, garantizando que el diseño arquitectónico se mantenga incorruptible a lo largo del ciclo de vida del software (ASR-MOD).
 
-- **RF-05: Optimización de Consultas JPA mediante Join Fetch para Erradicar $N+1$ Queries:**
-  - *Problema previo:* Al recuperar una cotización que contenía 240 cuotas de amortización, la relación `@OneToMany` ejecutaba una consulta inicial para la cotización y posteriormente 240 consultas individuales en cascada para recuperar cada cuota (`N+1 Selects Problem`), degradando severamente el tiempo de respuesta.
-  - *Refactorización aplicada:* Se diseñó la consulta personalizada `@Query("SELECT q FROM QuotationJpaEntity q LEFT JOIN FETCH q.installments WHERE q.id = :id")` en `QuotationJpaRepository`. Esto permite recuperar la cotización completa y sus 240 registros de amortización en un solo viaje de ida y vuelta a la base de datos (Single Query Round-Trip), reduciendo el tiempo de recuperación de base de datos a menos de 15 ms (ASR-PERF).
+> - Riesgo de diseño: La revisión manual puede pasar por alto dependencias entre paquetes que contradicen los límites arquitectónicos.
+>
+> - Estado observado: HexagonalArchitectureTest incorpora cinco reglas de dependencias ejecutables en la fase de pruebas de Maven. La captura aportada muestra su aprobación. Estas reglas detectan las infracciones que expresan; no garantizan por sí solas todas las propiedades arquitectónicas del sistema.
 
----
+- RF-05: Recuperación del Cronograma mediante Join Fetch:
+
+> - Riesgo de rendimiento: La carga diferida de relaciones puede originar consultas adicionales. No se aportan registros SQL de una versión anterior que acrediten 240 consultas ni una comparación de tiempos.
+>
+> - Estado observado: QuotationJpaRepository declara una consulta LEFT JOIN FETCH para recuperar la cotización y sus cuotas. Se requiere una prueba de integración y registros SQL para comprobar su comportamiento. No se presenta un tiempo menor de 15 ms ni una mejora cuantificada como resultado verificado.
+
+**Actualización al cierre del Sprint 4 (TF1)**
+
+Las refactorizaciones RF-01 a RF-05 corresponden al TP1. Durante los Sprints 3 y 4 se aplicaron las siguientes, consolidadas en el commit 15386d3 de feature/tf1-jgs:
+
+| **ID** | **Problema** | **Refactorización** | **Evidencia** |
+| --- | --- | --- | --- |
+| RF-06 | El asistente de recomendación usaba double y podía mezclar monedas. | Motor del asistente en BigDecimal puro con filtrado estricto por moneda. | 15386d3; AiPropertyRecommendationEngineTest |
+| RF-07 | La exportación XLSX vivía en el dominio y dependía de DTOs de aplicación, lo que violaba las reglas ArchUnit. | Puerto ScheduleExportPort y adaptador OpenXmlScheduleExportAdapter en infraestructura. | 15386d3; HexagonalArchitectureTest |
+| RF-08 | Errores con un ErrorResponse propio y excepciones de seguridad que terminaban en HTTP 500. | Respuestas RFC 7807 con mapeos 403, 404, 409 y 422; luego centralizadas en el shared kernel. | 15386d3; OpenApiContractTest |
+| RF-09 | Verificación SUNARP, verificación de pagos y mensajería permitían accesos de terceros (BOLA/IDOR). | Comprobación de propietario, referencia HMAC con tarifa fija y conversaciones con membresía estricta (migración V10). | 15386d3; SecurityAdversarialIT |
+| RF-10 | Un único backend con una base y claves foráneas entre contextos. | Agregador Maven de siete módulos, cinco bases aisladas y API interna protegida con X-Internal-Token. | 15386d3; PostgresMigrationIT por servicio |
+| RF-11 | Las notificaciones se creaban dentro de la misma llamada que emitía la oferta. | Transactional Outbox en quotation e Idempotent Inbox con DLQ en communication. | 15386d3; OutboxRelayIT y NotificationInboxIT |
 
 ## 5.2. Software Configuration Management
 
-La gestión de configuración de CrediCasa articula tres repositorios independientes bajo control de versiones con Git: informe de arquitectura, backend core y aplicación frontend. Se aplica una rigurosa disciplina de configuración reproducible para garantizar que cualquier miembro del equipo, evaluador o entorno de integración continua pueda compilar, probar y desplegar los artefactos sin discrepancias entre plataformas.
+**Estado final (TF1):** el backend se descompuso en cinco microservicios Maven con api-gateway y credicasa-shared-kernel (5.3.4, ADR-004), y las revisiones finales se publicaron en feature/tf1-jgs (backend de 15386d3 a 706fbff; frontend de d7c69e3 a e8fbd75). Los apartados 5.2.1 y 5.2.2 conservan además el corte del TP1 del 8 de octubre de 2026 como registro histórico.
+
+La gestión de configuración de CrediCasa comprende tres repositorios independientes: informe, backend y frontend. Este corte corresponde al 8 de octubre de 2026. Los archivos de construcción, configuración y pruebas se utilizan como evidencia de lo implementado; los diagramas del capítulo IV describen una arquitectura objetivo cuyo despliegue completo todavía no está acreditado.
 
 ### 5.2.1. Software Development Environment Configuration
 
-La plataforma tecnológica de desarrollo se compone de los siguientes entornos estandarizados y verificados:
+| **Componente** | **Configuración comprobada** | **Archivo de referencia** |
+| --- | --- | --- |
+| Backend | Java 21; Spring Boot 3.3.4; Maven; artefacto com.fidiacorp:credicasa-backend:1.0.0-SNAPSHOT. | pom.xml |
+| API y validación | Spring Web, Jakarta Validation, Spring Security y JJWT 0.12.6. | pom.xml, controladores REST y paquete infrastructure/security |
+| Persistencia | Spring Data JPA y PostgreSQL; H2 está declarado como dependencia, sin un perfil de pruebas H2 versionado en el corte. | pom.xml, src/main/resources/application.yml |
+| Pruebas | JUnit 5 mediante Spring Boot Test y ArchUnit 1.3.0. | src/test/java |
+| Documentación de API | Springdoc 2.6.0; OpenAPI en /v3/api-docs y Swagger UI en /swagger-ui.html. | pom.xml, OpenApiConfig.java, application.yml |
+| Contenedores | Construcción con Maven 3.9.9 y Temurin 21; ejecución con JRE 21; PostgreSQL 16 Alpine. | Dockerfile, docker-compose.yml |
+| Frontend | Vue 3.5, Vue Router 5.4, PrimeVue 5, Vite 8.3 y Tailwind CSS 4.3, según los rangos declarados. | package.json, package-lock.json, vite.config.js |
 
-| Componente | Configuración comprobada | Archivo de referencia |
-|---|---|---|
-| **Backend Core** | Java 21 LTS (Oracle OpenJDK / Eclipse Temurin); Spring Boot 3.3.4; Maven 3.9.x; artefacto `com.fidiacorp:credicasa-backend:1.0.0-SNAPSHOT`. | `pom.xml`, `.mvn/wrapper/maven-wrapper.properties` |
-| **API & Seguridad** | Spring Web, Jakarta Validation 3.0, Spring Security 6.3, JJWT 0.12.6, TOTP RFC 6238 con cifrado AES-256-GCM. | `pom.xml`, controladores REST y paquete `infrastructure/security` |
-| **Persistencia & Migraciones** | Spring Data JPA; PostgreSQL 16; Flyway Core y Flyway PostgreSQL 10.10.0; validación estricta de esquema Hibernate (`ddl-auto: validate`). | `pom.xml`, `src/main/resources/application.yml`, scripts `src/main/resources/db/migration/V1..V7` |
-| **Testing Backend** | JUnit 5 (Jupiter), Spring Boot Test, H2 Database en memoria para pruebas de integración, Mockito, ArchUnit 1.3.0, Cucumber JVM 7.18 (`sprint2.feature`). | `pom.xml`, `src/test/java`, `src/test/resources/application.properties` |
-| **Documentación de API** | Springdoc OpenAPI Starter WebMvc UI 2.6.0; especificación OpenAPI 3.0 en `/v3/api-docs` y Swagger UI en `/swagger-ui.html`. | `pom.xml`, `ApiContractDocumentation.java`, `OpenApiConfig.java` |
-| **Contenedores & Base de Datos** | Docker Engine 24+ y Docker Compose v2; imagen PostgreSQL 16 Alpine; servidor aislado Zonky PostgreSQL 16.14 para pruebas de migración. | `Dockerfile`, `docker-compose.yml`, `docs/deployment.md` |
-| **Frontend Web** | Node.js 22+ (validado con Node.js 24 LTS); pnpm 12.15.0; Vue 3.5; Vue Router 5.4; Vite 8.3; Tailwind CSS 4.3; Playwright Test 1.64.1. | `package.json`, `pnpm-lock.yaml`, `vite.config.js`, `playwright.config.js` |
+**Preparación del backend.** Se requiere JDK 21 y Maven para compilar directamente. Desde la raíz del repositorio se ejecuta mvn clean test para la suite disponible y mvn clean package para producir el JAR. Para ejecutar sin contenedores se configura PostgreSQL y se utiliza mvn spring-boot:run. Estos comandos describen el procedimiento reproducible; la evidencia de ejecución existente se presenta en 5.3.1.3 y 5.3.1.4.
 
-**Preparación y ejecución del backend:**
-1. **Requisitos:** JDK 21 instalado y configurado en `JAVA_HOME`.
-2. **Variables de entorno:** Configurar en `.env` o variables del sistema:
-   - `SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/credicasa_db`
-   - `SPRING_DATASOURCE_USERNAME=credicasa_user`
-   - `SPRING_DATASOURCE_PASSWORD=<contraseña_segura>`
-   - `JWT_SECRET=<clave_utf8_minimo_32_bytes>`
-   - `TWO_FACTOR_ENCRYPTION_KEY=<base64_32_bytes_aleatorios>` (generable con `openssl rand -base64 32`)
-   - `CORS_ALLOWED_ORIGINS=http://localhost:5173,http://127.0.0.1:5173`
-3. **Compilación y pruebas:**
-   - Ejecutar la suite completa en memoria (H2 + ArchUnit + Cucumber): `mvn verify`
-   - Ejecutar la validación aislada de migraciones PostgreSQL 16: `mvn -Ppostgres-migrations verify`
-   - Iniciar el servicio en desarrollo: `mvn spring-boot:run`
+**Preparación con contenedores.** El archivo Compose define PostgreSQL y el backend. docker compose up --build construye y levanta ambos servicios; docker compose ps permite revisar su estado y docker compose logs credicasa-backend permite consultar el arranque. PostgreSQL debe superar su comprobación de disponibilidad antes de iniciar el backend. No se ha adjuntado una captura de ejecución de Compose.
 
-**Preparación y ejecución del frontend:**
-1. **Requisitos:** Node.js >= 22.12.0 y gestor de paquetes **pnpm 12.15.0** (obligatorio según las políticas de desarrollo seguro del proyecto). No se utiliza `npm` ni `yarn`.
-2. **Instalación inmutable:**
-   ```bash
-   pnpm install --frozen-lockfile --ignore-scripts
-   ```
-3. **Ejecución y pruebas:**
-   - Servidor de desarrollo con recarga en caliente: `pnpm dev` (por defecto en `http://localhost:5173`).
-   - Pruebas unitarias de controladores, validaciones y modelos: `pnpm test:unit` (ejecuta 36 pruebas nativas mediante `node --test tests/*.test.js`, con 100% de aprobación en ~730 ms).
-   - Pruebas de aceptación E2E en navegador real: `pnpm test:e2e` (orquesta el fixture de backend y ejecuta los 6 recorridos de usuario con Playwright en ~10.6 s).
-   - Compilación para producción: `VITE_API_BASE_URL=/api/v1 pnpm build` (genera el bundle optimizado en `dist/` en ~550 ms).
+**Preparación del frontend.** La instalación reproducible se realiza con npm ci; npm run dev inicia Vite, npm run build genera el artefacto y npm run preview permite revisar una construcción. El código actual incluye una vista inicial y un layout. La inspección de src/main.js detecta referencias a router, PrimeVue y Material sin sus importaciones; además, Material requiere resolver el preset correspondiente. En layout.vue, la lista del menú está en un bloque \<script\> sin exposición al template. Estas incidencias deben corregirse antes de declarar validada la ejecución del frontend. Su corrección queda fuera de esta actualización documental.
+
+**Actualización al cierre del Sprint 4 (TF1)**
+
+| **Categoría** | **Herramienta** | **Versión verificada** | **Uso** |
+| --- | --- | --- | --- |
+| Backend | Java (JBR) y Apache Maven | JBR 25.0.3 con --release 21; Maven 3.9.11 | Compilación y pruebas de los siete módulos. |
+| Frameworks | Spring Boot, Spring Cloud Gateway, Resilience4j, springdoc, OpenPDF | 3.3.4; 2023.0.3; 2.2.0; 2.6.0; 2.0.3 | Microservicios, gateway, tolerancia a fallos, OpenAPI y PDF. |
+| Frontend | Node.js, pnpm, Vue, Vite, Tailwind CSS | Node 24.11.1; Vue 3.5; Vite 8.3; Tailwind 4.3 | SPA y pruebas unitarias. |
+| Datos y mensajería | PostgreSQL, RabbitMQ, WireMock | 16 (alpine); 3.13; 3.9.1 | Cinco bases, broker de eventos y proveedor bancario simulado. |
+| Contenedores | Docker Desktop y Docker Compose | Docker 29.9.3; Compose 5.7.0 | Stack local de diez contenedores. |
+| Pruebas | JUnit 5, ArchUnit, Cucumber, JaCoCo, Playwright | —; 1.3.0; 7.18.1; 0.8.12; 1.64.1 | Pruebas unitarias, de arquitectura, BDD, cobertura y E2E. |
+| Experimentos | grafana/k6, postman/newman, scripts Node.js | Imágenes Docker oficiales | QA-01 a QA-04. |
+| Nube | Azure Bicep | infra/azure/main.bicep | Infraestructura como código para 5.4.2. |
+| Gestión de proyecto | Trello / GitHub Projects | SaaS Web | Gestión del Product Backlog, Sprint Backlogs y tablero Kanban |
+| Requisitos y UX | UXPressia, LucidChart / Miro | SaaS Web | User Personas, Empathy Maps, Impact Map, Scenario Maps y diagramas |
+| Diseño de producto | Figma | SaaS Web | Prototipado de interfaces web y móvil Android |
+| Documentación y API | Microsoft Word, Swagger/OpenAPI, Postman | Escritorio / SaaS | Elaboración del informe técnico, especificación OpenAPI 3.0 y validación manual de endpoints |
+
+Arranque local del stack: desde FidiaCorp-backend se ejecuta docker compose up --build -d y luego docker compose ps; el FrontEnd se construye dentro del mismo Compose. Para desarrollo de la SPA se usa pnpm dev con VITE_API_BASE_URL apuntando a http://localhost:8080/api/v1.
+
+Sitios oficiales de las herramientas: Java/OpenJDK (https://openjdk.org), Apache Maven (https://maven.apache.org), Spring Boot (https://spring.io/projects/spring-boot), Spring Cloud Gateway (https://spring.io/projects/spring-cloud-gateway), Resilience4j (https://resilience4j.readme.io), springdoc (https://springdoc.org), Node.js (https://nodejs.org), pnpm (https://pnpm.io), Vue (https://vuejs.org), Vite (https://vite.dev), Tailwind CSS (https://tailwindcss.com), PostgreSQL (https://www.postgresql.org), RabbitMQ (https://www.rabbitmq.com), WireMock (https://wiremock.org), Docker (https://www.docker.com), JUnit 5 (https://junit.org/junit5), ArchUnit (https://www.archunit.org), Cucumber (https://cucumber.io), JaCoCo (https://www.jacoco.org), Playwright (https://playwright.dev), k6 (https://k6.io), Newman (https://github.com/postmanlabs/newman), Trello (https://trello.com), GitHub (https://github.com), UXPressia (https://uxpressia.com), LucidChart (https://www.lucidchart.com), Miro (https://miro.com), Figma (https://www.figma.com), Swagger (https://swagger.io), Postman (https://www.postman.com) y Azure Bicep (https://learn.microsoft.com/azure/azure-resource-manager/bicep/).
 
 ### 5.2.2. Source Code Management
 
-La gestión del código fuente se organiza bajo la metodología **GitFlow** en tres repositorios públicos dentro de la organización oficial de GitHub:
+| **Entregable** | **Repositorio** | **Rama y revisión observadas** |
+| --- | --- | --- |
+| Informe | [FidiaCorp-report](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report) | Base main en ca499d3; develop local sincronizado con esa revisión antes de completar este documento. |
+| Backend | [FidiaCorp-backend](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend) | Corte TP1: main, revisión 90e52b6. Cierre TF1: feature/tf1-jgs, de 15386d3 a 706fbff (cabeza publicada). |
+| Frontend | [FidiaCorp-FrontEnd](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd) | Corte TP1: develop, revisión c446221. Cierre TF1: feature/tf1-jgs, de d7c69e3 a e8fbd75 (cabeza publicada). |
 
-| Entregable | Repositorio Oficial | Rama y revisión auditadas |
-|---|---|---|
-| **Informe de Arquitectura** | [FidiaCorp-report](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report) | Rama `feature/sprint2-report-remediation` originada de `develop` (base `ca499d3`). |
-| **Backend Core** | [FidiaCorp-backend](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend) | Rama `develop`, revisión `8cd35af` (merge final de Task 18: `feature/sprint2-deployment`). |
-| **Frontend Web** | [FidiaCorp-FrontEnd](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd) | Rama `develop`, revisión `c4fefcb` (merge final de Task 19: `feature/sprint2-deployment`). |
+Se adopta la convención main para versiones integradas, develop para integración del trabajo, feature/\<funcionalidad\> para cambios acotados, release/\<versión\> para estabilizar una entrega antes de integrarla en main y hotfix/\<incidencia\> para correcciones urgentes que parten de main y se integran de vuelta en main y develop (modelo GitFlow; Driessen, 2010). Las ramas existentes no acreditan por sí solas un proceso completo de revisión: la aprobación de pull requests, protección de ramas y ejecución de controles automáticos requiere evidencia adicional. Las versiones liberadas en las ramas release/\* y sus etiquetas Git siguen la especificación Semantic Versioning 2.0.0 (vMAJOR.MINOR.PATCH, por ejemplo v1.0.0 para el núcleo monolítico inicial y v2.0.0 para la arquitectura de cinco microservicios del TF1; Preston-Werner, s.f.).
 
-**Estructura de Ramas y Política GitFlow:**
-- `main`: Aloja las versiones productivas estables y etiquetadas (tags) correspondientes a los hitos de entrega del curso (TP1, TF).
-- `develop`: Rama central de integración continua donde convergen las características validadas del sprint.
-- `feature/<funcionalidad>`: Ramas efímeras creadas para cada tarea técnica del Sprint Backlog. En el Sprint 2 se crearon y fusionaron las ramas:
-  - `feature/frontend-setup`: Adopción de pnpm 12.15, configuración de Vite 8.3 y Tailwind CSS 4.3.
-  - `feature/account-management` (Tasks 3 y 4): Persistencia de cuentas, registro, login y gestión de perfil.
-  - `feature/two-factor-authentication` (Tasks 5 y 6): TOTP RFC 6238, cifrado AES-256-GCM y verificación en login.
-  - `feature/session-logout` (Tasks 7 y 8): Cierre de sesión y revocación persistente de tokens Bearer en base de datos.
-  - `feature/property-management` (Tasks 9 y 10): Catálogo persistido, filtros multicriterio AND y borrado lógico autorizado.
-  - `feature/credit-offer-notifications` (Tasks 11 y 12): Emisión de ofertas bancarias DEMO y notificaciones por sondeo.
-  - `feature/payment-schedule` (Tasks 13 y 14): Cronogramas de cuotas idempotentes asociados a ofertas y precisión decimal.
-  - `feature/sprint2-testing` (Tasks 15 y 16): Suites de aceptación BDD (Cucumber JVM) y pruebas E2E (Playwright).
-  - `feature/sprint2-api-documentation` (Task 17): Especificación formal OpenAPI 3.0 para 24 endpoints.
-  - `feature/sprint2-deployment` (Tasks 18 y 19): Migraciones Flyway V1-V7, Docker Compose y servidor Nginx para SPA.
+Los cambios se agrupan por responsabilidad, se revisan mediante el diff y se acompañan de una descripción de su verificación. Los mensajes de commit deben identificar el alcance, por ejemplo feat, fix, refactor o docs, sin atribuir a un cambio funcionalidades ajenas. Los lockfiles y archivos de construcción se conservan para reproducibilidad. El informe permite versionar README.md, .gitignore y Resources/, excluyendo archivos locales de IDE y del sistema.
 
-**Convención de Mensajes de Commit (Conventional Commits):**
-Todos los commits respetan la estructura semántica estándar: `<tipo>(<alcance>): <descripción corta en imperativo>`. Los tipos autorizados son `feat` (nueva característica), `fix` (corrección de bug), `test` (pruebas automatizadas), `docs` (documentación técnica), `refactor` (modificación interna sin cambio de comportamiento), `chore` (mantenimiento y herramientas) y `merge` (unión de ramas completadas).
+**Sincronización de este avance.** Se consultó el remoto del informe y se comprobó que origin/develop era antecesor de origin/main. El avance rápido llevó develop local de 79d5f0a a ca499d3, sin crear un commit de merge. Los cambios documentales posteriores quedan pendientes del commit y publicación del equipo; esto no significa que origin/develop ya haya sido actualizado.
 
-<a id="523-source-code-style-guide--conventions"></a>
+**Actualización al cierre del Sprint 4 (TF1)**
+
+Las historias del Sprint 3 se integraron el 15 de noviembre en develop con merge --no-ff desde las ramas feature del equipo (develop en 4b76c06 en el backend y en 5b93bc9 en el frontend). El trabajo posterior (estabilización del Sprint 3, Sprint 4, experimentos e IaC) se consolidó el 27 de noviembre en la rama feature/tf1-jgs, con un commit por repositorio sobre develop: 15386d3 en el backend y d7c69e3 en el frontend. Sobre ellos se registraron commits atómicos en Conventional Commits: ec9e82c, a834be5, 6038d4f, 2f2a458, 5041b9f, 0a7ca8f, 705f96b, de23dbf y 706fbff en el backend, y 9c95ed5 y e8fbd75 en el frontend. Las ramas intermedias feature/stage1-\* y feature/stage2-\* ya no existen; sus identificadores se sustituyeron en este informe por los de feature/tf1-jgs.
+
+Repositorios del proyecto: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report, https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend y https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd.
+
 ### 5.2.3. Source Code Style Guide & Conventions
 
-Las directivas de estilo aplicadas de manera estricta y verificada en el proyecto comprenden:
+Las convenciones se documentan a partir de la organización presente en ambos proyectos y se aplicarán durante la revisión de futuros cambios.
 
-| Aspecto | Convención del proyecto CrediCasa |
-|---|---|
-| **Estructura de Paquetes Java** | Arquitectura Hexagonal estricta: `domain` (modelos, puertos, servicios puros agnósticos de frameworks), `application` (casos de uso y DTOs de transporte inmutables), `infrastructure` (adaptadores JPA, seguridad Spring Security y adaptadores bancarios externos) e `interfaces/rest` (controladores REST, OpenAPI y manejadores globales de excepciones). |
-| **Nomenclatura Java** | Clases e interfaces en `PascalCase` orientadas a roles (`FrenchAmortizationEngine`, `QuotationRepositoryPort`, `TwoFactorController`). Métodos y variables en `camelCase`. Constantes en `UPPER_SNAKE_CASE`. Inyección de dependencias exclusiva por constructor sin `@Autowired` en atributos. |
-| **Cálculo Financiero** | Aritmética determinista de precisión arbitraria mediante `BigDecimal` con escala 6 para tasas efectivas y redondeo bancario `RoundingMode.HALF_EVEN` a 2 decimales para importes monetarios. Se prohíbe el uso de tipos primitivos `float` o `double` para el cómputo del saldo insoluto, garantizando el balance exacto a 0.00 en la última cuota (AC-02). |
-| **Contratos de API REST** | Endpoints agrupados bajo el prefijo `/api/v1`. Rutas en plural y sustantivos en minúsculas (`/properties`, `/offers`). Códigos de estado HTTP semánticos (200 OK, 201 Created con cabecera `Location`, 204 No Content para borrados o revocaciones, 400 Bad Request, 401 Unauthorized, 403 Forbidden y 404 Not Found). Formato RFC 7807 (`ProblemDetail`) para respuestas de error. |
-| **Frontend Vue 3** | Single File Components (SFC) con `<script setup>` y Composition API. Nombres de componentes en `PascalCase` (`TwoFactorSettings.vue`, `NotificationCenter.vue`). Modularización por dominios (`src/account/`, `src/properties/`, `src/offers/`, `src/simulations/`). |
-| **Manejo Seguro del Estado en Cliente** | Almacenamiento de tokens de sesión exclusivamente en `sessionStorage` con clave aislada. Prohibición estricta de persistir contraseñas primarias, claves de recuperación o secretos TOTP en el almacenamiento web del navegador. |
-| **Especificación de Pruebas BDD** | Archivos `.feature` en sintaxis Gherkin (Cucumber), redactados en lenguaje de negocio claro con escenarios declarativos `Given`, `When`, `Then` y etiquetas por historia (`@US02`, `@US03`, etc.). |
+| **Aspecto** | **Convención del proyecto** |
+| --- | --- |
+| Paquetes Java | Minúsculas bajo com.fidiacorp.credicasa, organizados en domain, application, infrastructure e interfaces. |
+| Clases e interfaces | PascalCase, con nombres de responsabilidad: FrenchAmortizationEngine, QuotationRepositoryPort, SimulationController. |
+| Métodos y variables | camelCase; constantes en mayúsculas con guiones bajos. |
+| Inyección de dependencias | Constructores explícitos y dependencia de puertos para acceder a infraestructura desde aplicación. |
+| Contratos REST | DTOs de petición y respuesta separados; validación en la entrada; rutas bajo /api/v1; códigos HTTP según el resultado. |
+| Dominio | Mantener modelos y puertos independientes de infraestructura, aplicación y controladores; verificar las reglas existentes con ArchUnit. |
+| Importes y cálculo | Declarar escala y redondeo. FrenchAmortizationEngine y FinancialMetricsCalculator operan solo con BigDecimal (MathContext.DECIMAL128) y HALF\_EVEN en importes; el dominio financiero no usa double ni Math.pow. |
+| Vue | Componentes por responsabilidad; scripts, templates y estilos separados dentro del SFC; nombres de archivos por función y rutas explícitas. |
+| JavaScript y CSS | Variables y funciones en camelCase, clases CSS descriptivas; evitar duplicaciones de reglas y referencias no importadas. |
+| Comentarios | Explicar decisiones, contratos y restricciones que no sean evidentes; mantenerlos coherentes con el comportamiento real. |
+
+El backend utiliza principalmente indentación de cuatro espacios; el frontend todavía combina estilos de una base inicial. La uniformidad del formato debe acordarse y aplicarse por cambios acotados. No se identificó una configuración versionada de Checkstyle, ESLint o Prettier ni una ejecución que permita afirmar cumplimiento automático de estas convenciones.
+
+**Actualización al cierre del Sprint 4 (TF1)**
+
+- Importes y tasas solo con BigDecimal y redondeo HALF_EVEN; en JSON se serializan como cadenas decimales exactas.
+
+- Errores en formato RFC 7807 (application/problem+json) con correlationId; ningún servicio devuelve trazas de pila.
+
+- Cada servicio respeta la arquitectura hexagonal y no depende de clases de otro contexto; ArchUnit lo comprueba en cada build.
+
+- Escenarios Gherkin (Cucumber, s.f.) etiquetados por historia (@US01 a @US22) y nombres de clases, endpoints y columnas en inglés.
+
+- Mensajes de commit con Conventional Commits (Conventional Commits, s.f.) (feat, fix, refactor, test, docs, build) y alcance por servicio.
+
+- Guías de referencia: Google Java Style Guide (https://google.github.io/styleguide/javaguide.html) para Java, Vue Style Guide (https://vuejs.org/style-guide/) para los componentes, referencia de Gherkin (https://cucumber.io/docs/gherkin/reference/) para los .feature y Conventional Commits 1.0.0 (https://www.conventionalcommits.org/es/v1.0.0/) para los mensajes de commit.
 
 ### 5.2.4. Software Deployment Configuration
 
-La configuración de despliegue asegura que el incremento pueda levantarse de manera idéntica y autónoma tanto en entornos de desarrollo local como en contenedores de producción:
+**Configuración disponible.** El Dockerfile construye el JAR en una etapa Maven y lo copia a una imagen JRE 21. El proceso se ejecuta con un usuario sin privilegios de administrador. El servicio expone el puerto 8080 y define una comprobación sobre Swagger UI. La construcción del contenedor utiliza -DskipTests; por ello, la aprobación de pruebas debe verificarse por separado antes de publicar el artefacto.
 
-**1. Despliegue de Backend y Base de Datos con Docker Compose:**
-El archivo `docker-compose.yml` orquesta los servicios de backend y almacenamiento relacional:
-```yaml
-services:
-  credicasa-backend:
-    build: .
-    ports:
-      - "127.0.0.1:8080:8080"
-    environment:
-      - SPRING_DATASOURCE_URL=jdbc:postgresql://postgres:5432/credicasa_db
-      - SPRING_DATASOURCE_USERNAME=${DB_USER:-credicasa_user}
-      - SPRING_DATASOURCE_PASSWORD=${DB_PASSWORD}
-      - JWT_SECRET=${JWT_SECRET}
-      - TWO_FACTOR_ENCRYPTION_KEY=${TWO_FACTOR_ENCRYPTION_KEY}
-      - CORS_ALLOWED_ORIGINS=${CORS_ALLOWED_ORIGINS:-http://localhost:5173}
-    depends_on:
-      postgres:
-        condition: service_healthy
-  postgres:
-    image: postgres:16-alpine
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-credicasa_user} -d credicasa_db"]
-      interval: 5s
-      timeout: 5s
-      retries: 5
-```
+| **Parámetro** | **Uso en la configuración** |
+| --- | --- |
+| SPRING\_DATASOURCE\_URL | Dirección JDBC; Compose la dirige a postgres:5432/credicasa\_db. |
+| SPRING\_DATASOURCE\_USERNAME, SPRING\_DATASOURCE\_PASSWORD | Credenciales de la base de datos. |
+| DB\_HOST, DB\_PORT, DB\_NAME | Alternativas para construir la URL cuando no se proporciona SPRING\_DATASOURCE\_URL. |
+| JWT\_SECRET, JWT\_EXPIRATION\_MS | Firma y duración del token; los valores de demostración deben sustituirse para un entorno publicado. |
+| SERVER\_PORT | Puerto del backend; la imagen establece 8080. |
+| JAVA\_OPTS | Opciones de memoria y ejecución de la JVM de la imagen. |
 
-**2. Evolución del Esquema Relacional con Flyway:**
-El esquema no depende de generación automática de Hibernate (`hibernate.ddl-auto: validate`). Flyway ejecuta de forma inmutable y secuencial las siguientes 7 migraciones versionadas:
-- `V1__init_schema.sql`: Creación de tablas base de cotizaciones y cronogramas (`quotations`, `installments`).
-- `V2__accounts.sql`: Creación de la tabla `accounts` con roles RBAC y hashing BCrypt de contraseñas.
-- `V3__two_factor.sql`: Estructura para configuración TOTP con columnas para estado pendiente/activo y secreto cifrado.
-- `V4__token_revocation.sql`: Tabla `revoked_tokens` con hash SHA-256 del token y marca de tiempo de expiración.
-- `V5__properties.sql`: Catálogo de inmuebles con `owner_id`, precio 16+2 decimales, etiquetas y marca de borrado lógico (`deleted_at`).
-- `V6__credit_offers_and_notifications.sql`: Tablas `credit_offers` (ofertas bancarias DEMO) y `offer_notifications` (avisos privados con `read_at`).
-- `V7__owned_schedules_precision.sql`: Vinculación de cronogramas generados a usuarios propietarios e integridad de precisión monetaria.
+Compose define una red compartida y un volumen postgres_data. El SQL V1\_\_init_schema.sql se monta en el directorio de inicialización de PostgreSQL; ese mecanismo se ejecuta al inicializar una base vacía. La configuración usa ddl-auto: update; la existencia de la carpeta db/migration no acredita uso de Flyway, que no está declarado en el POM.
 
-**3. Despliegue del Frontend SPA con Nginx:**
-La aplicación web compilada (`dist/`) se empaqueta sobre un servidor Nginx optimizado (`deploy/nginx.conf`). Dado que Vue Router utiliza el modo `HTML5 History API`, Nginx está configurado con la directiva `try_files $uri $uri/ /index.html;` para permitir la navegación directa y la recarga en rutas profundas (`/realState`, `/offers/:id`, `/notifications`, `/profile`) sin generar errores 404 HTTP.
+**Alcance del despliegue.** Se dispone de configuración para un backend y PostgreSQL, junto con capturas de ejecución en localhost:8080. No se encontró un manifiesto de publicación del frontend ni un workflow CI/CD del backend. API Gateway, RabbitMQ, almacenamiento de exportaciones y los demás servicios del capítulo IV son parte del diseño objetivo, no contenedores desplegados por este Compose. El despliegue público de CrediCasa queda pendiente de URL, plataforma y evidencia de publicación propias del proyecto.
 
-**4. Parámetros Críticos y Variables de Entorno del Sistema:**
+**Actualización al cierre del Sprint 4 (TF1)**
 
-| Variable | Descripción y Restricciones Técnicas |
-|---|---|
-| `SPRING_DATASOURCE_URL` | Cadena de conexión JDBC PostgreSQL obligatoria. En Docker apunta a `jdbc:postgresql://postgres:5432/credicasa_db`. |
-| `SPRING_DATASOURCE_USERNAME` / `_PASSWORD` | Credenciales exclusivas del usuario de base de datos; nunca se utilizan valores de respaldo ni usuario root. |
-| `JWT_SECRET` | Clave criptográfica HMAC-SHA256 obligatoria de al menos 32 bytes UTF-8 (256 bits). |
-| `JWT_EXPIRATION_MS` | Período de vigencia del token JWT Bearer en milisegundos (por defecto 86,400,000 ms = 24 horas). |
-| `TWO_FACTOR_ENCRYPTION_KEY` | Clave simétrica de 32 bytes en formato Base64 para el algoritmo AES-256-GCM. Indispensable para cifrar y descifrar los secretos TOTP en reposo. |
-| `CORS_ALLOWED_ORIGINS` | Lista explícita de orígenes web autorizados separada por comas (`http://localhost:5173`). Se rechazan comodines universales (`*`) en endpoints privados. |
-| `SERVER_PORT` | Puerto de escucha HTTP del backend (predeterminado 8080). |
-| `VITE_API_BASE_URL` | URL base de consumo HTTP expuesta para el cliente web (en desarrollo `http://localhost:8080/api/v1`; en producción ruta relativa `/api/v1`). |
+El despliegue local reproducible se define en docker-compose.yml. Cada microservicio tiene un Dockerfile de dos etapas (maven:3.9.11-eclipse-temurin-21 para compilar y eclipse-temurin:21-jre-alpine para ejecutar con un usuario sin privilegios) y un healthcheck real. PostgreSQL crea las cinco bases con docker/postgres/init-databases.sql.
 
----
+| **Contenedor** | **Imagen / build** | **Puerto** | **Función** |
+| --- | --- | --- | --- |
+| postgres | postgres:16-alpine | 127.0.0.1:5433 | Cinco bases y usuarios aislados. |
+| rabbitmq | rabbitmq:3.13-management-alpine | 127.0.0.1:5672 / 15672 | Exchange credicasa.events, cola de notificaciones y DLQ. |
+| external-bank-mock | wiremock/wiremock:3.9.1 | 8090 | Proveedor bancario simulado con escenarios de caída y lentitud. |
+| identity-subscription-service | Dockerfile del módulo | 127.0.0.1:8081 | Cuentas, JWT, TOTP, suscripciones y pagos. |
+| property-catalog-service | Dockerfile del módulo | 127.0.0.1:8082 | Inmuebles, SUNARP y asistente IA. |
+| mortgage-pricing-service | Dockerfile del módulo | 127.0.0.1:8083 | Simulaciones, comparador y tasas con circuit breaker. |
+| quotation-deal-service | Dockerfile del módulo | 127.0.0.1:8084 | Ofertas, versiones, exportaciones y outbox. |
+| communication-notification-service | Dockerfile del módulo | 127.0.0.1:8085 | Avisos, inbox, conversaciones y bloqueos. |
+| api-gateway | Dockerfile del módulo | 8080 | Único punto de entrada a /api/v1 y Swagger agregado. |
+| credicasa-frontend | node:22-alpine → nginx:1.27-alpine | 80 | SPA con proxy /api/ hacia api-gateway:8080. |
+
+![Figura 5.11. Diagrama C4 de despliegue del entorno contenerizado (diez contenedores).](Resources/tf1/word-ebb7f4c850c9.png)
+
+*Figura 5.11. Diagrama C4 de despliegue del entorno contenerizado (diez contenedores).*
 
 ## 5.3. Microservices Implementation
+
+**Estado final (TF1):** el backend se descompuso en cinco microservicios (5.3.4, ADR-004). Los apartados 5.3.1 a 5.3.3 conservan el registro histórico de cada corte; el párrafo siguiente describe el corte del TP1.
 
 El avance implementa un backend core ejecutable que reúne cálculo hipotecario, autenticación de demostración, consulta de ofertas simuladas y persistencia de cotizaciones. Aunque la arquitectura objetivo distribuye responsabilidades en varios servicios, el código examinado corresponde a una aplicación Spring Boot. No se contabilizan sus capas o adaptadores como microservicios independientes.
 
 ### 5.3.1. Sprint 1
 
-La numeración de los apartados del sprint continúa bajo 5.3 para evitar colisiones con 5.1 y 5.2. Se presenta el alcance ejecutado en el corte inicial de arquitectura base (28 de septiembre al 8 de octubre de 2026), priorizando la construcción del núcleo determinista de cálculo financiero, la configuración de la Arquitectura Hexagonal y la verificación automatizada de gobernanza arquitectónica.
+Para el TP1 se registra el alcance planificado de Sprint 1 y el avance técnico disponible. El objetivo propuesto es habilitar acceso a la plataforma, pago de suscripción, registro y búsqueda de inmuebles y comunicación entre participantes mediante US01, US05, US07, US13 y US16. El período 28/09/2026–08/10/2026, las estimaciones y las asignaciones propuestas requieren confirmación del equipo. La revisión de aceptación se controla por historia; la disponibilidad de componentes backend no basta para cerrar el sprint.
 
 #### 5.3.1.1. Sprint Backlog 1
 
-A continuación se presenta el Sprint Backlog del primer incremento técnico, desglosado bajo el estándar del curso en historias de usuario, tareas técnicas, estimación de esfuerzo, responsables y estado de entrega:
+Plan de revisión propuesto. Todas las fechas requieren confirmación; las actividades y la revisión de cierre no se registran como eventos ya realizados.
 
-| **User Story** | | **Work-Item / Task** | | | | | |
-|---|---|---|---|---|---|---|---|
-| **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
-| US01 | Ingreso seguro con credenciales | S1-T01 | Configuración base de Spring Security | Configurar cadena de filtros `SecurityFilterChain` y autenticación sin estado con JJWT | 6 | Diego Pumahualcca | Done |
-| US01 | Ingreso seguro con credenciales | S1-T02 | Implementar AuthController y login en memoria | Desarrollar endpoint `POST /api/v1/auth/login` con validación de credenciales y retorno de Bearer Token | 4 | Diego Pumahualcca | Done |
-| US11 | Cálculo y cronograma de amortización | S1-T03 | Implementar motor financiero francés determinista | Construir `FrenchAmortizationEngine` con `BigDecimal`, convención 30/360, gracia total/parcial, cuotas balón y saldo cero (AC-02) | 12 | Diego Ramos | Done |
-| US11 | Cálculo y cronograma de amortización | S1-T04 | Implementar calculador de métricas SBS | Desarrollar `FinancialMetricsCalculator` para conversión TEA a TEM y resolución numérica de TIR mensual y TCEA por bisección | 8 | Diego Ramos | Done |
-| US11 | Cálculo y cronograma de amortización | S1-T05 | Implementar SimulationController y DTOs | Desarrollar endpoints `POST /simulations/calculate` y `GET /simulations/{id}` con validaciones Jakarta | 6 | Oliver Jonseck | Done |
-| US11 | Cálculo y cronograma de amortización | S1-T06 | Persistencia desacoplada de cotizaciones | Implementar `QuotationRepositoryPort` y `QuotationRepositoryAdapter` con Spring Data JPA y H2/PostgreSQL | 8 | Jesus Godoy | Done |
-| US12 | Consulta de tasas referenciales bancarias | S1-T07 | Implementar adaptadores bancarios simulados | Desarrollar `BankingIntegrationCompositeAdapter`, `BcpBankingAdapter`, `InterbankBankingAdapter` y `SbsAdapter` con caché | 6 | Luis Sebastián Rubio | Done |
-| US12 | Consulta de tasas referenciales bancarias | S1-T08 | Implementar BankRatesController | Exponer `GET /api/v1/banking/benchmarks` y `GET /api/v1/banking/banks/{bankCode}/offer` | 4 | Oliver Jonseck | Done |
-| TS01 | Gobernanza arquitectónica automatizada | S1-T09 | Automatizar reglas de arquitectura con ArchUnit | Construir `HexagonalArchitectureTest` con 5 reglas de aislamiento de dependencias entre capas | 6 | Luis Sebastián Rubio | Done |
-| TS02 | Configuración del entorno frontend | S1-T10 | Inicializar proyecto Vue 3 y enrutador base | Configurar Vite, Vue Router y maquetación preliminar de layout y vista Home | 6 | Oliver Jonseck | Done |
-| TS03 | Despliegue y contenerización base | S1-T11 | Construir Dockerfile y Docker Compose | Crear manifiestos de empaquetado multi-stage con Temurin 21 y servicio PostgreSQL 16 | 4 | Jesus Godoy | Done |
+| **Hito** | **Fecha de planificación** | **Objetivo** |
+| --- | --- | --- |
+| Inicio y revisión de alcance | 28/09/2026 | Revisar historias, dependencias y criterios de aceptación. |
+| Preparación y desarrollo | 29/09/2026–06/10/2026 | Preparar entorno, construir capacidades y reunir evidencias. |
+| Verificación y consolidación | 07/10/2026 | Revisar contratos, pruebas y trazabilidad documental. |
+| Sprint Review y revisión de cierre propuestas | 08/10/2026 | Revisar el incremento y registrar aceptación o pendientes; el cierre no está acreditado. |
+
+El trabajo observado se concentra en el backend financiero y sus límites arquitectónicos. La tabla siguiente conserva los 21 Story Points propuestos para las cinco historias originalmente asignadas a Sprint 1. Su prioridad de producto se consulta en 3.4 y no se deduce de esta lista de sprint. La planificación histórica requiere validación y las estimaciones no representan capacidad ni velocidad medida:
+
+| **Historia** | **Story Points propuestos** | **Consideración para el acuerdo del equipo** |
+| --- | --- | --- |
+| US01 | 3 | Autenticación, contrato y conexión con frontend. |
+| US05 | 5 | Selección de procesador y dependencias de integración de pagos. |
+| US07 | 5 | Registro y validación de información de inmuebles. |
+| US13 | 3 | Búsqueda y conexión con el catálogo. |
+| US16 | 5 | Mensajería, permisos y almacenamiento de conversaciones. |
+| **Total de alcance propuesto** | **21** | **Debe reestimarse y ajustarse antes de adoptarlo como compromiso.** |
+
+| **User Story ID** | **Alcance asignado a Sprint 1 en 3.4** | **Evidencia disponible** | **Estado en el corte TP1** |
+| --- | --- | --- | --- |
+| US01 | Ingresar mediante correo y contraseña. | AuthController, CustomUserDetailsService, JwtTokenProvider y JwtAuthFilter. | Backend implementado con usuarios en memoria; falta evidencia específica de login y flujo integrado en frontend. |
+| US05 | Seleccionar procesador de pago. | No se encontró módulo ni endpoint de pagos. | Pendiente. |
+| US07 | Registrar un bien inmobiliario. | Existe PropertySnapshot como dato de una simulación; no hay CRUD de inmuebles. | Pendiente como historia completa. |
+| US13 | Buscar inmuebles mediante una barra de búsqueda. | No hay vista de búsqueda ni endpoint de catálogo de inmuebles. | Pendiente. |
+| US16 | Mensajería con bancos o propietarios. | No hay implementación de mensajería en el corte. | Pendiente. |
+
+**Criterios de aceptación del Sprint 1**
+
+| Historia | Criterio de aceptación |
+| --- | --- |
+| US01 | Ingreso con credenciales correctas y rechazo de credenciales incorrectas con un mensaje de error. |
+| US05 | Selección de procesador, confirmación de pago autorizado y rechazo con aviso y opción de reintento. |
+| US07 | Registro y listado del inmueble con datos completos; rechazo de campos obligatorios incompletos. |
+| US13 | Presentación de inmuebles coincidentes con la búsqueda y estado vacío cuando no hay resultados. |
+| US16 | Inicio de chat desde la ficha del inmueble y entrega del mensaje a los participantes autorizados. |
+
+**Descomposición técnica y horas propuestas**
+
+Las horas estiman el trabajo restante, incluida la revisión de componentes existentes. Se conservan 104 h para historias y 6 h transversales (110 h propuestas), sin convertir Story Points en horas ni atribuir ejecución a las fechas del sprint. La capacidad del equipo debe revisarse antes de comprometer el alcance. Las estimaciones no acreditan horas efectivas ni aceptación de las tareas.
+
+**US01 — Inicio de sesión (15 h propuestas)**
+
+| **Tarea** | **Descripción del trabajo restante** | **Horas** | **Estado propuesto** |
+| --- | --- | --- | --- |
+| S1-01 | Revisar el backend de login, emisión de JWT y contrato de errores. | 3 | En revisión |
+| S1-02 | Integrar formulario Vue, envío de credenciales y manejo de sesión. | 6 | Por hacer |
+| S1-03 | Probar credenciales válidas e inválidas en API y flujo web. | 4 | Por hacer |
+| S1-04 | Registrar resultados, capturas y enlaces para EV-S1-US01. | 2 | Por hacer |
+
+**US05 — Elegir procesador de pago (26 h propuestas)**
+
+| **Tarea** | **Descripción del trabajo restante** | **Horas** | **Estado propuesto** |
+| --- | --- | --- | --- |
+| S1-05 | Definir procesadores y credenciales de entorno sandbox. | 6 | Por hacer |
+| S1-06 | Implementar selección de procesador y formulario de pago. | 6 | Por hacer |
+| S1-07 | Integrar adaptador backend de pasarela y respuesta de transacción. | 8 | Por hacer |
+| S1-08 | Probar autorización, rechazo y reintento; registrar EV-S1-US05. | 6 | Por hacer |
+
+**US07 — Registrar inmueble (21 h propuestas)**
+
+| **Tarea** | **Descripción del trabajo restante** | **Horas** | **Estado propuesto** |
+| --- | --- | --- | --- |
+| S1-09 | Definir datos obligatorios, API y permisos sobre el inmueble. | 4 | Por hacer |
+| S1-10 | Implementar registro, persistencia y listado de propiedades. | 6 | Por hacer |
+| S1-11 | Integrar formulario Vue y alertas de campos requeridos. | 5 | Por hacer |
+| S1-12 | Probar registro válido e incompleto; registrar EV-S1-US07. | 6 | Por hacer |
+
+**US13 — Buscar inmuebles (18 h propuestas)**
+
+| **Tarea** | **Descripción del trabajo restante** | **Horas** | **Estado propuesto** |
+| --- | --- | --- | --- |
+| S1-13 | Definir catálogo, coincidencia por término y datos de prueba. | 4 | Por hacer |
+| S1-14 | Implementar consulta de búsqueda y respuesta sin coincidencias. | 6 | Por hacer |
+| S1-15 | Integrar barra de búsqueda, lista y mensaje sin resultados. | 4 | Por hacer |
+| S1-16 | Probar ambos escenarios y registrar EV-S1-US13. | 4 | Por hacer |
+
+**US16 — Mensajería integrada (24 h propuestas)**
+
+| **Tarea** | **Descripción del trabajo restante** | **Horas** | **Estado propuesto** |
+| --- | --- | --- | --- |
+| S1-17 | Definir contrato de chat, participantes y permisos desde la ficha. | 4 | Por hacer |
+| S1-18 | Implementar envío, persistencia y recepción de mensajes. | 8 | Por hacer |
+| S1-19 | Integrar chat Vue desde la ficha del inmueble. | 8 | Por hacer |
+| S1-20 | Probar recorrido entre dos participantes; registrar EV-S1-US16. | 4 | Por hacer |
+
+**Coordinación y corrección técnica transversal**
+
+| **Tarea** | **Descripción del trabajo restante** | **Horas** | **Estado propuesto** |
+| --- | --- | --- | --- |
+| S1-T01 | Publicar el tablero real, confirmar roles y fechas y vincular tareas y evidencias. | 2 | Por hacer |
+| S1-T02 | Alinear 400/404 en consulta por ID mediante excepción y manejador específicos, OpenAPI y prueba de contrato. | 4 | Por hacer |
+
+**Registro de evidencias y control del tablero**
+
+Tablero local de control: Tablero_CrediCasa_Sprint1.xlsx, creado para registrar tareas y criterios de aceptación. Contiene 22 tareas, diez casos CA, responsables propuestos y campos editables para responsable confirmado, estado real, resultado, evidencia, versión y revisión. El enlace público y la captura en Trello, Jira o YouTrack quedan pendientes de publicación. El tablero local documenta la preparación del control y no reconstruye estados históricos ni reuniones del período propuesto.
+
+| **Referencia** | **US** | **Evidencia requerida para aceptación** | **Enlace / estado** |
+| --- | --- | --- | --- |
+| EV-S1-US01 | US01 | API de login y recorrido web con credenciales correctas e incorrectas. | Pendiente de adjuntar y revisar |
+| EV-S1-US05 | US05 | Procesadores en sandbox: autorización, rechazo y reintento. | Pendiente de adjuntar y revisar |
+| EV-S1-US07 | US07 | Registro/listado persistido; rechazo de campos obligatorios vacíos. | Pendiente de adjuntar y revisar |
+| EV-S1-US13 | US13 | Búsquedas con y sin coincidencias en catálogo e interfaz. | Pendiente de adjuntar y revisar |
+| EV-S1-US16 | US16 | Chat desde la ficha y envío/recepción entre dos participantes. | Pendiente de adjuntar y revisar |
+
+**Control de resultados y aceptación por historia**
+
+Cada historia tiene dos casos derivados de sus criterios de 3.2. El equipo debe ejecutar el recorrido integrado, registrar resultado esperado y obtenido, adjuntar un enlace a captura o prueba, identificar la versión evaluada y completar la revisión. Una historia se acepta cuando sus dos casos están documentados como aprobados y el equipo registra su decisión. Los componentes financieros y las nueve verificaciones existentes se mantienen como evidencia técnica con su propio alcance.
+
+| **Historia** | **Casos de aceptación por registrar** | **Resultado disponible** |
+| --- | --- | --- |
+| US01 | CA-US01-01, CA-US01-02 | Sin aceptación registrada. Backend de autenticación disponible; falta verificación del flujo completo. |
+| US05 | CA-US05-01, CA-US05-02 | Sin aceptación registrada. No hay evidencia del recorrido completo en el corte documentado. |
+| US07 | CA-US07-01, CA-US07-02 | Sin aceptación registrada. No hay evidencia del recorrido completo en el corte documentado. |
+| US13 | CA-US13-01, CA-US13-02 | Sin aceptación registrada. No hay evidencia del recorrido completo en el corte documentado. |
+| US16 | CA-US16-01, CA-US16-02 | Sin aceptación registrada. No hay evidencia del recorrido completo en el corte documentado. |
+
+El motor financiero aporta una implementación parcial relacionada con US19 y una base para visualizar el cronograma de US11, asignada a Sprint 2 en 3.4. US19 se asignó después al Sprint 4. No se reasigna retrospectivamente ese trabajo a Sprint 1 ni se declara completa la visualización web. El motor y las reglas ArchUnit no sustituyen la aceptación de US01, US05, US07, US13 y US16.
+
+Trabajo técnico observado: estructura hexagonal; motor francés con variantes; persistencia; componentes JWT; adaptadores bancarios simulados; contratos REST/OpenAPI; cuatro pruebas financieras y cinco reglas de arquitectura; configuración de construcción y contenedores; base Vue con vista inicial. Este avance se distingue del cumplimiento completo de US01, US05, US07, US13 y US16. Las fechas, estimaciones y responsables requieren acuerdo; no se registra velocidad ni cierre del sprint sin trabajo aceptado.
 
 #### 5.3.1.2. Development Evidence for Sprint Review
 
-El historial de commits del Sprint 1 refleja el desarrollo incremental del backend hexagonal y la maquetación inicial del frontend:
+Repositorios: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend y https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd (rama develop). Datos obtenidos con git log de cada repositorio; la rama es la rama feature/\* que integró el commit en develop.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
-|---|---|---|---|---|---|
-| CrediCasa-Backend | main | `46c2deb` | feat: Bootstrap CrediCasa backend core service | Incorporación inicial de la estructura hexagonal, motor francés, adaptadores bancarios y controladores REST | 08/10/2026 |
-| CrediCasa-Backend | develop | `90e52b6` | Refactor: Auth user store and ArchUnit rule | Ajuste del almacenamiento de usuarios de autenticación y flexibilización de regla ArchUnit | 08/10/2026 |
-| CrediCasa-FrontEnd | develop | `81773a4` | first commit | Configuración inicial del proyecto con Vite y dependencias base | 08/10/2026 |
-| CrediCasa-FrontEnd | develop | `538fb73` | add layout and router functionality | Implementación de componentes de layout y configuración del enrutador | 08/10/2026 |
-| CrediCasa-FrontEnd | develop | `c446221` | add home view | Vista principal de inicio Home para presentación preliminar | 08/10/2026 |
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/account-management | 46c2deb | feat: Bootstrap CrediCasa backend core service | Initialize the full Spring Boot 3 / Java 21 backend for CrediCasa with a hexagonal DDD structure. This adds the mortgage simulation domain (French amortization, grace periods, balloon payments, financial metrics), REST APIs, JWT-based RBAC security, JPA persistence, and banking integration adapters… | 08/10/2026 |
+| FidiaCorp-backend | feature/account-management | 90e52b6 | Refactor: Auth user store and ArchUnit rule | CustomUserDetailsService now stores encrypted passwords and authorities separately, normalizes the input email key, and rebuilds UserDetails at lookup time with explicit not-found handling. The hexagonal architecture test was adjusted to check only dependencies within defined layers to reduce noise from… | 08/10/2026 |
+| FidiaCorp-FrontEnd | feature/RealState | 538fb73 | add layout and router functionality | — | 08/10/2026 |
+| FidiaCorp-FrontEnd | feature/RealState | c446221 | add home view | — | 08/10/2026 |
 
-<p align="center"><img src="Resources/capitulo-5/estructura_paquetes_hexagonal.png" alt="Estructura del backend por capas hexagonales" width="700"></p>
+Figura 5.12. Estructura del backend por capas hexagonales: misma captura que la Figura 5.6, que no se repite.
 
-<p align="center"><img src="Resources/capitulo-5/codigo_ajuste_saldo_cero_motor.png" alt="Código de ajuste del saldo final del cronograma" width="850"></p>
+La separación de paquetes muestra la asignación de responsabilidades. La evidencia del ajuste de saldo final y del mapeo bancario permite revisar dos decisiones concretas de implementación:
 
-<p align="center"><img src="Resources/capitulo-5/adaptador_bcp_banking_mapping.png" alt="Traducción del contrato simulado BCP al modelo del dominio" width="850"></p>
+Figura 5.13. Código de ajuste del saldo final del cronograma: misma captura que la Figura 5.8, que no se repite.
+
+Figura 5.14. Traducción del contrato simulado BCP al modelo del dominio: misma captura que la Figura 5.7, que no se repite.
+
+Los adaptadores BCP, Interbank y SBS devuelven datos de demostración construidos en el código. Esta evidencia respalda la separación del contrato externo respecto al dominio; no demuestra consumo de APIs reales ni vigencia comercial de las tasas.
 
 #### 5.3.1.3. Testing Suite Evidence for Sprint Review
 
-En el corte de Sprint 1 se automatizaron 9 casos de prueba ejecutados bajo Maven Surefire con resultado exitoso (0 fallos, 0 errores, 0 omitidos):
+En el repositorio se identificaron dos archivos de pruebas: FrenchAmortizationEngineTest.java y HexagonalArchitectureTest.java. La captura de Maven muestra **9 pruebas ejecutadas, 0 fallos, 0 errores y 0 omitidas**, con BUILD SUCCESS. Se conserva como evidencia aportada por el equipo; las pruebas no se volvieron a ejecutar durante esta actualización documental.
 
-| Suite de Prueba | Archivo de Código | Tipo | Reglas o Comportamiento Cubierto | Estado |
-|---|---|---|---|---|
-| **French Amortization Engine** | `FrenchAmortizationEngineTest.java` | JUnit 5 | 4 escenarios: Crédito estándar de S/ 200,000 a 240 meses con saldo 0.00 exacto, período de gracia total con capitalización de intereses, período de gracia parcial y amortización de cuota balón en el último mes. | **APROBADO** |
-| **Hexagonal Architecture** | `HexagonalArchitectureTest.java` | ArchUnit 1.3.0 | 5 reglas de arquitectura: Dominio no depende de infraestructura, aplicación ni interfaces; aplicación no depende de infraestructura; y las capas respetan las dependencias concéntricas. | **APROBADO** |
+| **Suite** | **Casos o reglas presentes** | **Comportamiento cubierto** |
+| --- | --- | --- |
+| FrenchAmortizationEngineTest | 4 casos JUnit. | Crédito estándar de S/ 200 000 a 240 meses, gracia total, gracia parcial y cuota balón. |
+| HexagonalArchitectureTest | 5 reglas ArchUnit. | Dominio sin dependencias de infraestructura, aplicación o interfaces; aplicación sin dependencia de infraestructura; restricciones de acceso entre capas. |
 
-<p align="center"><img src="Resources/capitulo-5/ejecucion_french_amortization_tests.png" alt="Evidencia de pruebas del motor francés" width="850"></p>
+**Commits de pruebas del Sprint 1.**
 
-<p align="center"><img src="Resources/capitulo-5/ejecucion_archunit_hexagonal_tests.png" alt="Evidencia de reglas de arquitectura ArchUnit" width="850"></p>
+Repositorio de pruebas: FidiaCorp-backend (src/test/java, incluido en el mismo repositorio que el código fuente).
 
-<p align="center"><img src="Resources/capitulo-5/reporte_surefire_mvn_test.png" alt="Resumen Maven: nueve pruebas, sin fallos ni errores" width="850"></p>
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/account-management | 46c2deb | feat: Bootstrap CrediCasa backend core service | Initialize the full Spring Boot 3 / Java 21 backend for CrediCasa with a hexagonal DDD structure. This adds the mortgage simulation domain (French amortization, grace periods, balloon payments, financial metrics), REST APIs, JWT-based RBAC security, JPA persistence, and banking integration adapters (SBS/BCP/Interbank). It also includes project infrastructure (.gitignore, Maven wrapper, Dockerfile, docker-compose, application config), initial SQL schema, architecture and domain tests, and comprehensive README documentation. | 08/10/2026 |
+| FidiaCorp-backend | feature/account-management | 90e52b6 | Refactor: Auth user store and ArchUnit rule | CustomUserDetailsService now stores encrypted passwords and authorities separately, normalizes the input email key, and rebuilds UserDetails at lookup time with explicit not-found handling. The hexagonal architecture test was adjusted to check only dependencies within defined layers to reduce noise from out-of-scope dependencies. FrenchAmortizationEngineTest was reformatted without changing test behavior. | 08/10/2026 |
+
+**Pruebas incluidas por commit:** 46c2deb — Incorpora FrenchAmortizationEngineTest (4 escenarios financieros JUnit 5) y HexagonalArchitectureTest (5 reglas ArchUnit 1.3.0). 90e52b6 — Ajusta la regla de arquitectura en capas en HexagonalArchitectureTest para validar únicamente dependencias entre capas declaradas.
+
+Figura 5.15. Evidencia de pruebas del motor francés: misma captura que la Figura 5.1, que no se repite.
+
+Figura 5.16. Evidencia de reglas de arquitectura ArchUnit: misma captura que la Figura 5.2, que no se repite.
+
+Figura 5.17. Resumen Maven: nueve pruebas, sin fallos ni errores: misma captura que la Figura 5.3, que no se repite.
+
+Límite de cobertura comprobada. No se encontraron JwtTokenProviderTest, pruebas MockMvc ni suites de integración de persistencia o adaptadores. En ese corte solo estaban aprobadas las cuatro pruebas financieras y las cinco reglas ArchUnit de la captura aportada; la matriz de 5.1.1 indica qué pruebas del TF1 cubren después los demás escenarios. Estas nueve verificaciones no acreditan seguridad integral, ausencia de IDOR/BOLA, rendimiento bajo carga ni todos los escenarios de calidad.
 
 #### 5.3.1.4. Execution Evidence for Sprint Review
 
-La verificación funcional del backend en Sprint 1 se realizó mediante peticiones HTTP a `http://localhost:8080/api/v1/simulations/calculate`:
+La captura de Postman documenta POST http://localhost:8080/api/v1/simulations/calculate con un préstamo de S/ 200 000, 240 meses, TEA 0.085 y moneda PEN. La respuesta es **201 Created** y la cuota 240 muestra finalBalance: 0.00. El tiempo mostrado es **126 ms** para esa solicitud; se registra como observación individual, no como percentil ni prueba de cumplimiento bajo carga.
 
-<p align="center"><img src="Resources/capitulo-5/post_simulation_calculate_response.png" alt="Ejecución local de la simulación: HTTP 201 y saldo final cero" width="850"></p>
+Figura 5.18. Ejecución local de la simulación: HTTP 201 y saldo final cero: misma captura que la Figura 5.10, que no se repite.
 
-- **Petición ejecutada:** Préstamo de S/ 200,000.00 a 240 meses (20 años) con TEA de 8.50%, seguro de desgravamen de 0.05% y seguro de inmueble de 0.025%.
-- **Respuesta obtenida:** Código **HTTP 201 Created**, tiempo de respuesta **126 ms**, y cuota 240 con `finalBalance: 0.00` exacto, satisfaciendo el criterio **AC-02** y el driver **ASR-PERF**.
+Para reproducir la revisión se requiere iniciar PostgreSQL y el backend, autenticar un usuario de demostración mediante /api/v1/auth/login, usar su token en Authorization: Bearer y enviar el contrato de SimulationRequestDto. La consulta posterior se realiza mediante /api/v1/simulations/{id}. Las respuestas de login, recuperación por ID y errores de autorización requieren capturas separadas; no se deducen de la captura del cálculo.
+
+El frontend contiene una pantalla inicial con texto provisional. No se adjunta evidencia de un flujo web integrado de login, simulación o consulta de cronograma. Las incidencias de arranque identificadas en 5.2.1 deben resolverse antes de registrar esa validación.
+
+**Video de la Sprint Review:** No se registró video en este corte.
 
 #### 5.3.1.5. Microservices Documentation Evidence for Sprint Review
 
-La API REST del core de CrediCasa en Sprint 1 expuso 5 operaciones clave a través de Swagger UI:
+Springdoc publica el contrato del backend core. La captura disponible muestra Swagger UI y cinco operaciones:
 
-| Método HTTP | Ruta del Endpoint | Parámetros | Ejemplo de Request / Response | Códigos de Estado |
-|---|---|---|---|---|
-| `POST` | `/api/v1/auth/login` | Body JSON | Req: `{"email":"client@credicasa.pe","password":"Password123!"}`<br>Res: `{"token":"eyJhbGci...","type":"Bearer","expiresIn":86400000}` | `200 OK`, `401 Unauthorized` |
-| `POST` | `/api/v1/simulations/calculate` | Body JSON, Bearer Auth | Req: `{"loanAmount":200000.00,"termMonths":240,"annualInterestRate":0.085,"currency":"PEN"}`<br>Res: `{"quotationId":"...","schedule":[...],"metrics":{"tcea":0.0984}}` | `201 Created`, `400 Bad Request`, `401 Unauthorized` |
-| `GET` | `/api/v1/simulations/{id}` | Path variable `id` (UUID), Bearer Auth | Req: `GET /api/v1/simulations/a7b8c9d0-...`<br>Res: Payload completo con 240 cuotas | `200 OK`, `404 Not Found` |
-| `GET` | `/api/v1/banking/benchmarks` | Ninguno (público) | Res: `[{"bankName":"BCP","averageTea":0.0820},{"bankName":"Interbank","averageTea":0.0845}]` | `200 OK` |
-| `GET` | `/api/v1/banking/banks/{bankCode}/offer` | Path variable `bankCode` (`BCP` o `INTERBANK`), Bearer Auth | Res: `{"bankCode":"BCP","offeredTea":0.0790,"maxTermMonths":300}` | `200 OK`, `404 Not Found` |
+| **Método** | **Ruta** | **Responsabilidad** |
+| --- | --- | --- |
+| POST | /api/v1/auth/login | Autenticar y emitir token. |
+| POST | /api/v1/simulations/calculate | Calcular y guardar una simulación. |
+| GET | /api/v1/simulations/{id} | Recuperar una simulación: 200 si existe. UUID válido inexistente: 400 en el código revisado; Swagger documenta 404. Alineación pendiente. |
+| GET | /api/v1/banking/benchmarks | Consultar tasas de referencia simuladas. |
+| GET | /api/v1/banking/banks/{bankCode}/offer | Obtener una oferta mediante el adaptador del banco. |
 
-<p align="center"><img src="Resources/capitulo-5/swagger_ui_openapi_endpoints.png" alt="Swagger UI del backend CrediCasa con contratos de autenticación, simulación y banca" width="850"></p>
+Figura 5.19. Swagger UI del backend CrediCasa con contratos de autenticación, simulación y banca: misma captura que la Figura 5.9, que no se repite.
+
+Los contratos, validaciones y mapeadores se encuentran en application/dto e interfaces/rest. RestExceptionHandler devuelve ErrorResponse propio; OpenApiConfig describe Bearer. Para la consulta de una cotización inexistente existe una diferencia entre el 404 anotado en Swagger y el 400 producido por IllegalArgumentException. La tarea S1-T02 propone corregir y verificar este contrato; no se presenta como realizada. Se requiere conservar una exportación de /v3/api-docs de la versión revisada; aún no forma parte de los recursos entregados.
 
 #### 5.3.1.6. Software Deployment Evidence for Sprint Review
 
-El despliegue local del backend se configuró con Docker Compose (`docker-compose.yml`), levantando la imagen multi-stage construida con Maven 3.9 y Temurin 21 junto a un contenedor de PostgreSQL 16 Alpine en una red compartida. Las solicitudes se sirvieron en `http://localhost:8080`, verificando la salud del servicio y la conexión a la base de datos relacional.
+**Evidencia disponible:** archivos Dockerfile y docker-compose.yml, configuración de PostgreSQL y capturas de Swagger/Postman que utilizan localhost:8080. Estas últimas respaldan ejecución local del backend, pero no permiten identificar si se realizó con JAR, IDE o contenedor.
+
+**Pendiente de acreditar:** construcción y arranque de contenedores, estado de PostgreSQL y backend, URL pública, versión publicada, plataforma de alojamiento y registros del despliegue. No se incluye una captura de un proveedor de nube ni un pipeline ejecutado de CrediCasa. La evidencia de Azure de otros cursos o productos no se utiliza para este proyecto.
+
+En el corte del Sprint 1 no se registraron la salida de docker compose ps, el registro de arranque ni una URL pública. La evidencia de construcción y puesta en marcha verificada se presenta en 5.3.2.6 (artefactos y migraciones) y en 5.3.4.6 (diez contenedores en estado healthy).
 
 #### 5.3.1.7. Team Collaboration Insights during Sprint
 
-Durante el Sprint 1, el equipo organizó los frentes de trabajo técnico distribuyendo la construcción del motor financiero (Diego Ramos), la configuración de Spring Security y JJWT (Diego Pumahualcca), la persistencia desacoplada con JPA (Jesus Godoy), la exposición de interfaces REST (Oliver Jonseck) y las reglas de gobernanza con ArchUnit (Luis Sebastián Rubio). La coordinación se realizó mediante revisiones periódicas de código antes de la integración en la rama `develop`.
+La colaboración se evidencia en los repositorios de código y en la incorporación de documentación y capturas al informe. El historial del backend registra dos commits del autor Git Diego Ramos; el frontend registra los commits iniciales, layout/router y vista Home del autor Olizzy-upc. La autoría de commits es evidencia de integración, pero no permite atribuir de manera exclusiva cada clase o prueba a una persona ni comprobar reuniones o revisiones entre pares.
 
-#### 5.3.1.8. Kanban Board → TP1
+Las aportaciones declaradas por los integrantes en Student Outcome se conservan como descripción del equipo. Para acreditarlas en el sprint se requiere relacionarlas con tareas, pull requests o registros de revisión. No se inventan porcentajes de participación, horas trabajadas ni acuerdos de retrospectiva.
 
-<a id="5318-kanban-board--tp1"></a>
+Distribución propuesta por integrante en 5.3.1.1, pendiente de confirmar con el equipo. Los siguientes frentes permiten revisar sus entregables:
 
-| Por hacer (Sprint 2 y 3) | En desarrollo / validación | Con evidencia disponible (Done) |
-|---|---|---|
-| Pasarela de pagos (US05). | Integración de login web en frontend (US01). | Motor financiero francés determinista con saldo cero (US11). |
-| Gestión completa de catálogo de inmuebles (US07). | Persistencia de cuentas de usuario en base de datos. | Reglas de arquitectura hexagonal ArchUnit aprobadas (TS01). |
-| Búsqueda avanzada y filtros de inmuebles (US13, US14). | Despliegue en contenedor Docker validado. | Contratos de API REST documentados en Swagger UI (TS02). |
-| Mensajería privada y notificaciones (US16). | Conexión del cliente web Vue con API REST. | Adaptadores bancarios simulados con caché en memoria (US12). |
+| **Frente** | **Responsabilidad sugerida** | **Evidencia a entregar** |
+| --- | --- | --- |
+| Contratos e interfaces | Revisar DTOs, validaciones y OpenAPI. Propuesta: Diego P. / Diego R. | Capturas y contrato de los endpoints revisados. |
+| Motor financiero y calidad | Revisar variantes, métricas y dominio. Propuesta: Diego R. / Luis. | Código y resultados de pruebas por escenario. |
+| Seguridad y persistencia | Revisar login, permisos y persistencia. Propuesta: Diego R. / Luis; coordinación US01: Oliver. | Pruebas de acceso y consulta por ID. |
+| Frontend e integración | Integrar recorridos Vue. Propuesta: Oliver / Jesús. | Capturas y recorrido con backend. |
+| Configuración y documentación | Mantener configuración, evidencias y tablero. Propuesta: Jesús / Luis. | Estado del entorno y enlaces de trazabilidad. |
 
----
+Las fechas propuestas requieren validación del equipo y no prueban reuniones realizadas. Los responsables de las historias siguen por confirmar; la autoría de commits no se utiliza como asignación automática. Para aceptar una historia se deben revisar sus criterios de 3.2, adjuntar evidencia de cada escenario y registrar quién revisó y aprobó el resultado.
+
+Situación de Sprint 1 en el TP1: avance técnico parcial y cierre pendiente de acreditar. US01 dispone de componentes backend que requieren verificación específica y flujo web integrado; US05, US07, US13 y US16 no tienen evidencia de implementación completa. El cálculo financiero aporta una base parcial para US19 y US11 y no demuestra aceptación de las cinco historias del sprint.
+
+#### 5.3.1.8. Kanban Board
+
+Se conserva la captura aportada del tablero del Sprint 1 como registro de seguimiento. Sus estados visibles deben contrastarse con las tareas y evidencias de aceptación. El tablero del capítulo IV pertenece al diseño arquitectónico y no sustituye este seguimiento de implementación. La publicación del enlace operativo y la revisión de responsables siguen sujetas a confirmación del equipo.
+
+Captura aportada del tablero de Sprint 1: dos tareas en To-do, tres en In-Process, diez en To-Review y siete en Done. Done identifica el estado de tarjetas en la imagen y no demuestra por sí solo la aceptación de una historia completa.
+
+![Ilustración de CrediCasa](Resources/tf1/word-2b15e99855b8.png)
 
 ### 5.3.2. Sprint 2
 
-El Sprint 2 comprende la consolidación integral del incremento funcional de CrediCasa correspondiente al **Avance 3**, cubriendo las historias **US02, US03, US04, US08, US10, US11 y US14**. Durante este período (22 al 29 de octubre de 2026), el equipo implementó de extremo a extremo las capacidades de gestión de cuentas y perfil de usuario, seguridad multifactor con TOTP (RFC 6238) y cifrado AES-256-GCM, cierre de sesión con revocación persistente de tokens JWT, catálogo de bienes inmuebles con filtros multicriterio AND y borrado lógico autorizado, emisión atómica de ofertas bancarias DEMO con notificaciones reactivas por sondeo en el frontend, y generación idempotente de cronogramas de amortización vinculados a ofertas.
+El incremento del Avance 3 incorpora gestión de perfil, segundo factor, cierre de sesión, catálogo con filtros, eliminación autorizada de inmuebles, ofertas DEMO, avisos y cronogramas. El objetivo es completar el recorrido desde el acceso de una cuenta persistente hasta la consulta de una propuesta hipotecaria y sus pagos, con protección de los recursos de cada usuario.
+
+El corte técnico se realiza el 30 de octubre de 2026 sobre las ramas develop del backend y del frontend. Los commits funcionales revisados se concentran entre el 27 y el 29 de octubre; estas fechas describen el historial del código y no sustituyen un acta de inicio o cierre del sprint. La aceptación organizativa y el tablero operativo corresponden a la revisión del equipo.
+
+Se mantiene la numeración 5.3.2 porque Microservices Implementation pertenece a 5.3. Los ocho apartados conservan el orden de la guía, aunque esta los denomine 5.2.2. El incremento continúa como un backend Spring Boot y una aplicación Vue: los cinco bounded contexts del capítulo IV siguen siendo la arquitectura objetivo.
+
+| **Repositorio** | **Rama y revisión** | **Base del contraste** |
+| --- | --- | --- |
+| Backend | develop — 8cd35af | main — 90e52b6, corte TP1 |
+| Frontend | develop — c4fefcb | develop — c446221, corte TP1 |
+| Informe en Git | develop — 0ef48c1 | Planificación de Sprint 2, sin sus evidencias de ejecución |
+
+Las ofertas conservan origin DEMO y las referencias bancarias son simuladas. El cronograma permite comprobar el funcionamiento de la aplicación; no representa aprobación crediticia ni una propuesta comercial emitida por un banco real.
 
 #### 5.3.2.1. Sprint Backlog 2
 
-A continuación se presenta el Sprint Backlog oficial del Sprint 2, estructurado bajo el estándar formal del curso con asignación de responsables, estimación horaria y estado verificado de finalización:
+El alcance conserva US02, US03, US04, US08, US10, US11 y US14 de la asignación original. US01, US07 y US13 se tratan como dependencias recuperadas del Sprint 1, sin declarar retrospectivamente su aceptación. US19–US22 permanecen en el catálogo propuesto del capítulo III sin sprint asignado en ese corte (después se asignaron al Sprint 4); el motor aporta una base parcial a US19, sin completar por ello comparación, versionado ni exportación.
 
-| **User Story** | | **Work-Item / Task** | | | | | |
-|---|---|---|---|---|---|---|---|
-| **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
-| TS01 | Estabilización y setup del Frontend | S2-T01 | Adopción de pnpm y setup de Vite/Tailwind | Configurar pnpm 12.15, Tailwind CSS 4.3, router con History API y eliminar dependencias obsoletas de PrimeVue | 4 | Oliver Jonseck | Done |
-| US01 | Persistencia de cuentas de usuario | S2-T02 | Persistir cuentas e integrar login | Implementar `AccountJpaRepository`, migración Flyway `V2__accounts.sql` y vista `AuthView.vue` | 12 | Jesus Godoy | Done |
-| US02 | Edición de perfil de usuario | S2-T03 | Implementar consulta y edición de perfil | Desarrollar `GET/PUT /api/v1/users/me`, validación de correo y vista `ProfileView.vue` | 8 | Oliver Jonseck | Done |
-| US03 | Autenticación de segundo factor (2FA) | S2-T04 | Implementar TOTP y cifrado AES-256-GCM | Implementar `TwoFactorController`, generador URI `otpauth://`, cifrado en reposo y vista `TwoFactorSettings.vue` | 16 | Diego Pumahualcca | Done |
-| US04 | Cierre de sesión seguro | S2-T05 | Revocación persistente de tokens JWT | Implementar `POST /api/v1/auth/logout`, tabla `revoked_tokens` (`V4__token_revocation.sql`) y limpieza en frontend | 8 | Diego Pumahualcca | Done |
-| US07 | Registro de bienes inmuebles | S2-T06 | Persistencia del catálogo de inmuebles | Desarrollar `POST /api/v1/properties`, migración `V5__properties.sql` con etiquetas y formulario de alta | 16 | Jesus Godoy | Done |
-| US08 | Eliminación autorizada de inmueble | S2-T07 | Borrado lógico autorizado de propiedad | Desarrollar `DELETE /api/v1/properties/{id}`, modal de confirmación en UI y preservación de snapshots | 8 | Jesus Godoy | Done |
-| US14 | Filtrado multicriterio de inmuebles | S2-T08 | Implementar búsqueda textual y filtros AND | Construir consulta JPA multicriterio con normalización de tags, selector `mine=true` y vista `PropertiesView.vue` | 12 | Oliver Jonseck | Done |
-| US10 | Notificación de ofertas de crédito | S2-T09 | Emisión atómica de ofertas y avisos | Desarrollar `POST /api/v1/offers`, migración `V6` y vinculación atómica de oferta con notificación privada | 12 | Diego Ramos | Done |
-| US10 | Notificación de ofertas de crédito | S2-T10 | Centro de notificaciones y polling | Implementar `GET /api/v1/notifications`, patch de lectura y componente `NotificationCenter.vue` con sondeo cada 5s | 12 | Oliver Jonseck | Done |
-| US11 | Cronograma de pagos de ofertas | S2-T11 | Generación idempotente de cronograma | Implementar `POST/GET /offers/{id}/schedule`, migración `V7` y vistas `OfferSchedule.vue`/`ScheduleResult.vue` | 12 | Diego Ramos | Done |
-| TS02 | Verificación integral de calidad | S2-T12 | Automatizar suites BDD y Playwright E2E | Diseñar `sprint2.feature` (7 escenarios Cucumber), 36 tests unitarios en Node y 6 journeys en Playwright | 20 | Luis Sebastián Rubio | Done |
-| TS03 | Gobierno y documentación de APIs | S2-T13 | Formalizar contratos OpenAPI 3.0 | Construir `ApiContractDocumentation.java` documentando 24 endpoints con esquemas y respuestas de error | 8 | Diego Ramos | Done |
-| TS04 | Despliegue y contenerización | S2-T14 | Migraciones Flyway y despliegue SPA Nginx | Configurar `PostgresMigrationIT`, Docker Compose con salud de servicios y servidor Nginx para Vue Router | 6 | Jesus Godoy | Done |
-| **Total** | | | | **Esfuerzo total ejecutado y verificado en Sprint 2** | **154** | | **100% Done** |
+Se excluyen pagos de suscripción, mensajería, verificación registral, asistencia con IA y exportación PDF/XLSX de cotizaciones versionadas. No se modifica el significado de US12 ni se anticipa la aceptación de US20–US22.
+
+**Criterios de aceptación del incremento**
+
+| **Historia** | **Comportamiento verificable** | **Evidencia técnica** |
+| --- | --- | --- |
+| US02 | El perfil se actualiza y persiste tras otro login; datos inválidos no se guardan y otra cuenta permanece aislada. | AccountIntegrationTest; escenario Gherkin US02; recorrido Chrome de perfil. |
+| US03 | Solo un OTP válido confirma TOTP; el ingreso con segundo factor activo no emite token sin código correcto. Se controlan expiración, repetición y bloqueo. | TwoFactorIntegrationTest; TotpSecurityTest; Gherkin US03; recorrido Chrome TOTP. |
+| US04 | El token cerrado deja de acceder a la API; otra sesión independiente sigue válida y la UI elimina su acceso local. | SessionLogoutIntegrationTest; Gherkin US04; recorrido Chrome de aislamiento/logout. |
+| US08 | Cancelar no envía DELETE; el dueño puede eliminar y un tercero no. El inmueble se oculta del catálogo sin alterar ofertas históricas. | PropertyIntegrationTest; Gherkin US08; recorrido Chrome de catálogo. |
+| US10 | Emitir una oferta DEMO crea un aviso atómico y privado; la UI lo consulta sin recarga y marcarlo leído es idempotente. | CreditOfferIntegrationTest; Gherkin US10; recorrido Chrome de polling real. |
+| US11 | La oferta genera un único cronograma persistido, con fechas e importes completos y saldo final 0.00; solo el destinatario accede. | ScheduleIntegrationTest; referencias financieras; Gherkin US11; recorrido Chrome de cronograma. |
+| US14 | Texto, etiquetas y filtro de propios se combinan; todas las etiquetas solicitadas deben cumplirse. Se contempla el resultado vacío. | PropertyIntegrationTest; Gherkin US14; recorrido Chrome de catálogo. |
+
+**Descomposición y estimación inicial**
+
+| **ID** | **Historia** | **Tarea y alcance** | **h** | **Assigned To** | **Estado técnico** |
+| --- | --- | --- | --- | --- | --- |
+| S2-T01 | Base web | Estabilizar importaciones, arranque y navegación. | 4 | Oliver Jonseck | Done técnico |
+| S2-T02 | US01 / US02 / US03 | Persistir cuentas e integrar registro, login y rutas protegidas. | 12 | Diego Ramos / Oliver Jonseck | To-Review |
+| S2-T03 | US02 | Consultar y actualizar perfil propio con validación y persistencia. | 8 | Oliver Jonseck | To-Review |
+| S2-T04 | US03 | Activar, comprobar y desactivar TOTP; exigir OTP en el ingreso. | 16 | Diego Ramos / Luis Rubio | To-Review |
+| S2-T05 | US04 | Revocar el JWT presentado y cerrar el acceso web de esa sesión. | 8 | Diego Ramos | To-Review |
+| S2-T06 | US07 / US08 / US14 | Persistir catálogo con propietario, moneda y etiquetas. | 16 | Diego Pumahualcca | To-Review |
+| S2-T07 | US08 | Confirmar eliminación, controlar propiedad y conservar snapshots. | 8 | Diego Pumahualcca | To-Review |
+| S2-T08 | US13 / US14 | Integrar búsqueda literal, etiquetas AND y estados vacíos. | 12 | Oliver Jonseck / Jesús Godoy | To-Review |
+| S2-T09 | US10 / US11 | Registrar ofertas DEMO por destinatario e instantánea del inmueble. | 12 | Diego Ramos | To-Review |
+| S2-T10 | US10 | Integrar avisos privados, polling y lectura idempotente. | 12 | Oliver Jonseck / Jesús Godoy | To-Review |
+| S2-T11 | US11 | Generar, recuperar y mostrar el cronograma persistido de la oferta. | 12 | Diego Ramos / Diego Pumahualcca | To-Review |
+| S2-T12 | Verificación | Ejecutar pruebas de dominio, integración, contrato y aceptación. | 20 | Luis Rubio | Done técnico |
+| S2-T13 | API y despliegue | Documentar contratos, construir artefactos y verificar configuración. | 8 | Diego Pumahualcca | To-Review |
+| S2-T14 | Trazabilidad | Consolidar evidencias, publicar tablero y registrar revisión del equipo. | 6 | Jesús Godoy | To-do |
+
+Total: 154 horas iniciales propuestas. La referencia EV de cada tarea se consulta en 5.3.2.2; S2-T02 a S2-T11 utilizan EV-S2-01 y EV-S2-04.
+
+**Estado final (TF1):** los estados de esta tabla corresponden al corte del Avance 3 (30 de octubre de 2026). El sprint de cierre de cada historia se registra en la matriz de 3.4 y las 22 historias del Product Backlog quedaron verificadas al cierre del Sprint 4 (5.3.4).
 
 #### 5.3.2.2. Development Evidence for Sprint Review
 
-A lo largo del Sprint 2, el equipo utilizó la metodología GitFlow trabajando en ramas de características independientes (`feature/*`) que fueron integradas en `develop` tras superar las revisiones de código y las suites de pruebas. La siguiente tabla consolida el historial de commits verificado en ambos repositorios:
+El historial de develop permite rastrear capacidades concretas del incremento. Cada referencia siguiente corresponde a cambios versionados; no se utiliza el mensaje de commit como prueba suficiente de funcionamiento. Los resultados de pruebas y las capturas de ejecución complementan esa trazabilidad en los apartados siguientes.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
-|---|---|---|---|---|---|
-| CrediCasa-Backend | `develop` | `8cd35af` | merge: finish task 18 (feature/sprint2-deployment) | Merge de la rama de despliegue y migraciones Flyway | 29/10/2026 |
-| CrediCasa-Backend | `feature/sprint2-deployment` | `c5f70f7` | feat: configure versioned database migrations and backend deployment | Integración de Flyway V1-V7, PostgresMigrationIT y Dockerfile productivo | 29/10/2026 |
-| CrediCasa-Backend | `develop` | `54203b1` | merge: finish task 17 (feature/sprint2-api-documentation) | Merge de la rama de contratos y documentación OpenAPI | 28/10/2026 |
-| CrediCasa-Backend | `feature/sprint2-api-documentation` | `ced9555` | docs: align OpenAPI and API guide with sprint two contracts | Implementación de ApiContractDocumentation con 24 endpoints y tags | 28/10/2026 |
-| CrediCasa-Backend | `develop` | `a768797` | merge: finish task 15 (feature/sprint2-testing) | Merge de la rama de pruebas de aceptación BDD | 28/10/2026 |
-| CrediCasa-Backend | `feature/sprint2-testing` | `5b51725` | test(acceptance): execute sprint scenarios and provide isolated browser fixture | Adición de sprint2.feature, Cucumber JVM steps y BrowserFixtureServer | 28/10/2026 |
-| CrediCasa-Backend | `develop` | `7dbe62a` | merge: finish task 13 (feature/payment-schedule) | Merge de la rama de cronogramas de pagos de ofertas | 28/10/2026 |
-| CrediCasa-Backend | `feature/payment-schedule` | `7462dac` | feat(schedules): enforce ownership and persist idempotent offer payment schedules | Control de destinatario, generación idempotente y migración V7 | 28/10/2026 |
-| CrediCasa-Backend | `feature/payment-schedule` | `4440b97` | fix(finance): preserve decimal accuracy against independent reference schedules | Aritmética BigDecimal estricta y liquidación determinista a 0.00 | 28/10/2026 |
-| CrediCasa-Backend | `develop` | `121d094` | merge: finish task 11 (feature/credit-offer-notifications) | Merge de la rama de ofertas y notificaciones privadas | 27/10/2026 |
-| CrediCasa-Backend | `feature/credit-offer-notifications` | `a44597e` | feat(offers): persist demo credit offers and private notifications atomically | Transaccionalidad atómica para oferta y aviso privado en migración V6 | 27/10/2026 |
-| CrediCasa-Backend | `develop` | `9c46712` | merge: finish task 9 (feature/property-management) | Merge de la rama de catálogo de bienes inmuebles | 27/10/2026 |
-| CrediCasa-Backend | `feature/property-management` | `8bbfdcd` | feat(properties): persist searchable tagged catalog and authorized deletion | Catálogo persistido en V5, búsqueda textual, tags AND y borrado lógico | 27/10/2026 |
-| CrediCasa-Backend | `develop` | `b279adc` | merge: finish task 7 (feature/session-logout) | Merge de la rama de cierre de sesión seguro | 27/10/2026 |
-| CrediCasa-Backend | `feature/session-logout` | `bacaa8a` | feat(security): revoke current JWT sessions persistently on logout | Tabla revoked_tokens en V4 y filtro de validación Bearer con hash SHA-256 | 27/10/2026 |
-| CrediCasa-Backend | `develop` | `73efa5d` | merge: finish task 5 (feature/two-factor-authentication) | Merge de la rama de segundo factor de autenticación | 27/10/2026 |
-| CrediCasa-Backend | `feature/two-factor-authentication` | `2e8bf78` | feat(security): add encrypted TOTP enrollment and login verification | Generación TOTP RFC 6238, cifrado AES-256-GCM y verificación en login | 27/10/2026 |
-| CrediCasa-Backend | `develop` | `79328ab` | merge: finish account management (task 3) | Merge de la rama de gestión de cuentas | 27/10/2026 |
-| CrediCasa-Backend | `feature/account-management` | `4ca5c74` | feat(accounts): persist registration and authenticated profile management | Registro CLIENT, BCrypt, endpoints /users/me y migración V2 | 27/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `c4fefcb` | merge: finish task 19 (feature/sprint2-deployment) | Merge de la configuración de compilación de producción y Nginx SPA | 29/10/2026 |
-| CrediCasa-FrontEnd | `feature/sprint2-deployment` | `fec0e91` | feat: configure frontend production builds and SPA deployment | Configuración de Nginx con HTML5 history mode y validación de variables | 29/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `4204b21` | merge: finish task 16 (feature/sprint2-testing) | Merge de las suites de pruebas unitarias y Playwright E2E | 28/10/2026 |
-| CrediCasa-FrontEnd | `feature/sprint2-testing` | `c1806c6` | test: add real API browser acceptance journeys | Implementación de 6 journeys en Playwright contra backend local real | 28/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `6d9884d` | merge: finish task 14 (feature/payment-schedule) | Merge de la rama de cronogramas y simulación avanzada | 28/10/2026 |
-| CrediCasa-FrontEnd | `feature/payment-schedule` | `367048c` | feat(schedules): add validated simulation forms and complete payment tables | Formularios de simulación, tabla de 240 cuotas y vista de cronograma | 28/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `3367808` | merge: finish task 12 (feature/credit-offer-notifications) | Merge de la rama de visualización de ofertas y avisos | 27/10/2026 |
-| CrediCasa-FrontEnd | `feature/credit-offer-notifications` | `12e0f53` | feat(offers): display private offers and poll in-app notifications | Vistas OffersView, NotificationsView y módulo feed.js con polling de 5s | 27/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `b580d5b` | merge: finish task 10 (feature/property-management) | Merge de la rama de catálogo inmobiliario frontend | 27/10/2026 |
-| CrediCasa-FrontEnd | `feature/property-management` | `44a641d` | feat(properties): add catalog filters registration and confirmed deletion | Vista PropertiesView, alta con tags, filtros AND y modal de confirmación | 27/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `c6aaa36` | merge: finish task 8 (feature/session-logout) | Merge de la rama de cierre de sesión | 27/10/2026 |
-| CrediCasa-FrontEnd | `feature/session-logout` | `9b2bb91` | feat(session): integrate logout and safe remote revocation retry | Botón LogoutButton, revocación en servidor y limpieza en sessionStorage | 27/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `3d00403` | merge: finish task 6 (feature/two-factor-authentication) | Merge de la rama de interfaz de segundo factor | 27/10/2026 |
-| CrediCasa-FrontEnd | `feature/two-factor-authentication` | `58b9acd` | feat(security): integrate two-factor setup and OTP login interface | Componente TwoFactorSettings, desafío OTP en login y validación de 6 dígitos | 27/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `d45a10c` | merge: finish task 4 (feature/account-management) | Merge de la rama de cuentas y perfil | 27/10/2026 |
-| CrediCasa-FrontEnd | `feature/account-management` | `1203dcf` | feat(accounts): integrate login registration and editable profile | Vistas AuthView (registro/login), ProfileView con edición y validaciones | 27/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `a3880f6` | chore(frontend): adopt pnpm and document verified setup | Configuración estricta de pnpm 12.15 y eliminación de dependencias rotas | 27/10/2026 |
-| CrediCasa-FrontEnd | `develop` | `eb36606` | fix(frontend): configure application startup and navigation | Corrección de arranque de Vite, configuración de rutas y estilos base | 27/10/2026 |
+| **Capacidad** | **Commit backend** | **Commit frontend** | **Historias** |
+| --- | --- | --- | --- |
+| Cuentas y perfil | 4ca5c74 | 1203dcf | US01 / US02 |
+| Segundo factor | 2e8bf78 | 58b9acd | US03 |
+| Revocación y logout | bacaa8a | 9b2bb91 | US04 |
+| Catálogo y filtros | 8bbfdcd | 44a641d | US07 / US08 / US13 / US14 |
+| Ofertas y avisos | a44597e | 12e0f53 | US10 |
+| Cronogramas y precisión | 4440b97 / 7462dac | 367048c | US11 / base de US19 |
+| Aceptación automatizada | 5b51725 | c1806c6 | Siete historias del sprint |
+| Contrato y despliegue | ced9555 / c5f70f7 | fec0e91 | Configuración transversal |
+
+**Detalle de commits del Sprint 2 en el formato del enunciado. En las tablas de commits de este sprint, «—» indica un commit sin cuerpo en git.**
+
+Repositorios: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend y https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd (rama develop). Datos obtenidos con git log de cada repositorio; la rama es la rama feature/\* que integró el commit en develop.
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/account-management | 4ca5c74 | feat(accounts): persist registration and authenticated profile management | — | 27/10/2026 |
+| FidiaCorp-backend | feature/two-factor-authentication | 2e8bf78 | feat(security): add encrypted TOTP enrollment and login verification | — | 27/10/2026 |
+| FidiaCorp-backend | feature/session-logout | bacaa8a | feat(security): revoke current JWT sessions persistently on logout | — | 27/10/2026 |
+| FidiaCorp-backend | feature/property-management | 8bbfdcd | feat(properties): persist searchable tagged catalog and authorized deletion | — | 27/10/2026 |
+| FidiaCorp-backend | feature/credit-offer-notifications | a44597e | feat(offers): persist demo credit offers and private notifications atomically | — | 27/10/2026 |
+| FidiaCorp-backend | feature/payment-schedule | 4440b97 | fix(finance): preserve decimal accuracy against independent reference schedules | — | 28/10/2026 |
+| FidiaCorp-backend | feature/payment-schedule | 7462dac | feat(schedules): enforce ownership and persist idempotent offer payment schedules | — | 28/10/2026 |
+| FidiaCorp-backend | feature/sprint2-testing | 5b51725 | test(acceptance): execute sprint scenarios and provide isolated browser fixture | — | 28/10/2026 |
+| FidiaCorp-backend | feature/sprint2-api-documentation | ced9555 | docs: align OpenAPI and API guide with sprint two contracts | — | 28/10/2026 |
+| FidiaCorp-backend | feature/sprint2-deployment | c5f70f7 | feat: configure versioned database migrations and backend deployment | — | 29/10/2026 |
+| FidiaCorp-FrontEnd | feature/account-management | 1203dcf | feat(accounts): integrate login registration and editable profile | — | 27/10/2026 |
+| FidiaCorp-FrontEnd | feature/two-factor-authentication | 58b9acd | feat(security): integrate two-factor setup and OTP login interface | — | 27/10/2026 |
+| FidiaCorp-FrontEnd | feature/session-logout | 9b2bb91 | feat(session): integrate logout and safe remote revocation retry | — | 27/10/2026 |
+| FidiaCorp-FrontEnd | feature/property-management | 44a641d | feat(properties): add catalog filters registration and confirmed deletion | — | 27/10/2026 |
+| FidiaCorp-FrontEnd | feature/credit-offer-notifications | 12e0f53 | feat(offers): display private offers and poll in-app notifications | — | 27/10/2026 |
+| FidiaCorp-FrontEnd | feature/payment-schedule | 367048c | feat(schedules): add validated simulation forms and complete payment tables | — | 28/10/2026 |
+| FidiaCorp-FrontEnd | feature/sprint2-testing | c1806c6 | test: add real API browser acceptance journeys | — | 28/10/2026 |
+| FidiaCorp-FrontEnd | feature/sprint2-deployment | fec0e91 | feat: configure frontend production builds and SPA deployment | — | 29/10/2026 |
+
+La persistencia incorpora cuentas, configuración TOTP, revocaciones, propiedades, ofertas y avisos. La identidad se obtiene del principal autenticado; la oferta conserva la instantánea del inmueble y el cronograma queda asociado a su destinatario. La generación de la oferta y de su aviso comparte transacción para evitar registros parciales.
+
+En la web se integran formularios de acceso y perfil, configuración TOTP, catálogo, filtros, ofertas, avisos y tablas completas de pagos. El feed consulta cada cinco segundos mientras la pestaña está visible y autenticada; al cerrar sesión se detiene. Esta implementación utiliza polling y no se describe como notificación push o SSE.
+
+EV-S2-01 identifica las pruebas backend; EV-S2-02, las pruebas unitarias web; EV-S2-03, el build; EV-S2-04, los recorridos Chrome; EV-S2-05, el contrato OpenAPI; EV-S2-06, configuración y migraciones; EV-S2-07, seguimiento documental y revisión pendiente.
 
 #### 5.3.2.3. Testing Suite Evidence for Sprint Review
 
-La estrategia de pruebas del Sprint 2 abarcó una verificación multinivel ejecutada íntegramente de manera automatizada:
+La verificación se reprodujo el 30 de octubre de 2026 con JDK 21.0.13, Maven 3.9.9, Node.js 24.11.1 y pnpm 12.15.0 sobre las revisiones indicadas. El backend se ejecutó con H2 para pruebas y sin credenciales de producción. Los resultados se registran por suite para no confundir la cobertura histórica del TP1 con la del incremento actual.
 
-**1. Especificación BDD en Gherkin (`sprint2.feature`):**
-Ubicada en `src/test/resources/features/sprint2.feature`, formaliza en lenguaje de negocio los 7 escenarios de aceptación verificados mediante Cucumber JVM y Spring Boot Test (`Sprint2AcceptanceTest.java`):
+| **Suite backend** | **Casos** | **Fallos / errores** | **Omitidos** |
+| --- | --- | --- | --- |
+| Sprint2AcceptanceTest | 7 | 0 | 0 |
+| HexagonalArchitectureTest | 5 | 0 | 0 |
+| FinanceReferenceTest | 9 | 0 | 0 |
+| FrenchAmortizationEngineTest | 4 | 0 | 0 |
+| TotpSecurityTest | 4 | 0 | 0 |
+| AccountIntegrationTest | 4 | 0 | 0 |
+| CreditOfferIntegrationTest | 8 | 0 | 0 |
+| OpenApiContractTest | 7 | 0 | 0 |
+| PropertyIntegrationTest | 8 | 0 | 0 |
+| ScheduleIntegrationTest | 8 | 0 | 0 |
+| SessionLogoutIntegrationTest | 7 | 0 | 0 |
+| TwoFactorIntegrationTest | 6 | 0 | 0 |
+| TOTAL | 77 | 0 | 0 |
 
-```gherkin
-Feature: Sprint 2 authenticated housing credit journeys
-  All bank proposals are DEMO; users can only read their own private resources.
+| **Verificación web** | **Resultado reproducido** |
+| --- | --- |
+| pnpm test:unit | 36 pruebas aprobadas; 0 fallos y 0 omitidas. |
+| pnpm build | Build de producción aprobado; 53 módulos transformados. |
+| Herramientas | Node 24.11.1; pnpm 12.15.0; Vite 8.3.3. |
 
-  @US02
-  Scenario: Profile changes survive a new login and invalid changes do not persist
-    Given registered clients and an advisor with independent sessions
-    When the client submits an invalid profile then saves a valid profile
-    Then a new login reads the saved profile and the other client remains unchanged
+**Commits de pruebas del Sprint 2. Repositorio de Pruebas:**
 
-  @US03
-  Scenario: Only a valid authenticator code enables the second factor
-    Given registered clients and an advisor with independent sessions
-    When the client configures TOTP and tries an invalid code followed by a valid code
-    Then login without the second factor issues no token
+FidiaCorp-backend (src/test, incluyendo Sprint2AcceptanceTest y archivos .feature) y FidiaCorp-FrontEnd (tests/ y tests/e2e/acceptance.spec.js).
 
-  @US04
-  Scenario: Logout revokes the presented token without revoking a second session
-    Given registered clients and an advisor with independent sessions
-    When the client closes one of two active sessions
-    Then the closed session is rejected and the other session can read its profile
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/payment-schedule | 4440b97 | fix(finance): preserve decimal accuracy against independent reference schedules | — | 28/10/2026 |
+| FidiaCorp-backend | feature/sprint2-testing | 5b51725 | test(acceptance): execute sprint scenarios and provide isolated browser fixture | — | 28/10/2026 |
+| FidiaCorp-FrontEnd | feature/sprint2-testing | c1806c6 | test: add real API browser acceptance journeys | — | 28/10/2026 |
 
-  @US08 @US07-dependency
-  Scenario: Only the property owner can remove a registered property
-    Given registered clients and an advisor with independent sessions
-    When another client tries to delete the property before its owner deletes it
-    Then the deleted property is no longer in the catalogue or available by ID
+**Pruebas incluidas por commit:** 4440b97 — Incorpora FinanceReferenceTest con 9 casos de referencia independientes para cronogramas, TEM, TIR, TCEA y VAN. 5b51725 — Añade Sprint2AcceptanceTest (7 escenarios Gherkin), pruebas de integración por contexto y OpenApiContractTest (77 pruebas aprobadas). c1806c6 — Incorpora 36 pruebas unitarias (pnpm test:unit) y 6 recorridos E2E en Chrome con Playwright contra la API real.
 
-  @US10
-  Scenario: An issued DEMO offer creates a private notification that can be read twice
-    Given registered clients and an advisor with independent sessions
-    When the advisor issues an offer to the client
-    Then only the recipient sees the offer and its notification and marking it read is idempotent
+Los siete escenarios Gherkin relacionan una especificación ejecutable con cada historia del sprint. Cubren persistencia de perfil; activación de segundo factor; revocación de una sesión; eliminación por propietario; privacidad e idempotencia de avisos; cronograma persistente tras eliminar el inmueble; y combinación AND de etiquetas con texto y propietario.
 
-  @US11
-  Scenario: A received offer keeps one persisted schedule after catalogue deletion
-    Given registered clients and an advisor with independent sessions
-    When the advisor issues an offer to the client
-    And the source property is removed and the recipient generates its schedule twice
-    Then the same persisted schedule is returned only to its recipient with zero final balance
+EV-S2-04: los seis recorridos Playwright finalizaron aprobados en Chrome contra la API H2 real. Se verificaron perfil, catálogo, oferta y aviso por polling, simulación y cronograma, aislamiento/logout y TOTP real. Las suites de backend ya incluyen los siete escenarios Gherkin; no se suman otra vez a las 77 pruebas.
 
-  @US14
-  Scenario: Normalized tags combine with text and ownership using AND
-    Given registered clients and an advisor with independent sessions
-    When properties with overlapping tags are registered
-    Then the search returns only properties matching every requested tag and owner
-```
+Para reproducir los recorridos en Windows se utilizó una orquestación local de procesos y una adaptación de permisos del archivo temporal del fixture. Los escenarios versionados de Playwright y el código de la aplicación se mantuvieron sin cambios. El manifiesto con credenciales de prueba se eliminó al finalizar; no se incluye en las evidencias.
 
-<p align="center">
-  <img src="Resources/capitulo-5/ejecucion_sprint2_cucumber_gherkin.svg" alt="Ejecución de la suite Cucumber BDD de Sprint 2" width="850">
-</p>
+Los nueve casos de FinanceReferenceTest contrastan cronogramas y métricas con datos de referencia independientes incluidos en el repositorio. Las pruebas de arquitectura verifican las cinco reglas expresadas en ArchUnit. Ninguna de estas suites sustituye una evaluación regulatoria ni una medición de rendimiento con la carga de QA-01.
 
-*Figura 5.4. Aprobación del 100% de escenarios BDD en Gherkin mediante Cucumber JVM (7 escenarios, 28 pasos superados).*
+**Reproducción de las verificaciones**
 
-**2. Pruebas de Integración Backend (Spring Boot Test + H2):**
-El backend cuenta con suites de integración dedicadas que validan el comportamiento coordinado entre puertos y adaptadores:
-- `AccountIntegrationTest`: Registro de clientes, unicidad de correos y actualización autorizada de perfiles.
-- `TwoFactorIntegrationTest`: Ciclo de vida TOTP, generación de secretos, cifrado AES-256-GCM y bloqueo por intentos fallidos.
-- `SessionLogoutIntegrationTest`: Revocación inmediata en base de datos del token Bearer presentado, manteniendo sesiones paralelas activas.
-- `PropertyIntegrationTest`: Catálogo compartido, aislamiento por propietario, filtros combinados AND y borrado lógico.
-- `CreditOfferIntegrationTest`: Creación atómica de oferta/aviso y restricciones de acceso exclusivo para el destinatario.
-- `ScheduleIntegrationTest`: Generación transaccional idempotente de cronogramas y liquidación de saldo a 0.00.
-- `PostgresMigrationIT`: Verificación de la aplicación secuencial de las migraciones Flyway V1 a V7 en PostgreSQL 16 aislado.
+Backend: mvn -B -ntp verify
 
-**3. Pruebas Unitarias Frontend (Node.js Test Runner):**
-Ejecutadas mediante `pnpm test:unit` (`node --test tests/*.test.js`), evalúan de forma aislada la lógica de presentación y transporte:
-- **Resultado:** **36 pruebas ejecutadas, 36 aprobadas (0 fallos, 0 omitidas)** en un tiempo de **737 ms**.
-- **Cobertura:** Validación de formatos de email y contraseñas UTF-8; inyección de cabeceras de autorización y manejo de 401; limpieza inmediata de sesión en logout; sondeo no solapado del centro de notificaciones cada 5 segundos; precisión decimal en tasas y montos monetarios máximos; normalización de etiquetas AND; y validación de códigos TOTP de 6 dígitos.
+Frontend: pnpm install --frozen-lockfile --ignore-scripts
 
-**4. Pruebas de Aceptación End-to-End en Navegador Real (Playwright):**
-Ubicadas en `tests/e2e/acceptance.spec.js`, orquestan un fixture local y validan 6 recorridos de usuario completos interactuando directamente contra el DOM del navegador y la API real del backend (sin simulación ni mockeo de rutas):
+Frontend: pnpm test:unit
 
-| ID Journey | Escenario de Usuario Validado | Historias Cubiertas | Duración | Estado |
-|---|---|---|---|---|
-| **E2E-01** | Registro de cuenta, rechazo de credenciales inválidas, actualización de perfil y persistencia tras re-ingreso. | US01, US02, US04 | 1.28 s | **Passed** |
-| **E2E-02** | Catálogo inmobiliario real: registro con precio 16+2 decimales, filtros combinados AND, cancelación en modal y confirmación de borrado lógico autorizado con verificación 404 por ID. | US07, US08, US14 | 1.54 s | **Passed** |
-| **E2E-03** | Emisión de oferta DEMO por asesor, recepción en tiempo real mediante sondeo de notificaciones, lectura idempotente y generación de cronograma de 240 cuotas con saldo final 0.00. | US10, US11 | 2.10 s | **Passed** |
-| **E2E-04** | Simulación directa con opciones avanzadas (COK, seguros, gracia), guardado por UUID, recuperación y aislamiento estricto de recursos frente a un segundo usuario autenticado (404/403). | US11, US12 | 1.89 s | **Passed** |
-| **E2E-05** | Revocación selectiva de sesión en cierre de sesión: el token cerrado recibe 401 mientras que una segunda sesión paralela del mismo usuario continúa plenamente autorizada. | US04 | 0.89 s | **Passed** |
-| **E2E-06** | Ciclo completo de segundo factor: generación de clave de configuración, activación con código OTP válido, exigencia obligatoria de OTP en login y desactivación mediante segundo código. | US03 | 2.94 s | **Passed** |
+Frontend: VITE_API_BASE_URL=/api/v1 pnpm build
 
-<p align="center">
-  <img src="Resources/capitulo-5/ejecucion_sprint2_acceptance_playwright.svg" alt="Ejecución de pruebas unitarias y Playwright E2E en frontend" width="850">
-</p>
-
-*Figura 5.5. Aprobación íntegra de las 36 pruebas unitarias y 6 recorridos de aceptación E2E con Playwright.*
+Los informes nativos se generan en target/surefire-reports, target/cucumber, target/site/jacoco y target/openapi/generated.json del backend. Las pruebas web se encuentran en tests/\*.test.js y tests/e2e/acceptance.spec.js. Los reportes son artefactos de ejecución locales; su ausencia en Git no se interpreta como un resultado fallido, pues están excluidos del versionado.
 
 #### 5.3.2.4. Execution Evidence for Sprint Review
 
-La verificación del incremento se comprobó ejecutando los flujos integrados entre el cliente web Vue 3 y el backend Spring Boot:
+La ejecución local utiliza la aplicación Vue contra una API Spring Boot real con H2, dentro de un entorno aislado de pruebas. Se usan cuentas y datos temporales, sin interceptar ni reemplazar las respuestas HTTP de la API. Las capturas siguientes corresponden a esa ejecución y se identifican separadamente de las imágenes de interfaz aportadas en el Sprint 1.
 
-1. **Gestión de Cuentas y Autenticación con 2FA (US01, US02, US03, US04):**
-   - El usuario se registra mediante `POST /api/v1/auth/register` recibiendo código HTTP 201 Created y el perfil inicial con rol `ROLE_CLIENT`.
-   - En la sección de configuración de seguridad, solicita la activación de 2FA (`POST /api/v1/users/me/two-factor/setup`), recibiendo la URI canónica `otpauth://totp/CrediCasa:...` y el secreto en Base32 (cifrado en base de datos mediante clave simétrica de 256 bits).
-   - Ingresa el código de 6 dígitos provisto por Google Authenticator (`POST /api/v1/users/me/two-factor/confirm`). Al volver a iniciar sesión, el sistema exige obligatoriamente la contraseña primaria y el token OTP vigente antes de emitir el token JWT Bearer.
-   - Al pulsar "Cerrar sesión", el frontend invoca `POST /api/v1/auth/logout`. El backend registra el hash SHA-256 del token en la tabla `revoked_tokens`. Cualquier intento posterior de reutilizar el token revocado es rechazado inmediatamente con código HTTP 401 Unauthorized.
+![Figura 5.20. Pantalla de ingreso ejecutada localmente en la revisión del Sprint 2.](Resources/tf1/word-381baecfe2b7.png)
 
-2. **Catálogo Inmobiliario con Filtros AND y Borrado Lógico (US07, US08, US14):**
-   - Un usuario con rol `ROLE_CLIENT` o `ROLE_REALTOR` registra una propiedad enviando título, dirección, precio y etiquetas normalizadas (`POST /api/v1/properties`).
-   - La consulta `GET /api/v1/properties?tags=terraza&tags=estacionamiento&mine=true` ejecuta una cláusula de conjunción lógica AND sobre el catálogo, retornando exclusivamente los inmuebles que satisfacen todos los filtros solicitados.
-   - Al solicitar la eliminación de un inmueble propio (`DELETE /api/v1/properties/{id}`), el sistema solicita confirmación en un modal reactivo. Tras la confirmación, se marca la columna `deleted_at` (borrado lógico), excluyéndolo del catálogo compartido pero preservando la integridad de su información en cotizaciones históricas previamente emitidas. Un intento de borrado por un tercero devuelve HTTP 403 Forbidden.
+*Figura 5.20. Pantalla de ingreso ejecutada localmente en la revisión del Sprint 2.*
 
-3. **Ofertas Bancarias DEMO y Centro de Notificaciones en Tiempo Real (US10, US11):**
-   - Un asesor inmobiliario emite una propuesta de crédito DEMO para un cliente específico (`POST /api/v1/offers`). La operación transaccional persiste la oferta en `credit_offers` y genera simultáneamente un registro en `offer_notifications`.
-   - El cliente, con sesión abierta en el navegador, recibe el aviso de manera automática gracias al módulo de sondeo reactivo (`feed.js`) que consulta `GET /api/v1/notifications` cada 5 segundos sin recargar la página. El contador del badge se incrementa de forma dinámica.
-   - El cliente abre el detalle de la oferta y presiona "Generar o recuperar cronograma". El endpoint `POST /api/v1/offers/{offerId}/schedule` calcula las 240 cuotas de amortización bajo el método francés, liquida el saldo insoluto final exactamente a `0.00` y persiste la simulación vinculada a la oferta de forma idempotente (solicitudes posteriores devuelven el mismo cronograma sin duplicar registros).
+![Figura 5.21. Perfil y configuración de seguridad de una cuenta temporal de pruebas.](Resources/tf1/word-1415c1e1bab5.png)
+
+*Figura 5.21. Perfil y configuración de seguridad de una cuenta temporal de pruebas.*
+
+![Figura 5.22. Catálogo consultado contra la API H2 del entorno de pruebas.](Resources/tf1/word-23e547311966.png)
+
+*Figura 5.22. Catálogo consultado contra la API H2 del entorno de pruebas.*
+
+![Figura 5.23. Cronograma de una oferta DEMO generado y consultado en la aplicación ejecutada.](Resources/tf1/word-7c41205aa34d.png)
+
+*Figura 5.23. Cronograma de una oferta DEMO generado y consultado en la aplicación ejecutada.*
+
+| **Historia** | **Recorrido revisado** | **Resultado que debe conservarse** |
+| --- | --- | --- |
+| US02 | Ingresar, editar perfil y volver a iniciar sesión. | Los datos válidos persisten y una entrada inválida no los reemplaza. |
+| US03 | Configurar TOTP, confirmar e ingresar con código. | No se emite acceso completo sin el OTP exigido. |
+| US04 | Cerrar una sesión y reutilizar su Bearer. | La API rechaza el token cerrado y mantiene otra sesión independiente. |
+| US08 / US14 | Registrar, buscar, filtrar, cancelar y confirmar eliminación. | La consulta combina etiquetas; solo el propietario elimina. |
+| US10 | Emitir oferta DEMO y observar el aviso sin recargar. | Solo el destinatario recibe el aviso; su lectura es idempotente. |
+| US11 | Generar y recuperar dos veces el cronograma de la oferta. | Se conserva un único resultado persistido con saldo final 0.00. |
+
+El entorno de ejecución y sus pruebas demuestran el incremento en condiciones locales. El intervalo de polling es una configuración observada y no un SLA de entrega. No se deduce de estas capturas una publicación en Internet, el funcionamiento de un contenedor o la conexión a un banco real.
+
+**Video de la Sprint Review:** No se registró video en este corte.
 
 #### 5.3.2.5. Microservices Documentation Evidence for Sprint Review
 
-La totalidad de operaciones del incremento del Sprint 2 está formalmente documentada bajo el estándar **OpenAPI 3.0** mediante la clase de gobierno de contratos `ApiContractDocumentation.java`. A continuación se detalla la especificación canónica de los **24 endpoints** expuestos por la API REST:
+La documentación corresponde a las operaciones del backend core. Se conserva el nombre del apartado exigido por la guía, mientras la descomposición en varios microservicios sigue como diseño del capítulo IV. Springdoc publica Swagger UI en /swagger-ui.html y OpenAPI en /v3/api-docs; OpenApiContractTest verifica el contrato a través de HTTP real y genera una copia de la especificación.
 
-| Tag OpenAPI | Método | Ruta del Endpoint | Parámetros | Esquema Request / Response | Códigos HTTP |
-|---|---|---|---|---|---|
-| **Acceso** | `POST` | `/api/v1/auth/register` | Ninguno (público) | Req: `RegisterAccountRequest` (firstName, lastName, email, password)<br>Res: `AccountProfileResponse` (id, email, roles, createdAt) | `201 Created`, `400 Bad Request` |
-| **Acceso** | `POST` | `/api/v1/auth/login` | Ninguno (público) | Req: `AuthRequestDto` (email, password, otp opcional)<br>Res: `AuthResponseDto` (token Bearer, email, roles, expiresIn) | `200 OK`, `400 Bad Request`, `401 Unauthorized` |
-| **Acceso** | `POST` | `/api/v1/auth/logout` | Bearer Token | Req: Sin cuerpo (revoca el token del encabezado Authorization)<br>Res: Sin cuerpo | `204 No Content`, `401 Unauthorized` |
-| **Perfil** | `GET` | `/api/v1/users/me` | Bearer Token | Res: `AccountProfileResponse` con datos de la cuenta autenticada | `200 OK`, `401 Unauthorized` |
-| **Perfil** | `PUT` | `/api/v1/users/me` | Bearer Token | Req: `UpdateProfileRequest` (firstName, lastName, email)<br>Res: `AccountProfileResponse` actualizado | `200 OK`, `400 Bad Request`, `401 Unauthorized` |
-| **Segundo factor** | `GET` | `/api/v1/users/me/two-factor` | Bearer Token | Res: `TwoFactorStatusResponse` (enabled: boolean, pending: boolean) | `200 OK`, `401 Unauthorized` |
-| **Segundo factor** | `POST` | `/api/v1/users/me/two-factor/setup` | Bearer Token | Req: `TwoFactorSetupRequest` (password de validación)<br>Res: `TwoFactorSetupResponse` (secret en Base32, otpauthUri, expiresIn) | `200 OK`, `400 Bad Request`, `401 Unauthorized`, `503 Service Unavailable` |
-| **Segundo factor** | `POST` | `/api/v1/users/me/two-factor/confirm` | Bearer Token | Req: `TwoFactorCodeRequest` (código OTP de 6 dígitos)<br>Res: `TwoFactorStatusResponse` (enabled: true) | `200 OK`, `400 Bad Request`, `401 Unauthorized` |
-| **Segundo factor** | `POST` | `/api/v1/users/me/two-factor/disable` | Bearer Token | Req: `TwoFactorDisableRequest` (password y código OTP)<br>Res: `TwoFactorStatusResponse` (enabled: false) | `200 OK`, `400 Bad Request`, `401 Unauthorized` |
-| **Inmuebles** | `POST` | `/api/v1/properties` | Bearer Token | Req: `CreatePropertyRequest` (title, address, description, price, currency, tags)<br>Res: `PropertyResponse` con cabecera `Location` | `201 Created`, `400 Bad Request`, `401 Unauthorized` |
-| **Inmuebles** | `GET` | `/api/v1/properties` | Query: `q`, `tags`, `mine`, `page`, `size` | Res: `PropertyPageResponse` con lista paginada de inmuebles activos | `200 OK`, `401 Unauthorized` |
-| **Inmuebles** | `GET` | `/api/v1/properties/{id}` | Path variable `id` (UUID), Bearer | Res: `PropertyResponse` con detalle completo del inmueble | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| **Inmuebles** | `DELETE` | `/api/v1/properties/{id}` | Path variable `id` (UUID), Bearer | Req: Sin cuerpo (solo propietario autorizado; borrado lógico)<br>Res: Sin cuerpo | `204 No Content`, `401 Unauthorized`, `403 Forbidden`, `404 Not Found` |
-| **Ofertas DEMO** | `POST` | `/api/v1/offers` | Bearer Token (ROLE_REALTOR) | Req: `CreateCreditOfferRequest` (propertyId, recipientEmail, bankCode, loanAmount, tea, termMonths)<br>Res: `CreditOfferResponse` | `201 Created`, `400 Bad Request`, `401 Unauthorized`, `403 Forbidden` |
-| **Ofertas DEMO** | `GET` | `/api/v1/offers` | Query: `page`, `size`, Bearer | Res: `CreditOfferPageResponse` con ofertas recibidas por el usuario | `200 OK`, `401 Unauthorized` |
-| **Ofertas DEMO** | `GET` | `/api/v1/offers/{offerId}` | Path variable `offerId` (UUID), Bearer | Res: `CreditOfferResponse` con snapshot inmutable del inmueble | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| **Cronogramas** | `POST` | `/api/v1/offers/{offerId}/schedule` | Path variable `offerId` (UUID), Bearer | Req: Sin cuerpo (destinatario autorizado)<br>Res: `SimulationResponseDto` (cronograma de amortización con saldo 0.00) | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| **Cronogramas** | `GET` | `/api/v1/offers/{offerId}/schedule` | Path variable `offerId` (UUID), Bearer | Res: `SimulationResponseDto` (consulta de cronograma persistido) | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| **Avisos** | `GET` | `/api/v1/notifications` | Query: `unreadOnly`, `page`, `size`, Bearer | Res: `NotificationPageResponse` con lista de avisos y `unreadCount` | `200 OK`, `401 Unauthorized` |
-| **Avisos** | `PATCH` | `/api/v1/notifications/{id}/read` | Path variable `id` (UUID), Bearer | Req: Sin cuerpo (marca lectura idempotente)<br>Res: `OfferNotificationResponse` con `readAt` registrado | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| **Cronogramas** | `POST` | `/api/v1/simulations/calculate` | Bearer Token | Req: `SimulationRequestDto` (monto, plazo, TEA, gracia, balón, seguros)<br>Res: `SimulationResponseDto` (cronograma de 240 cuotas y métricas TCEA/VAN/TIR) | `201 Created`, `400 Bad Request`, `401 Unauthorized` |
-| **Cronogramas** | `GET` | `/api/v1/simulations/{id}` | Path variable `id` (UUID), Bearer | Res: `SimulationResponseDto` (recuperación de simulación propia) | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| **Referencias DEMO**| `GET` | `/api/v1/banking/benchmarks` | Ninguno (público) | Res: `BankRateResponseDto[]` con tasas activas referenciales | `200 OK` |
-| **Referencias DEMO**| `GET` | `/api/v1/banking/banks/{bankCode}/offer` | Path variable `bankCode`, Bearer | Res: `BankRateResponseDto` de BCP o Interbank | `200 OK`, `404 Not Found` |
+| **Método** | **Ruta bajo /api/v1** | **Acceso y comportamiento** | **Éxito** |
+| --- | --- | --- | --- |
+| POST | /auth/register | Público; crea CLIENT | 201 |
+| POST | /auth/login | Contraseña y OTP si está activo | 200 |
+| POST | /auth/logout | Revoca solo el Bearer presentado | 204 |
+| GET / PUT | /users/me | Perfil del principal | 200 |
+| GET | /users/me/two-factor | Estado propio sin secreto | 200 |
+| POST | /users/me/two-factor/setup | Contraseña; configuración pendiente | 200 |
+| POST | /users/me/two-factor/confirm | OTP pendiente válido | 200 |
+| POST | /users/me/two-factor/disable | Contraseña y OTP nuevo | 200 |
+| POST / GET | /properties | Registrar o buscar catálogo autenticado | 201 / 200 |
+| GET | /properties/{id} | Consultar inmueble activo | 200 |
+| DELETE | /properties/{id} | Solo propietario; borrado lógico | 204 |
+| POST | /offers | REALTOR; inmueble propio; CLIENT destinatario | 201 |
+| GET | /offers | Ofertas recibidas propias | 200 |
+| GET | /offers/{id} | Solo destinatario | 200 |
+| POST / GET | /offers/{id}/schedule | Generar idempotentemente o recuperar | 200 |
+| GET | /notifications | Avisos propios y unreadCount | 200 |
+| PATCH | /notifications/{id}/read | Lectura propia e idempotente | 200 |
+| POST | /simulations/calculate | Calcular y persistir simulación propia | 201 |
+| GET | /simulations/{id} | Solo propietario | 200 |
 
-<p align="center">
-  <img src="Resources/capitulo-5/swagger_ui_sprint2_endpoints.svg" alt="Documentación interactiva OpenAPI 3.0 de Sprint 2 en Swagger UI" width="850">
-</p>
+Los contratos de catálogo, ofertas y simulaciones transmiten importes y tasas como cadenas decimales exactas. Las fechas son ISO YYYY-MM-DD. Los contadores y plazos siguen siendo enteros JSON. Las respuestas de seguridad se interpretan primero por estado HTTP, ya que los filtros no garantizan siempre un cuerpo JSON.
 
-*Figura 5.6. Catálogo oficial de 24 endpoints OpenAPI 3.0 documentados en Swagger UI.*
+| **Estado** | **Tratamiento relevante del incremento** |
+| --- | --- |
+| 400 | Entrada, UUID o combinación financiera inválidos. |
+| 401 | Credenciales, Bearer o segundo factor inválidos según el flujo. |
+| 403 | Rol insuficiente o operación sobre inmueble ajeno. |
+| 404 | Recurso ajeno/no visible, eliminado o cronograma aún no generado. |
+| 409 | Correo ocupado o conflicto de estado. |
+| 429 | Bloqueo del segundo factor; Retry-After informa la espera. |
+| 503 | Segundo factor indisponible por configuración criptográfica. |
+
+La consulta de simulación inexistente utiliza ahora una excepción específica y respuesta 404 en la revisión del Sprint 2. Esto actualiza el comportamiento 400/404 pendiente que se documentó en el corte histórico del Sprint 1. Las respuestas privadas y la configuración TOTP incluyen Cache-Control: no-store.
 
 #### 5.3.2.6. Software Deployment Evidence for Sprint Review
 
-El incremento del Sprint 2 se empaqueta de forma desacoplada y reproducible garantizando la independencia entre capas de datos, lógica de negocio y presentación:
+El incremento dispone de artefactos construidos y configuración de puesta en marcha. El backend produce el JAR ejecutable y el frontend genera dist/. La configuración incorpora migraciones Flyway V1–V7 y validación del esquema por Hibernate. La comprobación de salud se realiza mediante /actuator/health.
 
-1. **Orquestación de Contenedores con Docker Compose:**
-   - Servicio `credicasa-backend`: Construido a partir de la imagen multi-stage `Dockerfile` con Eclipse Temurin 21 JRE, exponiendo el puerto 8080 en loopback (`127.0.0.1:8080`) e inyectando claves criptográficas de entorno.
-   - Servicio `postgres`: Imagen oficial `postgres:16-alpine`, con volumen persistente `postgres_data` y comprobación periódica de salud (`pg_isready`).
+EV-S2-06: mvn -Ppostgres-migrations verify finalizó con BUILD SUCCESS y tres pruebas aprobadas, sin fallos, errores ni omitidas. El servidor PostgreSQL 16.14 aislado verificó base nueva/reinicio, adopción explícita del esquema histórico y rechazo de un esquema desconocido. Esta comprobación valida los escenarios de migración incluidos y no equivale a desplegar la aplicación en la nube.
 
-2. **Gobernanza de Datos con Flyway:**
-   - La base de datos aplica estrictamente las 7 migraciones SQL versionadas (`V1` a `V7`). Hibernate valida el esquema en el arranque (`ddl-auto: validate`) sin ejecutar modificaciones automáticas DDL.
-   - La suite de prueba `PostgresMigrationIT` valida en el perfil `postgres-migrations` que una base de datos nueva aplique las migraciones en orden cronológico y que un esquema existente sea adoptado con baseline explícito (`baselineVersion=0`) sin pérdida de datos históricos.
+| **Componente** | **Configuración disponible** | **Comprobación o límite** |
+| --- | --- | --- |
+| Backend | Dockerfile y Compose con PostgreSQL 16; variables para conexión y claves. | JAR construido; ejecución de Docker/Compose no acreditada en este corte. |
+| Datos | Flyway V1–V7; ddl-auto validate; adopción explícita de una base existente. | Los históricos sin propietario no se atribuyen por suposición. |
+| Frontend | Build con VITE\_API\_BASE\_URL=/api/v1 y ejemplo deploy/nginx.conf. | dist/ generado; Nginx y hosting público pendientes de evidencia. |
+| Identidad | JWT\_SECRET y TWO\_FACTOR\_ENCRYPTION\_KEY se suministran por entorno. | Los secretos no se incorporan al build web ni al informe. |
+| Origen y rutas | CORS explícito o proxy del mismo origen; fallback SPA. | La apertura directa de rutas web exige configurar el servidor estático. |
 
-3. **Alojamiento Web Frontend con Nginx:**
-   - El cliente SPA construido mediante Vite y Tailwind CSS (`pnpm build`) se despliega sobre un contenedor Nginx optimizado (`deploy/nginx.conf`). Se implementa la regla de redirección `try_files $uri $uri/ /index.html;`, permitiendo que el navegador recargue o acceda directamente a rutas como `/realState`, `/offers` o `/profile` sin provocar errores 404 HTTP del servidor web.
+Secuencia de publicación: configurar el entorno de servidor; respaldar y revisar la base existente; aplicar el procedimiento Flyway documentado; construir e iniciar el backend; compilar la web con la URL de API prevista; servir dist/ con rutas SPA; y registrar salud, versión y una solicitud autenticada. La aceptación del despliegue requiere evidencia del entorno donde efectivamente se publique.
 
-<p align="center">
-  <img src="Resources/capitulo-5/despliegue_docker_compose_flyway.svg" alt="Estado de despliegue Docker Compose y migraciones Flyway V1-V7" width="850">
-</p>
-
-*Figura 5.7. Evidencia de servicios Docker Compose en ejecución y aplicación exitosa de migraciones Flyway V1 a V7.*
+Quedan por adjuntar la URL pública, la versión desplegada, la captura del proveedor o servidor y la comprobación de contenedores si se utiliza Docker.
 
 #### 5.3.2.7. Team Collaboration Insights during Sprint
 
-Durante el desarrollo del Sprint 2 (22 al 29 de octubre de 2026), el equipo consolidó una dinámica de trabajo ágil bajo GitFlow con revisiones cruzadas de pull requests y distribución clara de responsabilidades técnicas:
+Los historiales registran commits por capacidad y su integración en develop. Las revisiones funcionales del Sprint 2 examinadas figuran bajo el autor Git Sebastian. Esa autoría identifica el registro del repositorio y no se distribuye automáticamente entre los integrantes del grupo ni acredita quién diseñó, probó o revisó cada cambio.
 
-- **Oliver Jonseck (Frontend Lead):** Lideró la reestructuración del cliente web adoptando pnpm 12.15, la implementación de la vista de catálogo (`PropertiesView.vue`), filtros multicriterio AND, modales de confirmación para borrado de inmuebles y el centro de notificaciones reactivo con sondeo cada 5 segundos.
-- **Jesus Godoy (Database & Infrastructure Lead):** Diseñó el modelo de datos relacional y las 7 migraciones Flyway (`V1` a `V7`), asegurando integridad referencial, índices compuestos y la suite de pruebas de persistencia PostgreSQL 16 (`PostgresMigrationIT`).
-- **Diego Pumahualcca (Security Engineer):** Implementó la arquitectura de seguridad multifactor TOTP RFC 6238 en `TwoFactorController`, el algoritmo criptográfico simétrico AES-256-GCM para protección de secretos en reposo (`AesGcmSecretProtectionAdapter`) y la revocación persistente de tokens Bearer en logout (`V4__token_revocation.sql`).
-- **Diego Ramos (Backend & Architecture Lead):** Diseñó los contratos de API y formalizó la documentación OpenAPI 3.0 para los 24 endpoints mediante `ApiContractDocumentation.java`, estandarizando la serialización determinista de importes monetarios con `PlainDecimalSerializer` y orquestando los cronogramas idempotentes de ofertas (`OfferScheduleService`).
-- **Luis Sebastián Rubio (QA & Automation Lead):** Diseñó la especificación formal de características en Gherkin (`sprint2.feature`), implementó la suite de 36 pruebas unitarias de frontend con Node.js y desarrolló la batería completa de pruebas de aceptación E2E con Playwright (`acceptance.spec.js`), coordinando la validación continua en los pull requests.
+Se conserva la distribución propuesta del Sprint 1 como referencia histórica. Para este incremento se requiere que el equipo confirme responsables y revisores por historia, vincule sus aportes con commits o tareas y registre la decisión de aceptación. No se atribuyen reuniones, horas efectivas o porcentajes de participación sin un registro que los sustente.
 
-#### 5.3.2.8. Kanban Board → Avance 3
+| **Frente** | **Hallazgo sustentado** | **Acción para la revisión del equipo** |
+| --- | --- | --- |
+| Integración | Backend y frontend evolucionaron por capacidades compatibles. | Revisar cada historia con su contrato y recorrido completo. |
+| Seguridad | TOTP, revocación y permisos cuentan con pruebas específicas. | Revisar resultados negativos y conservar la versión evaluada. |
+| Calidad financiera | El incremento incorpora referencias independientes y cronogramas propios. | Examinar tolerancias, fechas, gracia y el saldo final. |
+| Operación | Existen build y configuración, con publicación aún por acreditar. | Registrar el responsable y evidencia de la puesta en marcha. |
+| Documentación | El informe previo quedó detrás de las ramas develop. | Actualizar el reporte al consolidar cada incremento. |
 
-A continuación se presenta el estado de cierre del tablero Kanban para el Sprint 2 (Avance 3), evidenciando que la totalidad de las 7 historias de usuario comprometidas alcanzaron el estado **Done** con criterios de aceptación demostrados:
+#### 5.3.2.8. Kanban Board
 
-<a id="5328-kanban-board--avance-3"></a>
+El tablero siguiente representa el estado documental del corte del 30 de octubre. Su función es organizar la revisión del Avance 3 con base en código y verificaciones reproducidas; no se presenta como captura de un tablero externo ni como historial de movimientos durante el sprint.
 
-| Por Hacer (Sprint 3) | En Proceso | En Revisión | Terminado (Done) — Sprint 2 Verificado |
-|---|---|---|---|
-| **US05:** Integración de pasarela de pago (Culqi / Stripe). | *(Ninguna tarea pendiente)* | *(Incremento verificado)* | **US02:** Edición y persistencia de perfil de usuario (`AccountService`, `ProfileView.vue`). |
-| **US16:** Mensajería bidireccional y chat con entidades bancarias. | | | **US03:** Segundo factor de autenticación TOTP RFC 6238 con cifrado AES-256-GCM (`TwoFactorService`). |
-| **US17:** Verificación registral automatizada de inmuebles con Sunarp. | | | **US04:** Cierre de sesión seguro con revocación persistente de JWT en BD (`revoked_tokens`). |
-| **US18:** Descarga y exportación asíncrona de reportes en PDF y XLSX. | | | **US08:** Eliminación lógica autorizada de inmueble con diálogo de confirmación y permisos RBAC. |
-| **US19:** Asistencia inteligente con recomendaciones financieras personalizadas. | | | **US10:** Notificación atómica de ofertas DEMO y centro de avisos con sondeo reactivo cada 5s. |
-| | | | **US11:** Generación u obtención idempotente de cronograma de oferta con saldo final 0.00. |
-| | | | **US14:** Búsqueda textual y filtrado multicriterio de inmuebles con etiquetas combinadas AND. |
+| **To-do** | **In-Process** | **To-Review** | **Done técnico** |
+| --- | --- | --- | --- |
+| S2-T14: publicar tablero, vincular evidencias y registrar aceptación del equipo. | Sin actividad en curso acreditada para esta fotografía del corte. | S2-T02 a S2-T11: revisar las capacidades implementadas y sus criterios. S2-T13: completar comprobación del despliegue. | S2-T01: arranque/build web verificados. S2-T12: suites técnicas ejecutadas. |
 
-<p align="center">
-  <img src="Resources/capitulo-5/kanban_board_sprint2_done.svg" alt="Tablero Kanban de cierre de Sprint 2 con historias terminadas" width="850">
-</p>
-
-*Figura 5.8. Tablero Kanban de cierre del Sprint 2 con las 7 historias de usuario en estado Done.*
+| **Pendiente de cierre** | **Evidencia requerida** | **Condición de resolución** |
+| --- | --- | --- |
+| Aceptación US02/03/04/08/10/11/14 | Revisión de los siete criterios y resultados vinculados. | Decisión registrada por el equipo. |
+| Publicación operativa | URL, salud y versión real; Compose/Nginx si se usan. | Recorrido comprobado en el entorno publicado. |
+| Tablero y colaboración | URL o exportación del tablero y responsables confirmados. | Tareas y evidencias relacionadas de forma trazable. |
+| Dependencias y alcance | US01/07/13 recuperadas; pagos y mensajería pendientes. | No contabilizar trabajo heredado como historia nueva ni cerrar historias incompletas. |
 
 ### 5.3.3. Sprint 3
 
-<a id="533-sprint-3"></a>
+El Sprint 3 corresponde al Avance 4 (TB4). Completa las historias de suscripción y pago, legitimidad registral, exportación XLSX, asistente hipotecario y mensajería, y corrige las brechas de autorización detectadas en la revisión del Avance 3. La arquitectura sigue siendo el backend Spring Boot hexagonal y la aplicación Vue; la descomposición en microservicios se realiza en el Sprint 4.
 
-El incremento del **Sprint 3 (Avance 4)** tuvo como objetivo expandir las capacidades transaccionales, de interoperabilidad jurídica y de inteligencia de negocio de la plataforma **CrediCasa**, materializando un conjunto integral de 6 Historias de Usuario desglosadas en 18 tareas técnicas (Work-Items):
-1. **US06 (E02):** Verificación de comprobantes de pago y estado de suscripción activa para clientes y promotoras inmobiliarias.
-2. **US09 (E03):** Validación registral y verificación de legitimidad jurídica del bien inmobiliario mediante integración con la Superintendencia Nacional de los Registros Públicos (SUNARP) y generación de reportes con hash criptográfico SHA-256.
-3. **US12 (E04):** Exportación y descarga directa del cronograma de amortización de cuotas y métricas financieras en formato de hoja de cálculo OpenXML estándar (`.xlsx`) mediante motor determinista nativo.
-4. **US15 (E05):** Asistente Hipotecario Inteligente basado en un motor heurístico determinista interno que evalúa la capacidad de pago y solvencia del prestatario bajo la estricta normativa prudencial de la SBS (ratio cuota/ingreso no mayor al 35%), recomendando inmuebles óptimos según distrito y etiquetas de preferencia.
-5. **US17 (E06):** Controles de gobernanza y privacidad en mensajería privada, permitiendo el bloqueo unidireccional y bidireccional de contactos indeseados con restricciones semánticas HTTP 409 Conflict.
-6. **US18 (E06):** Descarga y exportación auditada del historial cronológico de conversaciones en formato de texto plano (`.txt`) y estructura interoperable JSON (`.json`).
+El corte técnico se realiza el 24 de noviembre de 2026. Las historias del sprint se integraron el 15 de noviembre en develop desde las ramas feature del equipo (4b76c06 en el backend y 5b93bc9 en el frontend). La estabilización del 24 de noviembre se consolidó el 27 de noviembre, junto con el Sprint 4, en un único commit por repositorio en la rama feature/tf1-jgs: 15386d3 (backend) y d7c69e3 (frontend).
+
+| **Repositorio** | **Rama y revisión** | **Base del contraste** |
+| --- | --- | --- |
+| Backend | develop — 4b76c06 (historias del 15/11) y feature/tf1-jgs — 15386d3 (estabilización) | develop — 8cd35af, corte del Avance 3 |
+| Frontend | develop — 5b93bc9 (historias del 15/11) y feature/tf1-jgs — d7c69e3 (alineación de contratos) | develop — c4fefcb, corte del Avance 3 |
 
 #### 5.3.3.1. Sprint Backlog 3
 
-<a id="5331-sprint-backlog-3"></a>
+El alcance toma las historias asignadas al Sprint 3 en el Product Backlog: US05, US06, US09, US12, US15, US17 y US18, y completa US16, que en el Avance 3 seguía pendiente. A ellas se suma una tarea transversal de seguridad y contratos.
 
-A continuación se presenta el desglose técnico oficial de las 18 tareas del Sprint Backlog 3, distribuidas equitativamente entre los 5 integrantes del equipo de desarrollo, cumpliendo con la estructura de 8 columnas requerida por el estándar de evaluación del curso:
+**Criterios de aceptación del incremento**
 
-| User Story Id | User Story Title | Work-Item / Task Id | Task Title | Description | Estimation Hours | Assigned To | Status |
-|---|---|---|---|---|---|---|---|
-| **US06** | Verificar estado de pago para confirmar suscripción activa | **TSK-S3-01** | Modelado de dominio y persistencia de suscripciones y pagos | Diseñar entidades de dominio `Subscription`, `PaymentRecord` y scripts DDL Flyway `V8__subscriptions_and_payments.sql` con constraints de unicidad y auditoría. | 8h | Godoy Santillan, Jesus Andres | Done |
-| **US06** | Verificar estado de pago para confirmar suscripción activa | **TSK-S3-02** | Endpoints REST y caso de uso de verificación de pagos en backend | Implementar `SubscriptionService`, `SubscriptionController` (`GET /api/v1/subscriptions/status`, `POST /api/v1/payments/verify`) y validación de comprobantes bancarios. | 10h | Ramos Hinostroza, Diego Antonio | Done |
-| **US06** | Verificar estado de pago para confirmar suscripción activa | **TSK-S3-03** | Componente `SubscriptionStatusCard.vue` e integración en frontend | Construir componente reactivo de estado de suscripción (planes Free, Basic, Premium, Pro), formulario de validación de pago e integrarlo en `ProfileView.vue`. | 10h | Jonseck Choque, Oliver | Done |
-| **US09** | Verificar legitimidad del bien inmobiliario con SUNARP | **TSK-S3-04** | Puerto y adaptador de consulta registral SUNARP en backend | Diseñar `SunarpRegistryVerificationPort`, `SunarpRegistryAdapter` con validación de partidas de 8 dígitos y detección de anomalías o gravámenes no saneados. | 10h | Godoy Santillan, Jesus Andres | Done |
-| **US09** | Verificar legitimidad del bien inmobiliario con SUNARP | **TSK-S3-05** | Caso de uso y endpoints de legitimidad registral de propiedades | Implementar `PropertyLegitimacyService`, `PropertyLegitimacyResponse` y endpoints (`POST /api/v1/properties/{id}/verify-registry`, `GET /api/v1/properties/{id}/legitimacy`). | 8h | Pumahualcca Garcia, Diego Rodrigo | Done |
-| **US09** | Verificar legitimidad del bien inmobiliario con SUNARP | **TSK-S3-06** | Componente `RegistryValidationBadge.vue` y modal de validación | Desarrollar badge visual con semáforo de legitimidad (`VERIFIED_GENUINE`, `FLAGGED_ANOMALY`), modal de consulta SUNARP e integrarlo en `PropertiesView.vue`. | 10h | Jonseck Choque, Oliver | Done |
-| **US12** | Descargar cronograma de pagos en archivo .xlsx | **TSK-S3-07** | Motor nativo OpenXML `ExcelScheduleExportEngine` en Spring Boot | Desarrollar motor determinista de ensamblado OpenXML ZIP (`[Content_Types].xml`, `sheet1.xml`, estilos numéricos) sin dependencias externas pesadas. | 12h | Ramos Hinostroza, Diego Antonio | Done |
-| **US12** | Descargar cronograma de pagos en archivo .xlsx | **TSK-S3-08** | Endpoints de exportación binaria XLSX en simulaciones y ofertas | Habilitar endpoints `GET /api/v1/simulations/{id}/export/xlsx` y `GET /api/v1/offers/{offerId}/schedule/export/xlsx` con cabeceras `Content-Disposition`. | 8h | Ramos Hinostroza, Diego Antonio | Done |
-| **US12** | Descargar cronograma de pagos en archivo .xlsx | **TSK-S3-09** | Integración de descarga binaria XLSX en `ScheduleResult.vue` | Añadir botón de exportación, cliente HTTP con streams binarios `downloadFile` y manejo de eventos de descarga en el navegador con Vue 3.5. | 8h | Jonseck Choque, Oliver | Done |
-| **US15** | Asistente Hipotecario IA para recomendaciones de inmuebles | **TSK-S3-10** | Motor heurístico determinista SBS `AiPropertyRecommendationEngine` | Implementar evaluación de capacidad crediticia bajo el 35% de cuota/ingreso (Resolución SBS N.° 3274-2017), scoring de afinidad y matching de distritos y tags. | 12h | Ramos Hinostroza, Diego Antonio | Done |
-| **US15** | Asistente Hipotecario IA para recomendaciones de inmuebles | **TSK-S3-11** | Endpoint REST y servicio de recomendaciones inteligentes | Implementar `AiPropertyRecommendationService` y `AiAssistantController` (`POST /api/v1/ai/recommendations`) con esquemas OpenAPI enriquecidos. | 8h | Pumahualcca Garcia, Diego Rodrigo | Done |
-| **US15** | Asistente Hipotecario IA para recomendaciones de inmuebles | **TSK-S3-12** | Componente interactivo `AiMortgageAdvisor.vue` en frontend | Construir panel de asesoría con resumen de solvencia SBS, tarjetas de recomendación ordenadas por score y motivos financieros, integrado en `SimulationView.vue`. | 12h | Jonseck Choque, Oliver | Done |
-| **US17** | Opción para bloquear a otros usuarios en mensajería | **TSK-S3-13** | Modelo de dominio y persistencia de bloqueos (`UserBlock`, Flyway V9) | Diseñar tabla `user_blocks`, constraints relacionales y repositorio JPA `UserBlockJpaRepository` con soporte para verificación de bloqueos bidireccionales. | 8h | Godoy Santillan, Jesus Andres | Done |
-| **US17** | Opción para bloquear a otros usuarios en mensajería | **TSK-S3-14** | Endpoints de control de bloqueos y restricción 409 Conflict | Implementar `MessagingControlService`, `MessagingController` (`POST /blocks`, `DELETE /blocks`, `GET /blocks`) y manejo semántico de excepciones `IllegalStateException`. | 10h | Pumahualcca Garcia, Diego Rodrigo | Done |
-| **US17** | Opción para bloquear a otros usuarios en mensajería | **TSK-S3-15** | Pestaña de gestión de bloqueos en `MessagingCenter.vue` | Construir formulario de bloqueo por identificador UUID, listado reactivo de usuarios bloqueados y acción de desbloqueo en el cliente web. | 8h | Rubio Ortiz, Luis Sebastián | Done |
-| **US18** | Descargar historial de conversación de mensajería | **TSK-S3-16** | Generador de transcripciones y endpoints de exportación TXT y JSON | Implementar `ConversationTranscript`, endpoints `GET /conversations/{id}/export` (formato plano UTF-8) y `GET /conversations/{id}/export/json` (estructura JSON). | 10h | Pumahualcca Garcia, Diego Rodrigo | Done |
-| **US18** | Descargar historial de conversación de mensajería | **TSK-S3-17** | Integración de exportación de chat y cliente de mensajería en frontend | Desarrollar panel de exportación de transcripciones y envío de mensajes en `MessagingCenter.vue`, conectado a la vista de notificaciones y mensajería. | 8h | Rubio Ortiz, Luis Sebastián | Done |
-| **US18** | Descargar historial de conversación de mensajería | **TSK-S3-18** | Batería completa de pruebas automatizadas BDD Cucumber y Playwright E2E | Diseñar `sprint3.feature` con 12 escenarios Gherkin, suite de aceptación `Sprint3Steps`, `Sprint3AcceptanceTest` y pruebas E2E `sprint3-acceptance.spec.js`. | 14h | Rubio Ortiz, Luis Sebastián | Done |
+| **Historia** | **Comportamiento verificable** | **Evidencia** |
+| --- | --- | --- |
+| US05 | El usuario elige una pasarela sandbox; un rechazo devuelve 402 y permite reintentar con otra. | SubscriptionIntegrationTest; recorrido Chrome de pago. |
+| US06 | La verificación exige la tarifa exacta del plan y una referencia emitida por la pasarela para la misma cuenta. | SandboxPaymentGatewayAdapterTest; Sprint3AcceptanceTest. |
+| US09 | Solo el propietario verifica la partida; el resultado se guarda con una huella SHA-256. | PropertyLegitimacyIntegrationTest; recorrido Chrome SUNARP. |
+| US12 | El cronograma de una simulación y de una oferta se descarga como XLSX válido. | ScheduleExcelExportIntegrationTest; descarga binaria en Chrome. |
+| US15 | El asistente respeta el límite de 35 % de la cuota sobre el ingreso y no mezcla monedas. | AiPropertyRecommendationEngineTest; recorrido Chrome. |
+| US16 | Desde la ficha de un inmueble se inicia una conversación privada identificada por UUID. | MessagingIntegrationTest; recorrido Chrome. |
+| US17 | Un bloqueo impide nuevos mensajes (409) y puede revertirse. | Sprint3AcceptanceTest; recorrido Chrome. |
+| US18 | La conversación se exporta en .txt o .json solo para sus participantes. | MessagingIntegrationTest; recorrido Chrome. |
+
+**Descomposición y estimación inicial**
+
+| **ID** | **Historia** | **Tarea y alcance** | **h** | **Assigned To** | **Estado técnico** |
+| --- | --- | --- | --- | --- | --- |
+| S3-T01 | US05 / US06 | Pasarelas sandbox, checkout con rechazo y reintento, verificación con tarifa y pertenencia. | 16 | Diego Ramos / Oliver Jonseck | Done |
+| S3-T02 | US09 | Verificación solo del propietario y certificado SHA-256 persistido (V10). | 14 | Diego Ramos / Diego Pumahualcca | Done |
+| S3-T03 | US12 | Puerto de exportación XLSX y botones en simulación y oferta. | 12 | Diego Ramos / Oliver Jonseck | Done |
+| S3-T04 | US15 | Asistente en BigDecimal, filtrado por moneda y contrato real en la vista. | 14 | Diego Ramos | Done |
+| S3-T05 | US16 / US17 / US18 | Conversaciones con UUID, bandeja, bloqueos y exportación. | 18 | Diego Ramos / Oliver Jonseck | Done |
+| S3-T06 | Transversal | RFC 7807, OpenAPI v1.3.0, pruebas adversariales y E2E del sprint. | 20 | Jesús Godoy / Luis Rubio | Done |
+
+Total: 94 horas iniciales propuestas. El estado técnico se respalda en las pruebas del Quality Gate 1; la aceptación de cada historia corresponde a la revisión del equipo.
 
 #### 5.3.3.2. Development Evidence for Sprint Review
 
-<a id="5332-development-evidence-for-sprint-review"></a>
+Los commits del 15 de noviembre se rastrean en develop. Los de estabilización del 24 de noviembre ya no existen como commits separados: su contenido forma parte de 15386d3 y d7c69e3 en feature/tf1-jgs, que reemplazan en la tabla a los identificadores anteriores. En la tabla, «—» indica un commit sin cuerpo en git.
 
-El equipo aplicó estrictamente el flujo de trabajo **GitFlow**, creando ramas temáticas `feature/sprint3-*` a partir de `develop`, aplicando la convención **Conventional Commits** (`feat:`, `fix:`, `docs:`, `chore:`) y realizando fusiones controladas sin avance rápido (`git merge --no-ff`). A continuación se presenta el registro de commits reales extraídos directamente del historial de Git (`git log`) de ambos repositorios:
+Repositorios: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend y https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd (ramas develop y feature/tf1-jgs). Datos obtenidos con git log de cada repositorio; en develop la rama indicada es la rama feature/\* que integró el commit, y el trabajo posterior al 15 de noviembre está en feature/tf1-jgs.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
-|---|---|---|---|---|---|
-| `CrediCasa-Backend` | `develop` | `89a4802` | `merge: finish feature/sprint3-subscriptions-sunarp (US06, US09)` | Merge de la rama feature/sprint3-subscriptions-sunarp hacia develop sin avance rápido (--no-ff) | 15/11/2026 |
-| `CrediCasa-Backend` | `feature/sprint3-subscriptions-sunarp` | `1a5f70e` | `feat(subscriptions-sunarp): implement payment verification, subscription status and property legitimacy ports (US06, US09)` | Implementa entidades Subscription, PaymentRecord, PropertyLegitimacyReport, migración Flyway V8, puertos y adaptadores Sunarp | 15/11/2026 |
-| `CrediCasa-Backend` | `develop` | `bac71a3` | `merge: finish feature/sprint3-xlsx-ai-advisor (US12, US15)` | Merge de la rama feature/sprint3-xlsx-ai-advisor hacia develop sin avance rápido (--no-ff) | 15/11/2026 |
-| `CrediCasa-Backend` | `feature/sprint3-xlsx-ai-advisor` | `bd2fc6a` | `feat(xlsx-ai-advisor): implement openxml schedule exporter and deterministic ai property advisor (US12, US15)` | Implementa ExcelScheduleExportEngine con OpenXML nativo y motor de recomendación inteligente AiPropertyRecommendationEngine bajo normativa 35% SBS | 15/11/2026 |
-| `CrediCasa-Backend` | `develop` | `79a0a7d` | `merge: finish feature/sprint3-messaging-controls (US17, US18)` | Merge de la rama feature/sprint3-messaging-controls hacia develop sin avance rápido (--no-ff) | 15/11/2026 |
-| `CrediCasa-Backend` | `feature/sprint3-messaging-controls` | `8776377` | `feat(messaging-controls): implement user blocking and conversation transcript export (US17, US18)` | Implementa UserBlock, ChatMessage, migración Flyway V9, endpoints de bloqueo y exportación cronológica TXT y JSON | 15/11/2026 |
-| `CrediCasa-FrontEnd` | `develop` | `5b93bc9` | `Merge branch 'feature/sprint3-frontend-suite' into develop` | Merge de la rama feature/sprint3-frontend-suite hacia develop conteniendo todos los componentes y servicios de Sprint 3 | 15/11/2026 |
-| `CrediCasa-FrontEnd` | `feature/sprint3-frontend-suite` | `09e86bd` | `feat(frontend): implement Sprint 3 user stories (US06, US09, US12, US15, US17, US18) and tests` | Implementa SubscriptionStatusCard.vue, RegistryValidationBadge.vue, AiMortgageAdvisor.vue, MessagingCenter.vue y descarga XLSX | 15/11/2026 |
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/sprint3-subscriptions-sunarp | 1a5f70e | feat(subscriptions-sunarp): implement payment verification, subscription status and property legitimacy ports (US06, US09) | — | 15/11/2026 |
+| FidiaCorp-backend | feature/sprint3-xlsx-ai-advisor | bd2fc6a | feat(xlsx-ai-advisor): implement openxml schedule exporter and deterministic ai property advisor (US12, US15) | — | 15/11/2026 |
+| FidiaCorp-backend | feature/sprint3-messaging-controls | 8776377 | feat(messaging-controls): implement user blocking and conversation transcript export (US17, US18) | — | 15/11/2026 |
+| FidiaCorp-backend | feature/sprint3-testing-suite | a1b38e3 | test(acceptance): add Cucumber BDD test suite for Sprint 3 (US06, US09, US12, US15, US17, US18) | Add 12 executable Gherkin acceptance scenarios covering all Sprint 3 user journeys: - US06: Subscription status checking and payment verification - US09: Sunarp registry property legitimacy validation and non-existent property rejection - US12: Excel XLSX schedule generation and unauthorized access rejection -… | 15/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 15386d3 | feat: migrate CrediCasa to five microservices with API gateway, hardening and QA experiments | - Stage 1 hardening: RFC 7807 errors, owner-only SUNARP verification with SHA-256 certificates, real conversations with strict membership, sandbox payment gateways, V10 migration, OpenAPI v1.3.0, BDD and security suites. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/sprint3-frontend-suite | 09e86bd | feat(frontend): implement Sprint 3 user stories (US06, US09, US12, US15, US17, US18) and tests | Implement complete UI components, API clients, and unit/acceptance tests for Sprint 3: - US06: Subscription status card and payment verification - US09: SUNARP registry validation badge and property legitimacy integration - US12: Excel XLSX schedule download integration - US15: AI Mortgage Advisor component with… | 15/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | d7c69e3 | feat: align SPA with real contracts, add Sprint 4 features and corporate UX/UI redesign | - Contract alignment: problem+json errors, gateway selector with checkout and retry, SUNARP badge, UUID conversations, AI advisor request/response, offer schedule XLSX export, Docker image with Nginx /api proxy. | 27/11/2026 |
 
 #### 5.3.3.3. Testing Suite Evidence for Sprint Review
 
-<a id="5333-testing-suite-evidence-for-sprint-review"></a>
+La verificación se reprodujo el 24 de noviembre de 2026 en Windows con mvn clean verify y las suites del frontend.
 
-La estrategia de aseguramiento de calidad del Sprint 3 abarcó la verificación formal de comportamiento mediante **BDD (Behavior-Driven Development)** en el backend con **Cucumber JVM**, pruebas unitarias y de integración en Spring Boot Test, y pruebas automatizadas en el frontend mediante el test runner nativo de Node.js y **Playwright E2E**:
+| **Suite** | **Resultado** | **Detalle** |
+| --- | --- | --- |
+| mvn clean verify | 158 pruebas, 0 fallos, 0 errores | Incluye CoreAcceptanceTest (6), Sprint2AcceptanceTest (7), Sprint3AcceptanceTest (14), HexagonalArchitectureTest (5) y SecurityAdversarialIT. |
+| JaCoCo | Líneas 97.60 % (2239/2294) | Ramas 85.23 % (750/880), instrucciones 96.13 % y 100 % de líneas en adapters.banking. |
+| PostgreSQL 16 | PostgresMigrationIT 3/3 | Migraciones V1–V10 aplicadas y validadas con Hibernate validate. |
+| Frontend unitario | 44/44 | Módulos del Sprint 3 contrastados con contratos capturados del backend real. |
+| Playwright (Chrome) | 12/12 | Seis recorridos del Sprint 2 y seis del Sprint 3, incluida la descarga binaria del XLSX. |
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
-|---|---|---|---|---|---|
-| `CrediCasa-Backend` | `develop` | `4b76c06` | `Merge branch 'feature/sprint3-testing-suite' into develop` | Merge de la rama feature/sprint3-testing-suite conteniendo la suite completa BDD Cucumber y 37 contratos OpenAPI | 15/11/2026 |
-| `CrediCasa-Backend` | `feature/sprint3-testing-suite` | `a1b38e3` | `test(acceptance): add Cucumber BDD test suite for Sprint 3 (US06, US09, US12, US15, US17, US18)` | Añade sprint3.feature con 12 escenarios Gherkin, runner Sprint3AcceptanceTest, pasos Sprint3Steps y actualización de RestExceptionHandler | 15/11/2026 |
-| `CrediCasa-FrontEnd` | `feature/sprint3-frontend-suite` | `09e86bd` | `feat(frontend): implement Sprint 3 user stories (US06, US09, US12, US15, US17, US18) and tests` | Incluye tests/sprint3-features.test.js (42 unit tests en verde) y tests/e2e/sprint3-acceptance.spec.js con Playwright | 15/11/2026 |
+**Commits de pruebas del Sprint 3.**
+
+Repositorio de pruebas: las suites viven junto al código en FidiaCorp-backend (src/test de cada microservicio, incluidos los archivos .feature) y FidiaCorp-FrontEnd (tests/ y tests/e2e/).
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/sprint3-testing-suite | a1b38e3 | test(acceptance): add Cucumber BDD test suite for Sprint 3 (US06, US09, US12, US15, US17, US18) | Add 12 executable Gherkin acceptance scenarios covering all Sprint 3 user journeys: - US06: Subscription status checking and payment verification - US09: Sunarp registry property legitimacy validation and non-existent property rejection - US12: Excel XLSX schedule generation and unauthorized access rejection -… | 15/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 15386d3 | feat: migrate CrediCasa to five microservices with API gateway, hardening and QA experiments | - Stage 1 hardening: RFC 7807 errors, owner-only SUNARP verification with SHA-256 certificates, real conversations with strict membership, sandbox payment gateways, V10 migration, OpenAPI v1.3.0, BDD and security suites. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/sprint3-frontend-suite | 09e86bd | feat(frontend): implement Sprint 3 user stories (US06, US09, US12, US15, US17, US18) and tests | Implement complete UI components, API clients, and unit/acceptance tests for Sprint 3: - US06: Subscription status card and payment verification - US09: SUNARP registry validation badge and property legitimacy integration - US12: Excel XLSX schedule download integration - US15: AI Mortgage Advisor component with… | 15/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | d7c69e3 | feat: align SPA with real contracts, add Sprint 4 features and corporate UX/UI redesign | - Contract alignment: problem+json errors, gateway selector with checkout and retry, SUNARP badge, UUID conversations, AI advisor request/response, offer schedule XLSX export, Docker image with Nginx /api proxy. | 27/11/2026 |
 
 #### 5.3.3.4. Execution Evidence for Sprint Review
 
-<a id="5334-execution-evidence-for-sprint-review"></a>
+Las capturas muestran la aplicación ejecutada localmente con datos de prueba. Las ofertas y pagos siguen siendo DEMO o sandbox y no representan operaciones reales.
 
-El incremento del Sprint 3 fue rigurosamente validado mediante suites automatizadas ejecutadas contra bases de datos en memoria y entornos de integración continuos:
+![Figura 5.24. Catálogo de inmuebles con búsqueda por texto y etiquetas.](Resources/tf1/word-60586e657047.png)
 
-1. **Ejecución de Pruebas de Aceptación BDD (Cucumber JVM en Backend):**
-   - Archivo de características: `src/test/resources/features/sprint3.feature`
-   - Runner: `com.fidiacorp.credicasa.acceptance.Sprint3AcceptanceTest`
-   - Resultados: **12 escenarios ejecutados, 12 pasados, 0 fallos, 0 errores**. Tiempo total: **13.58 segundos**.
-   - Cobertura de historias: US06 (verificación de suscripciones y rechazo de montos cero), US09 (validación SUNARP y detección de IDs inexistentes), US12 (exportación binaria XLSX de simulación y aislamiento de ofertas ajenas), US15 (filtro de cuota máxima bajo 35% SBS y scoring de afinidad), US17 (bloqueo bidireccional y rechazo 409 Conflict), US18 (exportación de transcripciones TXT y JSON).
+*Figura 5.24. Catálogo de inmuebles con búsqueda por texto y etiquetas.*
 
-<p align="center">
-  <img src="Resources/capitulo-5/ejecucion_sprint3_cucumber_gherkin.svg" alt="Ejecución de los 12 escenarios Cucumber BDD de Sprint 3 en terminal" width="850">
-</p>
+![Figura 5.25. Perfil de usuario y configuración de verificación en dos pasos.](Resources/tf1/word-e2a2d2786354.png)
 
-*Figura 5.9. Reporte de ejecución exitosa de los 12 escenarios Gherkin de Sprint 3 con Cucumber JVM.*
-
-2. **Ejecución de Pruebas Unitarias y E2E en Frontend (Node.js & Playwright):**
-   - Suite unitaria: `pnpm run test:unit` ejecutando `node --test tests/*.test.js`
-   - Resultados: **42 pruebas unitarias ejecutadas, 42 pasadas, 0 fallos**. Tiempo total: **996 milisegundos**.
-   - Suite de aceptación E2E: `tests/e2e/sprint3-acceptance.spec.js` validando los flujos de usuario interactivos en navegador contra el servidor de pruebas local.
-   - Compilación de producción: `pnpm run build` con Vite 8.3 y Tailwind CSS 4.3 transformando 65 módulos en 1.59s sin advertencias ni errores de empaquetado.
-
-<p align="center">
-  <img src="Resources/capitulo-5/ejecucion_sprint3_acceptance_playwright.svg" alt="Validación automatizada de pruebas frontend y Playwright E2E para Sprint 3" width="850">
-</p>
-
-*Figura 5.10. Ejecución de las 42 pruebas unitarias y de los flujos de aceptación E2E de Sprint 3 en el frontend.*
+*Figura 5.25. Perfil de usuario y configuración de verificación en dos pasos.*
 
 #### 5.3.3.5. Microservices Documentation Evidence for Sprint Review
 
-<a id="5335-microservices-documentation-evidence-for-sprint-review"></a>
+El Sprint 3 publicó la versión 1.3.0 de OpenAPI con tipos binarios y respuestas 402, 409 y 422. Las operaciones nuevas del incremento son:
 
-En el Sprint 3, la documentación de la API REST se actualizó formalmente mediante `ApiContractDocumentation.java`, alcanzando un total de **37 operaciones OpenAPI 3.0** registradas y verificadas mediante `OpenApiContractTest.java`. A continuación se detallan las operaciones correspondientes al incremento del Sprint 3:
-
-| Método HTTP | Ruta del Endpoint | Parámetros / Request Body | Ejemplo de Request | Ejemplo de Response | Códigos de Estado HTTP |
-|---|---|---|---|---|---|
-| `GET` | `/api/v1/subscriptions/status` | Header: `Authorization: Bearer <JWT>` | *(Sin cuerpo)* | `{"id":"sub-01","plan":"PREMIUM","status":"ACTIVE","active":true,"expiresAt":"2026-12-31T23:59:59"}` | `200 OK`, `401 Unauthorized` |
-| `POST` | `/api/v1/payments/verify` | Header: `Authorization: Bearer <JWT>`<br>Body: `VerifyPaymentRequest` | `{"transactionReference":"OP-102938","paymentMethod":"TRANSFER","amount":49.90,"currency":"PEN","planName":"PREMIUM"}` | `{"paymentId":"pay-01","paymentStatus":"COMPLETED","subscriptionStatus":"ACTIVE","message":"Pago verificado"}` | `200 OK`, `400 Bad Request`, `401 Unauthorized` |
-| `POST` | `/api/v1/properties/{id}/verify-registry` | Path: `id` (UUID del inmueble)<br>Body: `VerifyRegistryRequest` | `{"registryNumber":"14298172","claimedOwner":"owner@credicasa.pe"}` | `{"propertyId":"prop-10","registryNumber":"14298172","status":"VERIFIED_GENUINE","genuine":true,"registryOffice":"ZONA IX"}` | `200 OK`, `400 Bad Request`, `404 Not Found` |
-| `GET` | `/api/v1/properties/{id}/legitimacy` | Path: `id` (UUID del inmueble) | *(Sin cuerpo)* | `{"propertyId":"prop-10","status":"VERIFIED_GENUINE","genuine":true,"verifiedAt":"2026-11-15T12:00:00"}` | `200 OK`, `404 Not Found` |
-| `GET` | `/api/v1/simulations/{id}/export/xlsx` | Path: `id` (UUID de cotización) | *(Sin cuerpo)* | Binary Stream (`application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`) | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| `GET` | `/api/v1/offers/{offerId}/schedule/export/xlsx` | Path: `offerId` (UUID de oferta bancaria) | *(Sin cuerpo)* | Binary Stream (`application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`) | `200 OK`, `403 Forbidden`, `404 Not Found` |
-| `POST` | `/api/v1/ai/recommendations` | Header: `Authorization: Bearer <JWT>`<br>Body: `AiRecommendationRequest` | `{"monthlyIncome":7500.00,"downPaymentAvailable":50000.00,"currency":"PEN","preferredDistrict":"MIRAFLORES","desiredTermYears":20,"preferenceTags":["terraza"]}` | `{"monthlyIncome":7500.00,"maxAllowableInstallment":2625.00,"evaluationSummary":"Cuota bajo el 35% SBS","recommendations":[{"propertyId":"p1","title":"Depa Miraflores","relevanceScore":95}]}` | `200 OK`, `400 Bad Request`, `401 Unauthorized` |
-| `POST` | `/api/v1/messages/blocks/{targetUserId}` | Path: `targetUserId` (UUID a bloquear)<br>Body: `BlockUserRequest` | `{"reason":"Contacto comercial no deseado"}` | `{"blockId":"blk-01","blockerId":"u1","blockedId":"u2","message":"Usuario bloqueado exitosamente"}` | `200 OK`, `400 Bad Request`, `401 Unauthorized` |
-| `DELETE` | `/api/v1/messages/blocks/{targetUserId}` | Path: `targetUserId` (UUID a desbloquear) | *(Sin cuerpo)* | *(Sin cuerpo - 204 No Content)* | `204 No Content`, `401 Unauthorized` |
-| `GET` | `/api/v1/messages/blocks` | Header: `Authorization: Bearer <JWT>` | *(Sin cuerpo)* | `[{"blockId":"blk-01","blockedId":"u2","reason":"Contacto no deseado"}]` | `200 OK`, `401 Unauthorized` |
-| `POST` | `/api/v1/messages` | Header: `Authorization: Bearer <JWT>`<br>Body: `SendMessageRequest` | `{"conversationId":"conv-1","recipientId":"u2","content":"Hola, me interesa tu propiedad"}` | `{"id":"msg-01","conversationId":"conv-1","content":"Hola, me interesa tu propiedad","sentAt":"2026-11-15T12:00:00"}` | `200 OK`, `400 Bad Request`, `401 Unauthorized`, `409 Conflict` |
-| `GET` | `/api/v1/messages/conversations/{id}/export` | Path: `id` (UUID conversación) | *(Sin cuerpo)* | Binary Stream (`text/plain;charset=UTF-8`) con encabezados oficiales y registro de mensajes | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-| `GET` | `/api/v1/messages/conversations/{id}/export/json` | Path: `id` (UUID conversación) | *(Sin cuerpo)* | `{"conversationId":"conv-1","totalMessages":2,"messages":[{"senderName":"Ana","content":"Hola"}]}` | `200 OK`, `401 Unauthorized`, `404 Not Found` |
-
-<p align="center">
-  <img src="Resources/capitulo-5/swagger_ui_sprint3_endpoints.svg" alt="Documentación interactiva OpenAPI 3.0 de Sprint 3 en Swagger UI" width="850">
-</p>
-
-*Figura 5.11. Catálogo oficial de 37 operaciones OpenAPI 3.0 documentadas en Swagger UI.*
+| **Método y ruta** | **Uso** | **Respuestas relevantes** |
+| --- | --- | --- |
+| GET /api/v1/payments/gateways | Lista de pasarelas sandbox disponibles. | 200 |
+| POST /api/v1/payments/checkout | Cobro sandbox del plan elegido. | 200; 402 si la pasarela rechaza |
+| POST /api/v1/payments/verify | Activación de la suscripción con la referencia emitida. | 200; 409; 422 |
+| POST /api/v1/properties/{id}/verify-registry | Verificación SUNARP del inmueble propio. | 200 con certificateHash; 403 |
+| POST /api/v1/ai/recommendations | Recomendaciones con límite DTI del 35 %. | 200; 400 |
+| GET /api/v1/simulations/{id}/export/xlsx | Cronograma de una simulación propia en XLSX. | 200 binario; 404 |
+| POST / GET /api/v1/messages/conversations | Inicio y bandeja de conversaciones privadas. | 201 / 200; 403 |
+| GET /api/v1/messages/conversations/{id}/export | Transcripción .txt o .json para participantes. | 200; 403 |
 
 #### 5.3.3.6. Software Deployment Evidence for Sprint Review
 
-<a id="5336-software-deployment-evidence-for-sprint-review"></a>
-
-El despliegue del incremento del Sprint 3 consolida la automatización de infraestructura como código (IaC) mediante Docker Compose y la gobernanza estricta de esquemas relacionales con Flyway Migrations:
-
-1. **Evolución del Esquema de Datos con Flyway V8 y V9:**
-   - `V8__subscriptions_and_payments.sql`: Crea las tablas `subscriptions` y `payment_records`, definiendo constraints para planes de suscripción (`FREE`, `BASIC`, `PREMIUM`, `PRO`), estados (`ACTIVE`, `PENDING`, `EXPIRED`, `CANCELLED`), índices por cuenta de usuario y auditoría transaccional. Además, extiende la tabla `properties` incorporando las columnas de legitimidad registral (`registry_number`, `legitimacy_status`, `registry_office`, `legitimacy_notes`, `legitimacy_verified_at`).
-   - `V9__messaging_and_legitimacy.sql`: Crea las tablas `user_blocks` (con constraint único de pareja `blocker_id` y `blocked_id` para evitar bloqueos duplicados o autobloqueos) y `chat_messages` (indexada por `conversation_id` y `sent_at` para optimizar la reconstrucción cronológica de historiales).
-   - Validación inmutable: Se ejecuta con `spring.jpa.hibernate.ddl-auto=validate`, asegurando que no existan modificaciones no versionadas generadas por el ORM.
-
-2. **Orquestación y Despliegue de Contenedores:**
-   - Servicio `credicasa-frontend`: Empaquetado bajo Nginx 1.25 con compilación de producción de Vue 3.5 y Vite 8.3, sirviendo la aplicación en el puerto estándar 80.
-   - Servicio `credicasa-backend`: Contenedor Java 21 (Eclipse Temurin) exponiendo la API en `http://127.0.0.1:8080/api/v1`.
-   - Servicio `postgres`: PostgreSQL 16 Alpine con almacenamiento persistente y verificación de salud continua.
-
-<p align="center">
-  <img src="Resources/capitulo-5/despliegue_docker_compose_sprint3.svg" alt="Estado de despliegue Docker Compose y migraciones Flyway V1-V9 de Sprint 3" width="850">
-</p>
-
-*Figura 5.12. Evidencia de contenedores Docker Compose en ejecución y aplicación exitosa de migraciones Flyway V1 a V9.*
+El incremento agregó la imagen del frontend (Dockerfile multi-stage y deploy/nginx.conf con proxy /api/) y validó las migraciones V1–V10 contra PostgreSQL 16. La publicación en un entorno remoto no se realizó en este sprint.
 
 #### 5.3.3.7. Team Collaboration Insights during Sprint
 
-<a id="5337-team-collaboration-insights-during-sprint"></a>
+El historial registra commits de Diego Ramos el 15 de noviembre (implementaciones iniciales del Sprint 3 en backend, frontend e informe) y commits de estabilización del 24 de noviembre bajo el autor Git JGS. Como en el sprint anterior, la autoría Git no distribuye automáticamente el trabajo entre los integrantes.
 
-Durante la ejecución del Sprint 3 (del 03 al 15 de noviembre de 2026), el equipo de FidiaCorp mantuvo una distribución equitativa de las 18 tareas técnicas, aplicando revisiones de código cruzadas y pair programming para los componentes más críticos:
+| **Frente** | **Hallazgo sustentado** | **Acción para la revisión del equipo** |
+| --- | --- | --- |
+| Seguridad | La revisión del Avance 3 encontró accesos de terceros en SUNARP, pagos y mensajería. | Mantener una prueba adversarial por cada corrección. |
+| Integración | Varios contratos del frontend no coincidían con el backend real. | Validar las vistas contra contratos capturados del servidor. |
+| Calidad | ArchUnit detectó dependencias del dominio hacia la capa de aplicación. | Corregir la estructura antes de añadir funcionalidades. |
+| Documentación | El informe quedó detrás del código durante el sprint. | Actualizar el informe al cerrar cada incremento. |
 
-- **Oliver Jonseck (Frontend Lead):** Diseñó e implementó la interfaz reactiva de suscripciones (`SubscriptionStatusCard.vue`), el badge y modal de validación registral SUNARP (`RegistryValidationBadge.vue`), el panel interactivo del Asistente Hipotecario IA (`AiMortgageAdvisor.vue`) y la descarga de archivos `.xlsx` en `ScheduleResult.vue`.
-- **Jesus Godoy (Database & Infrastructure Lead):** Diseñó las migraciones de base de datos Flyway V8 y V9 en PostgreSQL 16, implementó las entidades de dominio y repositorios para suscripciones, pagos y bloqueos (`UserBlockJpaRepository`), y construyó el adaptador de integración registral `SunarpRegistryAdapter`.
-- **Diego Pumahualcca (Security & Services Engineer):** Implementó los casos de uso de verificación de legitimidad registral (`PropertyLegitimacyService`), el servicio de control de mensajería privada (`MessagingControlService`), la restricción semántica 409 Conflict para comunicaciones bloqueadas y los endpoints de exportación de chat en formatos TXT y JSON.
-- **Diego Ramos (Backend & Architecture Lead):** Diseñó el motor nativo OpenXML `ExcelScheduleExportEngine` para generación determinista de hojas de cálculo `.xlsx`, desarrolló el motor heurístico determinista de recomendación hipotecaria `AiPropertyRecommendationEngine` conforme a la normativa del 35% de cuota/ingreso de la SBS, y formalizó la documentación OpenAPI para los 37 contratos de la API.
-- **Luis Sebastián Rubio (QA & Automation Lead):** Diseñó la especificación formal de características en Gherkin (`sprint3.feature`) con 12 escenarios de prueba BDD, implementó los pasos de automatización en `Sprint3Steps.java`, desarrolló el panel de control de bloqueos en `MessagingCenter.vue` y construyó la suite de pruebas de aceptación de navegador `sprint3-acceptance.spec.js` con Playwright.
+#### 5.3.3.8. Kanban Board
 
-#### 5.3.3.8. Kanban Board → Avance 4
+El tablero siguiente representa el estado documental del corte del 24 de noviembre.
 
-<a id="5338-kanban-board--avance-4"></a>
+| **To-do** | **In-Process** | **To-Review** | **Done técnico** |
+| --- | --- | --- | --- |
+| Publicar el tablero externo y registrar la aceptación del equipo. | Sin actividad en curso acreditada en el corte. | Aceptación organizativa de US05, US06, US09, US12 y US15–US18. | S3-T01 a S3-T06 con Quality Gate 1 aprobado (5/5 pasos). |
 
-A continuación se presenta el estado de cierre del tablero Kanban para el Sprint 3 (Avance 4), demostrando que la totalidad de las 6 historias de usuario y las 18 tareas técnicas alcanzaron el estado **Done** con criterios de aceptación 100% verificados:
+### 5.3.4. Sprint 4
 
-| Por Hacer (Sprint 4) | En Proceso | En Revisión | Terminado (Done) — Sprint 3 Verificado |
-|---|---|---|---|
-| **US19:** Notificaciones Push móviles y web mediante WebSockets. | *(Ninguna tarea pendiente)* | *(Incremento verificado)* | **US06:** Verificación de pagos y suscripción activa (`SubscriptionService`, `SubscriptionStatusCard.vue`). |
-| **US20:** Firma digital de solicitudes hipotecarias con certificado digital. | | | **US09:** Verificación registral SUNARP y reporte de legitimidad (`SunarpRegistryAdapter`, `RegistryValidationBadge.vue`). |
-| | | | **US12:** Descarga de cronograma en archivo .xlsx nativo (`ExcelScheduleExportEngine`, `ScheduleResult.vue`). |
-| | | | **US15:** Asistente Hipotecario IA con límite del 35% SBS (`AiPropertyRecommendationEngine`, `AiMortgageAdvisor.vue`). |
-| | | | **US17:** Bloqueo de usuarios y restricción de privacidad 409 Conflict (`MessagingControlService`, `MessagingCenter.vue`). |
-| | | | **US18:** Descarga de historial de conversación en TXT y JSON (`ConversationTranscript`, `MessagingCenter.vue`). |
+El Sprint 4 corresponde al Trabajo Final (TF1). Transforma el backend en cinco microservicios desplegables por separado, agrega el API Gateway, la mensajería con RabbitMQ y la tolerancia a fallos con Resilience4j, completa las historias US19–US22 y valida empíricamente los cuatro drivers de calidad.
 
-<p align="center">
-  <img src="Resources/capitulo-5/kanban_board_sprint3_done.svg" alt="Tablero Kanban de cierre de Sprint 3 con historias terminadas" width="850">
-</p>
+El corte técnico se realiza el 25 de noviembre de 2026. El 27 de noviembre el trabajo se consolidó en la rama feature/tf1-jgs y se volvió a verificar con mvn clean verify en los siete módulos, las pruebas unitarias del frontend y los 15 recorridos E2E contra el stack Docker.
 
-*Figura 5.13. Tablero Kanban de cierre del Sprint 3 con las 6 historias de usuario en estado Done.*
+| **Repositorio** | **Rama y revisión** | **Base del contraste** |
+| --- | --- | --- |
+| Backend | feature/tf1-jgs — 15386d3 y nueve commits posteriores (ec9e82c a 706fbff) | develop — 4b76c06, integración del Sprint 3 |
+| Frontend | feature/tf1-jgs — d7c69e3, 9c95ed5 y e8fbd75 | develop — 5b93bc9, integración del Sprint 3 |
 
----
+#### 5.3.4.1. Sprint Backlog 4
 
----
+El alcance cierra las historias US19, US20, US21 y US22, que en el backlog inicial no tenían sprint asignado, e incluye la refactorización a microservicios necesaria para cumplir el diseño del capítulo IV.
+
+**Criterios de aceptación del incremento**
+
+| **Historia** | **Comportamiento verificable** | **Evidencia** |
+| --- | --- | --- |
+| US19 | El usuario elige TEA o TNA; con TNA indica la capitalización (1 a 365) y el sistema muestra la TEA equivalente. | mortgage-pricing.feature; recorrido Chrome TNA→TEA. |
+| US20 | El usuario consulta su historial y compara de 2 a 3 escenarios, con prepago opcional, y ve el mejor por criterio. | ScenarioComparisonEngineTest; recorrido Chrome del comparador. |
+| US21 | El asesor emite versiones nuevas sin modificar las anteriores; cada versión verifica su huella SHA-256. | QuotationVersionImmutabilityIT; recorrido Chrome de versiones. |
+| US22 | El PDF y el XLSX se generan desde el snapshot de una versión y cada exportación queda registrada. | OfferLifecycleIT; descarga del PDF en Chrome. |
+
+**Descomposición y estimación inicial**
+
+| **ID** | **Alcance** | **Tarea** | **h** | **Assigned To** | **Estado técnico** |
+| --- | --- | --- | --- | --- | --- |
+| S4-T01 | Arquitectura | POM agregador y credicasa-shared-kernel. | 12 | Jesús Godoy / Diego Ramos | Done |
+| S4-T02 | US01–US06 | Extracción de identity-subscription-service (:8081). | 14 | Jesús Godoy | Done |
+| S4-T03 | US07–US09, US13–US15 | Extracción de property-catalog-service (:8082). | 14 | Diego Ramos / Oliver Jonseck | Done |
+| S4-T04 | US11, US12, US19, US20 | Extracción de mortgage-pricing-service (:8083) con TNA, comparador y circuit breaker. | 18 | Diego Ramos | Done |
+| S4-T05 | US10–US12, US21, US22 | Extracción de quotation-deal-service (:8084) con versiones, PDF/XLSX y outbox. | 18 | Diego Ramos / Jesús Godoy | Done |
+| S4-T06 | US10, US16–US18 | Extracción de communication-notification-service (:8085) con inbox y DLQ. | 14 | Jesús Godoy / Luis Rubio | Done |
+| S4-T07 | Infraestructura | api-gateway, docker-compose.yml con diez servicios y CI. | 14 | Jesús Godoy / Diego Pumahualcca | Done |
+| S4-T08 | US19–US22 (web) | Vistas del Sprint 4 y E2E contra el gateway. | 16 | Oliver Jonseck | Done |
+| S4-T09 | QA-01 a QA-04 y nube | Experimentos de calidad e IaC en Azure. | 12 | Luis Rubio / Diego Pumahualcca | Done |
+
+Total: 132 horas iniciales propuestas.
+
+#### 5.3.4.2. Development Evidence for Sprint Review
+
+Repositorios: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend y https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd (ramas develop y feature/tf1-jgs). Datos obtenidos con git log de cada repositorio; en develop la rama indicada es la rama feature/\* que integró el commit, y el trabajo posterior al 15 de noviembre está en feature/tf1-jgs.
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/tf1-jgs | 15386d3 | feat: migrate CrediCasa to five microservices with API gateway, hardening and QA experiments | - Stage 2: Maven multi-module build with credicasa-shared-kernel and five services (identity-subscription, property-catalog, mortgage-pricing, quotation-deal, communication-notification), each with its own database. - US19 TEA/TNA conversion, US20 history and comparator, US21 immutable quotation versions and US22 PDF/XLSX exports with transactional outbox. - api-gateway with routing, CORS, correlation ids, rate limiting and aggregated Swagger; Dockerfiles, docker-compose stack and CI workflow. - QA-01..QA-04 experiment suite (k6, Resilience4j, security vectors, ArchUnit) and Microsoft Azure Bicep infrastructure as code. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | ec9e82c | fix(infra): publicar imágenes y desplegar Bicep sobre el mismo ACR | deploy-azure.ps1 creaba un ACR con sufijo aleatorio mientras main.bicep calculaba otro nombre. Ahora acrName es un parámetro de la plantilla; el script reutiliza el ACR del grupo de recursos (o crea uno) y le pasa ese mismo nombre. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | a834be5 | feat(infra): VNet propia para Container Apps y health probes en los servicios Java | VNet 10.40.0.0/16 con la subred aca-infra delegada a Microsoft.App/environments (requisito del ingreso TCP de RabbitMQ) y probes Startup, Liveness y Readiness sobre /actuator/health en los 6 contenedores Java. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 6038d4f | fix(infra): limitar CORS del gateway al hostname de la Static Web App | CORS\_ALLOWED\_ORIGIN\_PATTERNS admitía cualquier \*.azurestaticapps.net; ahora solo el defaultHostname de la Static Web App del mismo despliegue. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 2f2a458 | feat(identity): alta de asesores REALTOR mediante REALTOR\_BOOTSTRAP\_EMAILS | RealtorBootstrapRunner promueve al iniciar las cuentas ya registradas cuyos correos figuran en REALTOR\_BOOTSTRAP\_EMAILS, de forma idempotente y con traza \[SECURITY-AUDIT\]; parámetro realtorBootstrapEmails en main.bicep, prueba unitaria y procedimiento en README-AZURE-DEPLOY. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 5041b9f | docs(infra): pasos de despliegue del frontend en Azure Static Web Apps | El script imprime el comando para obtener el token de despliegue de la Static Web App y el README documenta el build con VITE\_API\_BASE\_URL y la publicación de dist/ con staticwebapp.config.json. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 0a7ca8f | chore: ruta portable en el experimento QA-04 y comentario QA-02 de pricing | qa04-mutation-experiment.ps1 resuelve la raíz del backend relativa al script en lugar de una ruta local fija. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 705f96b | chore: ignorar los artefactos locales de los experimentos QA-01 y QA-03 | prepare-fixtures.mjs genera experiments/qa01-k6/.jwt.tmp y experiments/qa03-security/qa03-env.json (tokens de la sesión de prueba); quedan fuera del control de versiones. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | de23dbf | fix(infra): ampliar a 170 s la ventana del Startup probe | El Startup probe de los seis contenedores Java pasa a periodSeconds 15 (20 s + 10 × 15 s = 170 s) para dar margen a Flyway y Spring con 0.5 vCPU. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 706fbff | docs(infra): corregir la estimación de costos de Azure Container Apps | La tabla estimaba ~US$ 36.10/mes, pero siete apps con una réplica mínima cuestan entre ~US$ 80 (réplicas en reposo) y ~US$ 256 (activas) al mes con las tarifas de referencia del plan Consumption. Se documenta el método de cálculo y la recomendación de desplegar solo para la demostración. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | d7c69e3 | feat: align SPA with real contracts, add Sprint 4 features and corporate UX/UI redesign | - Sprint 4: US19 TEA/TNA selector, US20 simulation history and scenario comparator, US21 quotation versions and US22 PDF export with export log; E2E suite against the api-gateway stack. - Blue corporate UX/UI redesign: sidebar and topbar shell, split login, dashboard KPIs, photo property cards, SVG payment chart, two-column chat and profile, local property photos. - E2E cleanup of temporary properties, long-title CSS hardening and an idempotent demo catalog reset and Lima seed script. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | 9c95ed5 | feat(deploy): configuración de Azure Static Web Apps | public/staticwebapp.config.json reproduce las reglas de deploy/nginx.conf: fallback SPA a index.html sin reescribir /assets, /images, /api ni archivos estáticos, caché de assets y cabeceras de seguridad; incluye pruebas unitarias del archivo. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | e8fbd75 | feat(simulations): indicador de origen de las tasas de referencia (EN VIVO / RESPALDO SBS) | El simulador consulta /banking/benchmarks y muestra si las tasas vienen del proveedor externo o de la caché SBS según fallbackActive; si la consulta falla, el indicador no se muestra. Incluye pruebas unitarias. | 27/11/2026 |
+
+#### 5.3.4.3. Testing Suite Evidence for Sprint Review
+
+Cada microservicio ejecuta sus propias pruebas unitarias y de integración, PostgresMigrationIT, siete reglas ArchUnit y un archivo Gherkin. Los cinco archivos cubren en conjunto las 22 historias:
+
+El código completo de los cinco archivos .feature, con la relación de cada escenario con sus historias de usuario, se incluye en el Anexo D.
+
+| **Archivo .feature** | **Historias** | **Escenarios** |
+| --- | --- | --- |
+| identity-subscription.feature | US01–US06 | 8 |
+| property-catalog.feature | US07–US09, US13–US15 | 10 |
+| mortgage-pricing.feature | US11, US12, US19, US20 | 7 |
+| quotation-deal.feature | US10–US12, US21, US22 | 6 |
+| communication-notification.feature | US10, US16–US18 | 5 |
+
+**Commits de pruebas del Sprint 4.**
+
+Repositorio de pruebas: las suites viven junto al código en FidiaCorp-backend (src/test de cada microservicio, incluidos los archivos .feature) y FidiaCorp-FrontEnd (tests/ y tests/e2e/).
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/tf1-jgs | 2f2a458 | feat(identity): alta de asesores REALTOR mediante REALTOR\_BOOTSTRAP\_EMAILS | Incluye RealtorBootstrapRunnerTest: promoción de cuentas existentes, correos desconocidos ignorados, idempotencia entre reinicios y lectura de la lista. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | d7c69e3 | feat: align SPA with real contracts, add Sprint 4 features and corporate UX/UI redesign | - E2E cleanup of temporary properties, long-title CSS hardening and an idempotent demo catalog reset and Lima seed script. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | 9c95ed5 | feat(deploy): configuración de Azure Static Web Apps | Incluye tests/staticwebapp-config.test.js: fallback SPA, exclusiones de assets, imágenes y /api, cabeceras de seguridad y caché. | 27/11/2026 |
+| FidiaCorp-FrontEnd | feature/tf1-jgs | e8fbd75 | feat(simulations): indicador de origen de las tasas de referencia (EN VIVO / RESPALDO SBS) | Incluye tests/bank-rates-status.test.js: estado EN VIVO, RESPALDO SBS (fallbackActive o FALLBACK\_CACHED), respuesta vacía o inválida y error de red silencioso. | 27/11/2026 |
+
+Resultado del Quality Gate 2 (25/11/2026, Figura 5.26): mvn clean verify aprobó los siete módulos con 298 pruebas, sin fallos ni errores; el frontend aprobó 56 pruebas unitarias y 15 recorridos Playwright en Chrome contra http://localhost:8080/api/v1. Tras los commits del 27/11/2026 la misma verificación suma 301 pruebas backend y 68 unitarias del frontend, con los 15 recorridos E2E aprobados.
+
+Nota: Las figuras 5.26, 5.29, 5.33, 5.34, 5.35, 5.36 y 5.39 presentan la salida textual exacta de los registros generados durante el Quality Gate 2 y de los experimentos de experiments/ en el repositorio del backend, formateada para facilitar su lectura en el informe.
+
+![Figura 5.26. Resumen de mvn clean verify sobre los siete módulos y cobertura por módulo.](Resources/tf1/word-3993d7810d2e.png)
+
+*Figura 5.26. Resumen de mvn clean verify sobre los siete módulos y cobertura por módulo.*
+
+![Figura 5.27. Informe Cucumber de mortgage-pricing-service: 7 escenarios aprobados.](Resources/tf1/word-2834b0a62986.png)
+
+*Figura 5.27. Informe Cucumber de mortgage-pricing-service: 7 escenarios aprobados.*
+
+![Figura 5.28. Informe Cucumber de quotation-deal-service: 6 escenarios aprobados.](Resources/tf1/word-f4b89dd62d20.png)
+
+*Figura 5.28. Informe Cucumber de quotation-deal-service: 6 escenarios aprobados.*
+
+![Figura 5.29. Pruebas unitarias del frontend y 15 recorridos E2E contra el API Gateway.](Resources/tf1/word-2a8bfaa77c83.png)
+
+*Figura 5.29. Pruebas unitarias del frontend y 15 recorridos E2E contra el API Gateway.*
+
+#### 5.3.4.4. Execution Evidence for Sprint Review
+
+La aplicación se ejecutó sobre el stack de diez contenedores. Las capturas muestran el simulador con selector TEA/TNA, el detalle de una oferta DEMO y las colas de RabbitMQ usadas por las notificaciones.
+
+![Figura 5.30. Simulador con selector de tipo de tasa TEA/TNA (US19).](Resources/tf1/word-4a1ad3fd6d03.png)
+
+*Figura 5.30. Simulador con selector de tipo de tasa TEA/TNA (US19).*
+
+![Figura 5.31. Detalle de una oferta DEMO recibida, punto de partida de versiones y exportación (US21–US22).](Resources/tf1/word-6671fe97c141.png)
+
+*Figura 5.31. Detalle de una oferta DEMO recibida, punto de partida de versiones y exportación (US21–US22).*
+
+![Figura 5.32. RabbitMQ Management con la cola de notificaciones y su DLQ.](Resources/tf1/word-bdfec1187f2a.png)
+
+*Figura 5.32. RabbitMQ Management con la cola de notificaciones y su DLQ.*
+
+**Validación empírica de los drivers de calidad**
+
+Los experimentos se ejecutaron el 25 de noviembre de 2026 sobre el stack local (Intel Core i5-14400 de 16 hilos lógicos, 31.8 GiB de RAM y Windows 10 Pro) y sus resultados están en FidiaCorp-backend/experiments. Los umbrales son los de los escenarios de calidad del capítulo IV; el veredicto indica el alcance de cada contraste frente a la medida de respuesta completa del escenario.
+
+| **Experimento** | **Estímulo** | **Resultado medido** | **Veredicto** |
+| --- | --- | --- | --- |
+| QA-01 Rendimiento y exactitud (k6) | Calentamiento de 5 iteraciones/s por 15 s y carga sostenida de 20 iteraciones/s por 60 s; simulaciones de 360 cuotas con gracia total, balón y seguros vía gateway. | 1277 simulaciones; 5108/5108 checks; 0.00 % de errores. Fase sostenida (1201 solicitudes): P50 114.26 ms, P95 155.88 ms (umbral 350 ms), máximo 491.70 ms (umbral 800 ms). Saldo final 0.00 en todas. | Cumple en laboratorio (60 s vía gateway; corrida de 15 min sobre 2 vCPU/4 GiB pendiente en Azure) |
+| QA-02 Disponibilidad (caos) | docker stop de external-bank-mock y, en una segunda parte, de communication-notification-service. | Circuito CLOSED → OPEN con 60 % de fallos; fallback FALLBACK\_CACHED con P95 de 5.3 ms; simulación 201 en 76.8 ms durante la caída; recuperación OPEN → HALF\_OPEN → CLOSED. Oferta emitida con MS-5 detenido (201, 125 ms) y exactamente una notificación entregada al reiniciarlo. 8/8 comprobaciones. | Cumple en su parte estructural (caída sostenida de 10 min pendiente) |
+| QA-03 Seguridad (Newman) | 20 vectores adversariales: BOLA/IDOR, BFLA, JWT inválido o revocado, API interna y path traversal. | 20/20 solicitudes y 21/21 aserciones aprobadas; tiempo total 721 ms (promedio 19.4 ms); sin fugas de datos ni trazas de pila. | Cumple 20/20 (evento de auditoría por rechazo parcial) |
+| QA-04 Modificabilidad (ArchUnit) | Inyección de una dependencia ilegal del dominio hacia application.dto en FrenchAmortizationEngine. | Línea base 35/35 reglas; la mutación hizo fallar la regla en 2.34 s (2 violaciones) y el build terminó en FAILURE (11.45 s); tras restaurar, 7/7 reglas aprobadas. | Cumple en lo estructural (plazo regulatorio no medido; RuleSets en Roadmap) |
+
+![Figura 5.33. Resultado del experimento QA-01 con k6.](Resources/tf1/word-afbfe7133f8d.png)
+
+*Figura 5.33. Resultado del experimento QA-01 con k6.*
+
+![Figura 5.34. Resultado del experimento QA-02: circuit breaker y entrega diferida en RabbitMQ.](Resources/tf1/word-a6362d9c4fda.png)
+
+*Figura 5.34. Resultado del experimento QA-02: circuit breaker y entrega diferida en RabbitMQ.*
+
+![Figura 5.35. Resultado del experimento QA-03 con Newman.](Resources/tf1/word-af79aa50e772.png)
+
+*Figura 5.35. Resultado del experimento QA-03 con Newman.*
+
+![Figura 5.36. Resultado del experimento QA-04: mutación bloqueada por ArchUnit.](Resources/tf1/word-0469c5fe3031.png)
+
+*Figura 5.36. Resultado del experimento QA-04: mutación bloqueada por ArchUnit.*
+
+**Video de la Sprint Review:** no se incluye una grabación en las evidencias disponibles.
+
+#### 5.3.4.5. Microservices Documentation Evidence for Sprint Review
+
+El API Gateway publica en http://localhost:8080/swagger-ui.html un selector con las cinco especificaciones OpenAPI. En total se documentan 42 rutas públicas y 50 operaciones; las rutas /api/v1/internal/\*\* no se exponen.
+
+| **Microservicio** | **Operaciones** | **Operaciones nuevas del Sprint 4** |
+| --- | --- | --- |
+| identity-subscription-service | 13 | — |
+| property-catalog-service | 7 | — |
+| mortgage-pricing-service | 7 | GET /api/v1/simulations (historial) y POST /api/v1/simulations/compare (US20); rateType y compoundingPeriodsPerYear en el cálculo (US19). |
+| quotation-deal-service | 12 | POST/GET /api/v1/offers/{id}/versions, GET /api/v1/offers/{id}/versions/{n}, GET /api/v1/quotations/versions/{versionId}/verify (US21); GET /api/v1/offers/{id}/schedule/export/pdf y GET /api/v1/offers/{id}/exports (US22). |
+| communication-notification-service | 11 | — |
+
+**Repositorio de documentación OpenAPI:** [<u>https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend</u>](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend)
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| FidiaCorp-backend | feature/tf1-jgs | 15386d3 | feat: migrate CrediCasa to five microservices with API gateway, hardening and QA experiments | - Stage 2: Maven multi-module build with credicasa-shared-kernel and five services (identity-subscription, property-catalog, mortgage-pricing, quotation-deal, communication-notification), each with its own database. - US19 TEA/TNA conversion, US20 history and comparator, US21 immutable quotation versions and US22 PDF/XLSX exports with transactional outbox. - api-gateway with routing, CORS, correlation ids, rate limiting and aggregated Swagger; Dockerfiles, docker-compose stack and CI workflow. - QA-01..QA-04 experiment suite (k6, Resilience4j, security vectors, ArchUnit) and Microsoft Azure Bicep infrastructure as code. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 5041b9f | docs(infra): pasos de despliegue del frontend en Azure Static Web Apps | El script imprime el comando para obtener el token de despliegue de la Static Web App y el README documenta el build con VITE\_API\_BASE\_URL y la publicación de dist/ con staticwebapp.config.json. | 27/11/2026 |
+| FidiaCorp-backend | feature/tf1-jgs | 706fbff | docs(infra): corregir la estimación de costos de Azure Container Apps | La tabla estimaba ~US$ 36.10/mes, pero siete apps con una réplica mínima cuestan entre ~US$ 80 (réplicas en reposo) y ~US$ 256 (activas) al mes con las tarifas de referencia del plan Consumption. Se documenta el método de cálculo y la recomendación de desplegar solo para la demostración. | 27/11/2026 |
+
+**Ejemplos representativos de contratos REST del Sprint 4:**
+
+1.  **POST /api/v1/simulations/calculate (US19 — Simulación con TNA capitalizable)**
+
+- **Parámetros clave (JSON Body):** loanAmount, propertyValue, currency (PEN\|USD), termMonths, rateType (TEA\|TNA), annualInterestRate (fracción decimal), compoundingPeriodsPerYear (1..365 si es TNA), gracePeriodType, balloonPaymentAmount, seguros y discountRateAnnual.
+
+- **Ejemplo de Request:**
+
+  {
+
+  "propertyValue": "250000.00",
+
+  "loanAmount": "200000.00",
+
+  "currency": "PEN",
+
+  "termMonths": 240,
+
+  "rateType": "TNA",
+
+  "annualInterestRate": "0.12",
+
+  "compoundingPeriodsPerYear": 360,
+
+  "gracePeriodType": "NONE",
+
+  "gracePeriodMonths": 0,
+
+  "lifeInsuranceRate": "0.0005",
+
+  "propertyInsuranceRate": "0.00025",
+
+  "monthlyAdminFee": "10.00",
+
+  "discountRateAnnual": "0.085",
+
+  "startDate": "2026-12-01"
+
+  }
+
+- **Respuesta (201 Created):** Devuelve quotationId y el objeto rate con rateType, inputRate, compoundingPeriodsPerYear y effectiveAnnualRate. El objeto metrics incluye tem, tcea, monthlyTir y van como cadenas decimales sin notación científica. El arreglo schedule contiene 240 cuotas y la última tiene finalBalance igual a "0.00". Ante parámetros inválidos responde 400 Bad Request en formato RFC 7807 (application/problem+json).
+
+- **Ejemplo de Response (extracto ilustrativo)**
+
+  {
+
+  "quotationId": "a5e8c1b4-2e9f-4318-8f81-58d348a5293e",
+
+  "rate": {"rateType": "TNA", "inputRate": "0.12",
+
+  "compoundingPeriodsPerYear": 360, "effectiveAnnualRate": "0.12747431"},
+
+  "metrics": {"monthlyTir": "0.01117605"},
+
+  "schedule": \[{"installmentNumber": 240, "finalBalance": "0.00"}\]
+
+  }
+
+2.  **POST /api/v1/simulations/compare (US20 — Comparador de 2 a 3 escenarios)**
+
+- **Parámetros clave (JSON Body):** Arreglo scenarios (entre 2 y 3 objetos con etiqueta, parámetros de tasa TEA/TNA y campo opcional de pago extraordinario/prepago).
+
+- **Respuesta (200 OK):** Retorna los resultados normalizados de cada escenario, el ahorro de intereses y reducción de plazo cuando existe prepago, y los identificadores del escenario óptimo por menor TCEA, menor cuota mensual y menor costo total.
+
+- **Ejemplo de Response (extracto ilustrativo)**
+
+  {
+
+  "scenarios": \[
+
+  {"label": "Base", "effectiveTermMonths": 240, "tcea": "0.145000"},
+
+  {"label": "Prepago", "effectiveTermMonths": 222, "tcea": "0.139000",
+
+  "interestSavings": "10234.50"}\],
+
+  "bestByTcea": "Prepago", "bestByMonthlyInstallment": "Base",
+
+  "bestByTotalCost": "Prepago"
+
+  }
+
+3.  **POST /api/v1/offers/{offerId}/versions y GET /api/v1/offers/{offerId}/schedule/export/pdf (US21 y US22)**
+
+- **Parámetros clave:** offerId (UUID en ruta), nuevos términos financieros y días de vigencia (validityDays) en el cuerpo JSON; requiere JWT con rol ROLE_REALTOR propietario de la oferta.
+
+- **Respuesta (201 Created / 200 OK):** La emisión crea la versión inmutable (versionNumber: 2) con snapshotHash SHA-256 de 64 caracteres y registra un evento quotation.version.issued.v1 en outbox_events. La exportación PDF devuelve un binario application/pdf generado desde ese mismo snapshot y registra la ejecución (COMPLETED) en export_jobs.
+
+- **Ejemplo de Response (extracto ilustrativo)**
+
+  {
+
+  "id": "6e3a82ce-adb6-4c34-8fd4-3b55c9fbb709",
+
+  "offerId": "1c6012fa-6acb-4c80-bd2e-cc919dfa6831",
+
+  "versionNumber": 2, "currency": "PEN", "loanAmount": "200000.00",
+
+  "snapshotHash": "b79768a48cb8f3586cb7716908998c6563954a5c1fa4bbc0e8214fe93ca19943",
+
+  "intact": true, "expired": false
+
+  }
+
+![Figura 5.37. Swagger UI agregado: especificación de mortgage-pricing-service.](Resources/tf1/word-2437e7e43347.png)
+
+*Figura 5.37. Swagger UI agregado: especificación de mortgage-pricing-service.*
+
+![Figura 5.38. Swagger UI agregado: especificación de quotation-deal-service.](Resources/tf1/word-b313b230a7a4.png)
+
+*Figura 5.38. Swagger UI agregado: especificación de quotation-deal-service.*
+
+#### 5.3.4.6. Software Deployment Evidence for Sprint Review
+
+docker compose up --build -d construyó las imágenes y levantó los diez contenedores; docker compose ps mostró los diez en estado Up (healthy). La publicación en la nube se describe en 5.4.
+
+![Figura 5.39. Salida de docker compose ps con los diez contenedores en estado healthy.](Resources/tf1/word-3e3d2957d258.png)
+
+*Figura 5.39. Salida de docker compose ps con los diez contenedores en estado healthy.*
+
+#### 5.3.4.7. Team Collaboration Insights during Sprint
+
+Los commits del Sprint 4 figuran bajo el autor Git JGS. Esa autoría identifica el registro del repositorio y no acredita por sí sola quién diseñó, probó o revisó cada cambio; los informes de participación se describen en el Anexo C.
+
+| **Frente** | **Hallazgo sustentado** | **Acción para la revisión del equipo** |
+| --- | --- | --- |
+| Arquitectura | La descomposición respetó los cinco bounded contexts del capítulo IV sin claves foráneas cruzadas. | Revisar los contratos internos antes de agregar nuevas dependencias entre servicios. |
+| Calidad | Los cuatro drivers se verificaron con experimentos reproducibles. | Repetir los experimentos tras cada cambio relevante de infraestructura. |
+| Operación | El stack local es reproducible con un comando; la nube está descrita como IaC. | Ejecutar el despliegue en Azure y registrar URLs y capturas. |
+| Colaboración | La mayor parte de los commits quedó bajo un mismo autor Git. | Registrar PRs individuales y revisiones cruzadas en el siguiente ciclo. |
+
+#### 5.3.4.8. Kanban Board
+
+Estado documental del corte del 25 de noviembre. El Product Backlog queda con las 22 historias implementadas y verificadas.
+
+| **To-do** | **In-Process** | **To-Review** | **Done técnico** |
+| --- | --- | --- | --- |
+| Despliegue en Azure, push de develop y publicación del tablero externo. | Sin actividad en curso acreditada en el corte. | Aceptación organizativa de US19–US22. | S4-T01 a S4-T09; Quality Gate 2 aprobado (7/7 pasos). |
+
+## 5.4. Microservices Deployment
+
+### 5.4.1. Cloud Architecture Diagram
+
+La nube objetivo es Microsoft Azure. Se eligió porque la suscripción Azure for Students con correo institucional ofrece US\$ 100 de crédito y porque Azure Container Apps ejecuta contenedores sin administrar un clúster de Kubernetes. Solo el API Gateway tiene ingreso público HTTPS; los cinco microservicios y RabbitMQ tienen ingreso interno dentro del entorno de Container Apps, que usa una VNet propia (10.40.0.0/16, subred aca-infra delegada) porque el ingreso TCP de RabbitMQ la requiere. PostgreSQL Flexible Server no está dentro de esa VNet: usa acceso público con la regla de firewall AllowAzureServices (0.0.0.0) y conexiones sslmode=require.
+
+![Figura 5.40. Arquitectura de CrediCasa en Microsoft Azure (infra/azure/main.bicep).](Resources/tf1/word-0df037c0de27.png)
+
+*Figura 5.40. Arquitectura de CrediCasa en Microsoft Azure (infra/azure/main.bicep).*
+
+**Servicios y costo mensual estimado**
+
+| **Capa** | **Servicio Azure** | **Configuración** | **Costo estimado / mes** |
+| --- | --- | --- | --- |
+| Frontend | Azure Static Web Apps | Plan Free | US$ 0.00 |
+| Gateway | Azure Container Apps (api-gateway) | 0.5 vCPU / 1 GiB, ingreso HTTPS externo | ~US$ 11.83 – 39.42 |
+| Microservicios (5) | Azure Container Apps internas | 0.5 vCPU / 1 GiB cada una | ~US$ 59.13 – 197.10 |
+| Base de datos | Azure Database for PostgreSQL Flexible Server | Standard\_B1ms, 32 GB, cinco bases | US$ 0.00 los primeros 12 meses (luego ~US$ 12.40) |
+| Mensajería | RabbitMQ en Container App interna | 0.25 vCPU / 0.5 GiB | ~US$ 5.91 – 19.71 |
+| Imágenes | Azure Container Registry | Basic | ~US$ 5.00 |
+| Red | Azure Virtual Network | 10.40.0.0/16; subred /23 delegada a Container Apps | US$ 0.00 |
+| Secretos y logs | Azure Key Vault y Log Analytics | Standard (aprovisionado, aún sin uso por los servicios); 5 GB/mes incluidos | ~US$ 0.10 |
+| Total | — | — | ~US$ 80 – 256 / mes (≈ US$ 2.7 – 8.5 por día) |
+
+El costo es una estimación propia, no una factura. Usa las tarifas de referencia de pago por uso del plan Consumption (vCPU activo US\$ 0.000024/s, vCPU en reposo US\$ 0.000003/s y memoria US\$ 0.000003/GiB·s), 730 horas al mes y una réplica mínima por aplicación, y descuenta la cuota gratuita mensual de 180,000 vCPU·s y 360,000 GiB·s. El extremo bajo supone réplicas en reposo y el alto réplicas activas; Azure factura una réplica como activa cuando supera 0.01 vCPU o recibe más de 1,000 bytes/s, lo habitual en una JVM con health probes, por lo que el extremo alto es el más probable. Debe confirmarse con la calculadora de precios de Azure. Con el crédito académico de US\$ 100 el entorno se mantiene entre 12 y 37 días; por eso se despliega cerca de la demostración, se capturan las evidencias de 5.4.2 y después se elimina el grupo de recursos (az group delete).
+
+Diferencias de la plantilla actual respecto del diseño de seguridad: Key Vault se aprovisiona, pero los secretos se inyectan como secretos de Container Apps a partir de parámetros @secure() y ningún servicio los lee todavía desde Key Vault; las cinco bases comparten el usuario administrador credicasa_admin en lugar de un usuario por base; y el acceso a PostgreSQL es público restringido por firewall, no privado en la VNet. Las tres quedan como mejoras pendientes de la IaC antes de un despliegue productivo. Cada contenedor Java declara probes Startup, Liveness y Readiness sobre /actuator/health, y el CORS del gateway admite solo el hostname de la Static Web App del despliegue.
+
+### 5.4.2. Cloud Architecture Deployment
+
+La infraestructura está descrita como código en FidiaCorp-backend/infra/azure (commit 15386d3, con los ajustes ec9e82c, a834be5, 6038d4f, 2f2a458, de23dbf y 706fbff en feature/tf1-jgs):
+
+- main.bicep: Log Analytics, Container Registry (nombre recibido como parámetro acrName), Key Vault, PostgreSQL Flexible Server con sus cinco bases y regla de firewall, VNet con la subred del entorno, entorno de Container Apps con perfil Consumption, RabbitMQ interno, los cinco microservicios internos y el api-gateway externo con health probes, y Azure Static Web Apps.
+
+- deploy-azure.ps1: comprueba la sesión de az, genera secretos aleatorios, reutiliza o crea el ACR del grupo de recursos, construye y publica allí las imágenes y despliega main.bicep con ese mismo acrName. El parámetro -RealtorEmails define REALTOR_BOOTSTRAP_EMAILS para dar de alta asesores en la nube.
+
+- README-AZURE-DEPLOY.md: pasos de activación, despliegue y verificación (GET \<gatewayUrl\>/actuator/health y \<gatewayUrl\>/swagger-ui.html).
+
+La base del catálogo se denomina property_db en todo el stack: docker-compose, migraciones Flyway, application.yml del servicio e IaC Bicep.
+
+La infraestructura cloud está definida como código y el despliegue en Azure no se ha ejecutado. Esta versión acredita el stack local; no incluye URLs públicas ni evidencias de operación en Azure.
 
 # Conclusiones
 
-1. **Consolidación del Diseño Arquitectónico y Desacoplamiento Hexagonal:**
-   Se materializó con éxito la arquitectura empresarial de **CrediCasa** fundamentada en Domain-Driven Design (DDD) y Clean Architecture (Ports & Adapters). El aislamiento del núcleo determinista de cálculo financiero respecto a los adaptadores de infraestructura, controladores REST y mecanismos de almacenamiento relacional fue formalmente verificado y auditado en tiempo de compilación mediante **ArchUnit 1.3.0**, eliminando el riesgo de erosión arquitectónica frente a futuros cambios de tecnología.
+CrediCasa cierra el TF1 con las 22 historias del backlog implementadas y verificadas. La simulación hipotecaria (TEA y TNA, gracia, cuota balón, seguros y saldo final en 0.00), la verificación registral, el asistente con límite DTI, el versionado de cotizaciones y la exportación PDF/XLSX funcionan en una sola plataforma, siempre con ofertas DEMO y referencias bancarias simuladas.
 
-2. **Rigor Matemático Financiero y Cumplimiento Regulatorio SBS:**
-   El motor computacional `FrenchAmortizationEngine` demostró precisión absoluta al resolver cronogramas de amortización mediante el método francés ordinario vencido bajo convención 30/360. El uso de aritmética de precisión arbitraria (`BigDecimal` con redondeo bancario `HALF_EVEN`) erradicó anomalías de punto flotante, asegurando el balance del saldo insoluto a exactamente **0.00** en la cuota final (criterio **AC-02**), al tiempo que el solver numérico de bisección garantizó la convergencia en el cálculo de TIR mensual y TCEA conforme a la Resolución SBS N.° 3274-2017.
+La descomposición en cinco microservicios con bases aisladas, API Gateway y librería compartida materializó los bounded contexts del capítulo IV. ArchUnit (35/35 reglas) y 301 pruebas automatizadas, con cobertura de líneas entre 91.73 % y 100 % por módulo, sostienen esa estructura en cada build.
 
-3. **Seguridad Integral por Diseño (Security by Design):**
-   La implementación de mecanismos de autenticación sin estado con tokens criptográficos JJWT, autorización granular basada en roles (RBAC), autenticación multifactor TOTP conforme a RFC 6238 con almacenamiento cifrado en reposo mediante **AES-256-GCM**, y la revocación persistente de credenciales en base de datos al cerrar sesión mitigaron eficazmente riesgos de elevación de privilegios, suplantación de identidad y vulnerabilidades OWASP API Security (como BOLA/IDOR).
+Los cuatro escenarios de calidad se contrastaron empíricamente en laboratorio: QA-01 obtuvo un P95 de 155.88 ms frente a un umbral de 350 ms y QA-03 bloqueó los 20 vectores adversariales, por lo que ambos cumplen sus umbrales operativos; QA-02 mostró la apertura y recuperación del circuito y la entrega diferida sin pérdida, y QA-04 detuvo una dependencia ilegal en el dominio, de modo que ambos se verificaron en su parte estructural. Quedan como riesgo residual la corrida de 15 minutos y la caída sostenida de 10 minutos en Azure, así como el plazo de un cambio regulatorio.
 
-4. **Gobernanza de Datos y Reproducibilidad de Despliegues:**
-   La adopción de **Flyway 10** para la gestión inmutable de 7 migraciones de esquema relacional en PostgreSQL 16 (`ddl-auto: validate`) y la contenerización multi-stage con Docker Compose y Nginx garantizaron la portabilidad, auditabilidad y reproducibilidad de los entornos de desarrollo, pruebas y puesta en producción.
+Los Sprints 3 y 4 confirmaron que revisar seguridad y contratos durante el desarrollo es más barato que corregir al final: las brechas BOLA/IDOR y los desajustes entre frontend y backend se detectaron y cerraron con pruebas.
 
-5. **Aseguramiento de Calidad Multinivel Basado en Pruebas Automatizadas:**
-   El incremento funcional alcanzó una cobertura exhaustiva gracias a la pirámide de pruebas automatizadas: 4 pruebas de dominio JUnit 5, 5 reglas de arquitectura ArchUnit, 7 escenarios BDD en Gherkin (`sprint2.feature`), 36 pruebas unitarias frontend en Node.js y 6 recorridos de usuario de aceptación E2E con Playwright ejecutados contra el backend real sin simulación de datos.
+Quedan pendientes el despliegue real en Azure, la integración GitFlow en GitHub (PR de feature/tf1-jgs hacia develop, release/v2.0.0, main y etiqueta v2.0.0) y las evidencias humanas (entrevistas adicionales, tablero externo y videos).
 
----
+## Contraste de los resultados con el enfoque Lean UX
+
+El TF1 demuestra que el producto implementa las capacidades que cada enunciado e hipótesis necesitaba. No demuestra todavía el cambio de comportamiento que las hipótesis predicen: para medirlo hace falta el despliegue público y un piloto con usuarios. La tabla separa ambos niveles de evidencia.
+
+| **Elemento del capítulo I** | **Resultado obtenido en el TF1** | **Estado** |
+| --- | --- | --- |
+| Problem Statement 1 — Comprador: opacidad de la cuota, la TCEA, la gracia y las cuotas extraordinarias | Simulador con TEA o TNA capitalizable, gracia total y parcial, cuota balón, seguros, cronograma completo con saldo final 0.00 y TCEA, VAN y TIR; comparador de escenarios e historial (US11, US19, US20). Verificado con pruebas unitarias, Cucumber y E2E. | Atendido en el producto; falta medir la comprensión con compradores reales. |
+| Problem Statement 2 — Inmobiliaria: cotización lenta y dependiente de varios agentes | Catálogo con verificación registral, ofertas con versiones inmutables (SHA-256), exportación PDF/XLSX y mensajería privada (US07–US10, US16–US18, US21, US22). | Atendido en el producto; no se cronometró el proceso en una sala de ventas. |
+| Business Assumptions (1,500 simulaciones al mes, 10 alianzas, modelo SaaS B2B) | No evaluables sin despliegue público ni piloto comercial. | Pendiente (fase 1 del Roadmap). |
+| User Assumptions: interfaz sin tecnicismos y cálculo en menos de un segundo | QA-01: P95 de 155.88 ms frente a un umbral de 350 ms en laboratorio local; interfaz con indicadores destacados (cuota, TCEA, VAN y TIR) y gráfico de capital e intereses. | Verificado técnicamente; la percepción de claridad no se midió con usuarios. |
+| H1: conversión mayor al 25 % entre simulación completa y solicitud de expediente | El flujo simulación → oferta → contacto existe de extremo a extremo; no hay analítica de embudo ni usuarios reales. | No medido. |
+| H2: emitir una propuesta en menos de 5 minutos (antes, 45 minutos) | La emisión y el versionado de una cotización se completan en un solo flujo de la aplicación (prueba E2E de US21 y US22). | No medido con asesores; requiere una prueba cronometrada. |
+| H3: 70 % de usuarios recurrentes usa el comparador antes de decidir | Comparador de 2 a 3 escenarios con prepago y criterio ganador por métrica (US20). | No medido. |
+
+Con solo dos entrevistas registradas en el capítulo II, la evidencia de usuario es todavía limitada. Las hipótesis H1 a H3 se mantienen como hipótesis y se validarán en el piloto de la fase 1.
 
 # Recomendaciones
 
-1. **Evolución hacia Arquitectura Cloud Nativa y Desacoplamiento Asíncrono (Sprint 3):**
-   Para la siguiente iteración del proyecto, se recomienda desacoplar la emisión de ofertas y la generación de cronogramas masivos mediante la incorporación de un broker de mensajería asíncrona como **RabbitMQ** o Apache Kafka. Esto permitirá sustituir el sondeo HTTP periódica (polling) del frontend por eventos push en tiempo real (mediante WebSockets o Server-Sent Events), optimizando el consumo de red y la escalabilidad del sistema ante alta concurrencia.
+Ejecutar deploy-azure.ps1 con la suscripción académica y registrar las URLs públicas y las capturas en 5.4.2.
 
-2. **Integración de Pasarelas de Pago Certificadas (US05):**
-   Se aconseja implementar la integración del módulo de pagos mediante SDKs oficiales y entornos sandbox de procesadores reconocidos en el mercado peruano (Culqi, Izipay o Stripe), implementando el patrón *Outbox* para garantizar consistencia transaccional eventual entre el cobro de la suscripción y la activación del rol de asesor inmobiliario.
+Integrar feature/tf1-jgs en develop, cerrar release/v2.0.0 hacia main con la etiqueta v2.0.0 y trabajar en adelante con PRs individuales y revisiones cruzadas, de modo que la autoría refleje la participación real de cada integrante.
 
-3. **Ampliación de Pruebas de Rendimiento y Resiliencia Bajo Carga:**
-   Se recomienda estructurar pruebas de estrés y rendimiento continuo utilizando herramientas como k6 o Apache JMeter para evaluar la latencia del solver numérico de TCEA y las consultas de catálogo bajo condiciones de carga extrema (más de 500 solicitudes concurrentes), validando las políticas de circuit breaker con Resilience4j.
+Aumentar la cobertura de ramas de api-gateway y quotation-deal-service, actualmente entre 64 % y 67 %.
 
-4. **Pipeline Automatizado de Integración y Despliegue Continuo (CI/CD):**
-   Se sugiere formalizar workflows de GitHub Actions que ejecuten automáticamente las suites de `mvn verify` (backend), `pnpm test:unit` y `pnpm test:e2e` (frontend) en cada pull request hacia la rama `develop`, bloqueando fusiones que no superen el 100% de aprobación de pruebas y asegurando el escaneo de vulnerabilidades en dependencias mediante `pnpm audit`.
+Repetir QA-01 y QA-02 en el entorno cloud y ajustar los umbrales del circuit breaker con datos reales.
 
----
+Completar las entrevistas COM-02/03 e INM-02/03 para contrastar las hipótesis Lean UX con más usuarios.
 
-# Video About-The-Team
+## Roadmap del producto
 
-En el siguiente video, los integrantes del equipo FidiaCorp exponen sus contribuciones técnicas y roles desarrollados a lo largo de las distintas etapas del proyecto CrediCasa, detallando el diseño de arquitectura, la implementación del motor financiero y la automatización del aseguramiento de calidad:
+Los siguientes pasos se ordenan por dependencia: primero se publica y se mide; después se amplía el modelo; al final se conectan servicios productivos.
 
-| Integrante | Rol en el Proyecto | Marca de Tiempo (Inicio) | Contribuciones Clave Presentadas |
-|---|---|---|---|
-| **Oliver Jonseck Choque** | Frontend Lead & UX Engineer | `00:00:00` | Arquitectura del cliente web en Vue 3 / Vite, adopción de pnpm 12.15, catálogo inmobiliario con filtros AND y centro de notificaciones reactivo. |
-| **Jesus Andres Godoy Santillan** | Database & Infrastructure Lead | `00:01:45` | Modelado de datos relacional DDD, diseño de 7 migraciones versionadas con Flyway 10, validación en PostgreSQL 16 y Docker Compose. |
-| **Diego Rodrigo Pumahualcca Garcia** | Security & Backend Engineer | `00:03:30` | Arquitectura de seguridad con Spring Security 6, segundo factor TOTP RFC 6238 con cifrado AES-256-GCM y revocación de tokens JWT en logout. |
-| **Diego Antonio Ramos Hinostroza** | Software Architect & Backend Lead | `00:05:15` | Diseño metodológico ADD 3.0, motor financiero determinista en BigDecimal con saldo final 0.00 y gobierno de contratos OpenAPI 3.0 (24 endpoints). |
-| **Luis Sebastián Rubio Ortiz** | QA & Automation Lead | `00:07:00` | Automatización de reglas ArchUnit, especificación BDD en Gherkin (Cucumber), pruebas unitarias en Node y suite de aceptación E2E con Playwright. |
+| **Fase** | **Alcance** | **Criterio de salida** |
+| --- | --- | --- |
+| Fase 1 — Despliegue y piloto | Despliegue en Azure (Container Apps, PostgreSQL Flexible Server, Static Web Apps), CI/CD desde GitHub, analítica del embudo simulación → contacto, entrevistas COM-02/03 e INM-02/03, piloto con una o dos inmobiliarias y corrida de 15 minutos de QA-01. | URLs públicas estables; H1, H2 y H3 medidas con datos del piloto. |
+| Fase 2 — Multi-inmobiliaria y móvil | Tenants, TenantMemberships y Projects (ADR-006), RuleSets versionados y prueba automatizada del indicador no calculable de US20 (ADR-002), cola asíncrona de exportaciones (ADR-003) y aplicación Android con los flujos de simulación, comparador, ofertas y mensajería. | Aislamiento entre inmobiliarias verificado con QA-03; app Android publicada en prueba interna. |
+| Fase 3 — Integraciones productivas | Pasarelas de pago en producción (Culqi, Izipay), tasas de referencia desde fuentes oficiales o APIs bancarias en lugar del simulador, consulta registral real y auditoría de cumplimiento de la Ley 29733 y su reglamento. | Contratos y credenciales productivas; revisión de seguridad y de protección de datos aprobada. |
 
-<p align="center">
-  <img src="Resources/avance-1/impact_map.png" alt="Video About-The-Team FidiaCorp" width="700">
-</p>
+# Video About-the-Team
 
-*Enlace oficial de visualización:* [https://www.youtube.com/watch?v=FidiaCorp-CrediCasa-AboutTheTeam](https://www.youtube.com/watch?v=FidiaCorp-CrediCasa-AboutTheTeam)
-
----
+El video About-the-Team no forma parte de las evidencias disponibles en esta versión.
 
 # Referencias Bibliográficas
 
-Autoridad Nacional de Protección de Datos Personales. (2024). Resolución Directoral N.° 016-2024-JUS/DGTAIPD: Lineamientos y directivas para el tratamiento de datos personales en plataformas digitales. Ministerio de Justicia y Derechos Humanos. [https://www.gob.pe/institucion/anpd/normas-legales/6554453-n-016-2024-jus](https://www.gob.pe/institucion/anpd/normas-legales/6554453-n-016-2024-jus)
+- Agencia Andina. (2023, 20 de marzo). SBS: 46% de población cuenta con nivel medio de educación financiera. https://andina.pe/agencia/noticia-sbs-46-poblacion-cuenta-nivel-medio-educacion-financiera-933465.aspx
 
-C4 Model. (s.f.). System context diagram: Core diagrams and notation overview. The C4 Model for Visualising Software Architecture. [https://c4model.com/diagrams/system-context](https://c4model.com/diagrams/system-context)
+- Agencia Andina. (2025, 8 de marzo). Sector construcción arranca el 2025 con crecimiento de 17.9%. https://andina.pe/agencia/noticia-sector-construccion-arranca-2025-crecimiento-179-1021545.aspx
 
-Open Worldwide Application Security Project. (2023). API1:2023 Broken object level authorization (BOLA). OWASP Foundation. [https://apisecurity.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/](https://apisecurity.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/)
+- Association for Computing Machinery. (2018). ACM code of ethics and professional conduct. [<u>https://www.acm.org/code-of-ethics</u>](https://www.acm.org/code-of-ethics)
 
-Oracle Corporation. (s.f.). Class BigDecimal (Java SE Platform API specification). Oracle Help Center. [https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html)
+- Banco BBVA Perú. (s.f.). Crédito hipotecario. [<u>https://www.bbva.pe</u>](https://www.bbva.pe)
 
-RabbitMQ. (s.f.). Reliability guide: Clustering, acknowledgements and publisher confirms. RabbitMQ Documentation. [https://www.rabbitmq.com/docs/reliability](https://www.rabbitmq.com/docs/reliability)
+- Banco de Crédito del Perú. (s.f.). Crédito hipotecario y simulador de cuotas. [<u>https://www.viabcp.com</u>](https://www.viabcp.com)
 
-Resilience4j. (s.f.). CircuitBreaker: Core modules, state transitions and fallback mechanisms. Resilience4j Documentation. [https://resilience4j.readme.io/docs/circuitbreaker](https://resilience4j.readme.io/docs/circuitbreaker)
+- Bass, L., Clements, P., & Kazman, R. (2021). Software architecture in practice (4.ª ed.). Addison-Wesley.
 
-Software Engineering Institute. (2006). Attribute-Driven Design (ADD) version 2.0 (Technical Report CMU/SEI-2006-TR-006). Carnegie Mellon University. [https://sei.cmu.edu/library/attribute-driven-design-add-version-20/](https://sei.cmu.edu/library/attribute-driven-design-add-version-20/)
+- C4 Model. (s.f.). System context diagram: Core diagrams and notation overview. The C4 Model for Visualising Software Architecture. [<u>https://c4model.com/diagrams/system-context</u>](https://c4model.com/diagrams/system-context)
 
-Software Engineering Institute. (2016). ADD 3.0: Rethinking drivers and decisions in the software architecture design process. Carnegie Mellon University. [https://www.sei.cmu.edu/library/add-30-rethinking-drivers-and-decisions-in-the-design-process/](https://www.sei.cmu.edu/library/add-30-rethinking-drivers-and-decisions-in-the-design-process/)
+- Colegio de Ingenieros del Perú. (s.f.). Código de ética del Colegio de Ingenieros del Perú. [<u>https://www.cip.org.pe</u>](https://www.cip.org.pe)
 
-Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones. (2017, 21 de agosto). Resolución SBS N.° 3274-2017: Reglamento de gestión de conducta de mercado del sistema financiero. Diario Oficial El Peruano. [https://elperuano.pe/normaselperuano/2017/08/21/1556283-1/1556283-1.htm](https://elperuano.pe/normaselperuano/2017/08/21/1556283-1/1556283-1.htm)
+- Comparabien. (s.f.). Comparador de créditos hipotecarios. [<u>https://www.comparabien.com.pe</u>](https://www.comparabien.com.pe)
 
-Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones. (2022). SBS establece precisiones sobre la contratación y cálculo del seguro de desgravamen. Superintendencia de Banca, Seguros y AFP. [https://www.sbs.gob.pe/noticia/detallenoticia/idnoticia/3821](https://www.sbs.gob.pe/noticia/detallenoticia/idnoticia/3821)
+- Congreso de la República del Perú. (2011, 3 de julio). Ley N.° 29733, Ley de Protección de Datos Personales. Diario Oficial El Peruano.
 
-Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones. (s.f.). Rendimiento y costo del crédito: Información de tasas activas y metodología de la TCEA. Superintendencia de Banca, Seguros y AFP. [https://www.sbs.gob.pe/download/TipoTasa/files/00083_2_15.htm](https://www.sbs.gob.pe/download/TipoTasa/files/00083_2_15.htm)
+- Conventional Commits. (s.f.). Conventional Commits 1.0.0. [<u>https://www.conventionalcommits.org/es/v1.0.0/</u>](https://www.conventionalcommits.org/es/v1.0.0/)
 
+- Cucumber. (s.f.). Gherkin reference. https://cucumber.io/docs/gherkin/reference/
 
-<div style="page-break-after: always;"></div>
+- Domínguez Domínguez, S. (2026, 9 de febrero). Guido Valdivia: Sector construcción seguirá en expansión este año y crecería 3% \[Entrevista\]. El Peruano. https://www.elperuano.pe/noticia/288847-guido-valdivia-sector-construccion-seguira-en-expansion-este-ano-y-creceria-3-entrevista
+
+- Driessen, V. (2010, 5 de enero). A successful Git branching model. [<u>https://nvie.com/posts/a-successful-git-branching-model/</u>](https://nvie.com/posts/a-successful-git-branching-model/)
+
+- Espinoza Benza, Á., Rossbach, A., Silva, P., Lew, S., Márquez, J., Tórcida, I., Ruiz, A., Ruiz, F. de J., Porcuna, Á., Ceballos, F., & Amico, C. (2024). Cadena de valor de la vivienda en Perú: Diagnóstico sectorial y estrategias para mejorar el acceso a una vivienda adecuada (Nota Técnica N.° IDB-TN-02729). Banco Interamericano de Desarrollo. https://publications.iadb.org/publications/spanish/document/Cadena-de-Valor-de-la-Vivienda-en-Peru-diagnostico-sectorial-y-estrategias-para-mejorar-el-acceso-a-la-vivienda-adecuada.pdf
+
+- Institute of Electrical and Electronics Engineers. (2020). IEEE code of ethics. [<u>https://www.ieee.org/about/corporate/governance/p7-8.html</u>](https://www.ieee.org/about/corporate/governance/p7-8.html)
+
+- M'Raihi, D., Machani, S., Pei, M., & Rydell, J. (2011). TOTP: Time-based one-time password algorithm (RFC 6238). Internet Engineering Task Force. [<u>https://www.rfc-editor.org/rfc/rfc6238</u>](https://www.rfc-editor.org/rfc/rfc6238)
+
+- Microsoft. (s.f.-a). Azure Container Apps documentation. Microsoft Learn. [<u>https://learn.microsoft.com/azure/container-apps/</u>](https://learn.microsoft.com/azure/container-apps/)
+
+- Microsoft. (s.f.-b). Bicep documentation. Microsoft Learn. [<u>https://learn.microsoft.com/azure/azure-resource-manager/bicep/</u>](https://learn.microsoft.com/azure/azure-resource-manager/bicep/)
+
+- Ministerio de Justicia y Derechos Humanos. (2024, 30 de noviembre). Decreto Supremo N.° 016-2024-JUS, que aprueba el Reglamento de la Ley N.° 29733, Ley de Protección de Datos Personales. Diario Oficial El Peruano. [<u>https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus</u>](https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus)
+
+- Newman, S. (2021). Building microservices: Designing fine-grained systems (2.ª ed.). O'Reilly Media.
+
+- Nottingham, M., & Wilde, E. (2016). Problem details for HTTP APIs (RFC 7807). Internet Engineering Task Force. [<u>https://www.rfc-editor.org/rfc/rfc7807</u>](https://www.rfc-editor.org/rfc/rfc7807)
+
+- Nottingham, M., Wilde, E., & Dalal, S. (2023). Problem details for HTTP APIs (RFC 9457). Internet Engineering Task Force. https://www.rfc-editor.org/rfc/rfc9457
+
+- Open Worldwide Application Security Project. (2023). API1:2023 Broken object level authorization (BOLA). OWASP Foundation. [<u>https://apisecurity.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/</u>](https://apisecurity.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/)
+
+- Oracle Corporation. (s.f.). Class BigDecimal (Java SE Platform API specification). Oracle Help Center. [<u>https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html</u>](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html)
+
+- Preston-Werner, T. (s.f.). Semantic Versioning 2.0.0. [<u>https://semver.org/lang/es/</u>](https://semver.org/lang/es/)
+
+- RabbitMQ. (s.f.). Reliability guide: Clustering, acknowledgements and publisher confirms. RabbitMQ Documentation. [<u>https://www.rabbitmq.com/docs/reliability</u>](https://www.rabbitmq.com/docs/reliability)
+
+- Resilience4j. (s.f.). CircuitBreaker: Core modules, state transitions and fallback mechanisms. Resilience4j Documentation. [<u>https://resilience4j.readme.io/docs/circuitbreaker</u>](https://resilience4j.readme.io/docs/circuitbreaker)
+
+- Richardson, C. (2018). Microservices patterns: With examples in Java. Manning Publications.
+
+- Software Engineering Institute. (2006). Attribute-Driven Design (ADD) version 2.0 (Technical Report CMU/SEI-2006-TR-006). Carnegie Mellon University. [<u>https://sei.cmu.edu/library/attribute-driven-design-add-version-20/</u>](https://sei.cmu.edu/library/attribute-driven-design-add-version-20/)
+
+- Software Engineering Institute. (2016). ADD 3.0: Rethinking drivers and decisions in the software architecture design process. Carnegie Mellon University. [<u>https://www.sei.cmu.edu/library/add-30-rethinking-drivers-and-decisions-in-the-design-process/</u>](https://www.sei.cmu.edu/library/add-30-rethinking-drivers-and-decisions-in-the-design-process/)
+
+- Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones. (2017, 21 de agosto). Resolución SBS N.° 3274-2017: Reglamento de gestión de conducta de mercado del sistema financiero. Diario Oficial El Peruano. [<u>https://elperuano.pe/normaselperuano/2017/08/21/1556283-1/1556283-1.htm</u>](https://elperuano.pe/normaselperuano/2017/08/21/1556283-1/1556283-1.htm)
+
+- Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones. (2025, 12 de marzo). Resolución SBS N.° 00890-2025: Modifica los Reglamentos de Gestión de Conducta de Mercado del Sistema Financiero y del Sistema de Seguros en materia de seguro de desgravamen. Diario Oficial El Peruano. [<u>https://busquedas.elperuano.pe/dispositivo/NL/2378225-1</u>](https://busquedas.elperuano.pe/dispositivo/NL/2378225-1)
+
+- Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones. (s.f.). Rendimiento y costo del crédito: Información de tasas activas y metodología de la TCEA. Superintendencia de Banca, Seguros y AFP. [<u>https://www.sbs.gob.pe/download/TipoTasa/files/00083_2_15.htm</u>](https://www.sbs.gob.pe/download/TipoTasa/files/00083_2_15.htm)
+
+- Valdivia Rodríguez, G. (2021). Logros y desafíos de una política de vivienda sostenible en el Perú. Moneda, (186), 20–24. Banco Central de Reserva del Perú. https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-186/moneda-186-04.pdf
 
 # Anexos
 
-
-<p align="center">
-  <img src="Resources/capitulo-4/anexos_kanban_traceability.png" alt="Anexo — Trazabilidad y tablero Kanban" width="850">
-</p>
-
-<a id="anexo-a--código-fuente-de-los-diagramas-mermaid"></a>
 ## Anexo A — Código fuente de los diagramas Mermaid
 
-Los bloques siguientes conservan los diagramas completos y pueden copiarse a un editor compatible con Mermaid. Las figuras del cuerpo se generaron a partir de estos modelos.
+**Nota (TF1):** los diagramas de este anexo corresponden al diseño v1.0. Dos elementos difieren de la implementación del TF1: Notification Service figura con Node.js/TypeScript, pero se implementó en Java 21/Spring Boot 3.3 (ADR-004), y el modelo ER incluye Tenants, TenantMemberships y Projects, que el MVP reemplazó por aislamiento por propietario y participante (ADR-006). El esquema implementado se muestra en la Figura 3f.
+
+Los bloques siguientes conservan el código fuente de los diagramas completos en Mermaid. Las figuras del cuerpo se generaron a partir de estos modelos.
 
 ### A.1. Código Mermaid de la figura 1
 
-
-```mermaid
+``` mermaid
 flowchart LR
-    %% C4 Nivel 1: personas, sistema y sistemas externos.
-    %% Las conexiones no afirman la existencia de APIs publicas.
-
-    comprador["Persona: Comprador<br/>Compara alternativas hipotecarias"]
-    asesor["Persona: Asesor Inmobiliario<br/>Prepara y versiona cotizaciones"]
-
-    credicasa["Sistema: CrediCasa<br/>Simulacion, estructuracion y<br/>preparacion de propuestas hipotecarias"]
-
-    sbs["Sistema externo: SBS<br/>Publicaciones y fuentes normativas"]
-    reniec["Sistema externo: RENIEC<br/>Validacion de identidad autorizada"]
-    pagos["Sistema externo: Pasarela de Pagos<br/>Suscripciones de la plataforma"]
-    notificaciones["Sistema externo: Notificaciones<br/>Correo y mensajeria transaccional"]
-
-    comprador -->|"Simula, compara y consulta propuestas"| credicasa
-    asesor -->|"Administra propuestas comerciales"| credicasa
-
-    sbs -->|"Normas y referencias mediante ingestion controlada"| credicasa
-    credicasa -->|"Consulta de identidad bajo convenio"| reniec
-    credicasa -->|"Solicita pago de suscripcion"| pagos
-    pagos -->|"Comunica estado mediante webhook verificado"| credicasa
-    credicasa -->|"Solicita envio de mensajes"| notificaciones
+%% C4 Nivel 1: personas, sistema y sistemas externos.
+%% Las conexiones no afirman la existencia de APIs publicas.
+comprador["Persona: Comprador<br/>Compara alternativas hipotecarias"]
+asesor["Persona: Asesor Inmobiliario<br/>Prepara y versiona cotizaciones"]
+credicasa["Sistema: CrediCasa<br/>Simulacion, estructuracion y<br/>preparacion de propuestas hipotecarias"]
+sbs["Sistema externo: SBS<br/>Publicaciones y fuentes normativas"]
+reniec["Sistema externo: RENIEC<br/>Validacion de identidad autorizada"]
+pagos["Sistema externo: Pasarela de Pagos<br/>Suscripciones de la plataforma"]
+notificaciones["Sistema externo: Notificaciones<br/>Correo y mensajeria transaccional"]
+comprador -->|"Simula, compara y consulta propuestas"| credicasa
+asesor -->|"Administra propuestas comerciales"| credicasa
+sbs -->|"Normas y referencias mediante ingestion controlada"| credicasa
+credicasa -->|"Consulta de identidad bajo convenio"| reniec
+credicasa -->|"Solicita pago de suscripcion"| pagos
+pagos -->|"Comunica estado mediante webhook verificado"| credicasa
+credicasa -->|"Solicita envio de mensajes"| notificaciones
 ```
 
 ### A.2. Código Mermaid de la figura 2
 
-
-```mermaid
+``` mermaid
 flowchart TB
-    %% C4 Nivel 2 representado con flowchart para portabilidad.
-    %% Cada servicio posee su almacenamiento.
-
-    comprador["Persona: Comprador"]
-    asesor["Persona: Asesor Inmobiliario"]
-
-    subgraph CC["Limite del sistema CrediCasa"]
-        web["Container: Single-Page App<br/>TypeScript / Web"]
-        mobile["Container: Mobile App<br/>Android / Kotlin"]
-        gateway["Container: API Gateway<br/>Spring Cloud Gateway"]
-
-        identity["Container: Identity & Access Service<br/>Spring Boot"]
-        pricing["Container: Mortgage Pricing & Simulator Service<br/>Spring Boot / BigDecimal"]
-        property["Container: Property & Project Service<br/>Spring Boot"]
-        quotation["Container: Quotation & Deal Service<br/>Spring Boot"]
-        notification["Container: Notification Service<br/>Node.js / TypeScript"]
-
-        broker["Container: RabbitMQ<br/>Eventos y trabajos asincronos"]
-
-        identitydb[("Identity DB<br/>PostgreSQL")]
-        pricingdb[("Pricing DB<br/>PostgreSQL")]
-        propertydb[("Property DB<br/>PostgreSQL")]
-        quotationdb[("Quotation DB<br/>PostgreSQL")]
-        notificationdb[("Notification DB<br/>PostgreSQL")]
-        files[("Almacen de objetos privado<br/>PDF y XLSX")]
-    end
-
-    sbs["Externo: SBS<br/>Fuentes documentales"]
-    reniec["Externo: RENIEC<br/>Acceso autorizado o mock"]
-    payment["Externo: Pasarela de Pagos"]
-    provider["Externo: Proveedor de Notificaciones"]
-
-    comprador --> web
-    comprador --> mobile
-    asesor --> web
-
-    web -->|"HTTPS / JSON"| gateway
-    mobile -->|"HTTPS / JSON"| gateway
-
-    gateway -->|"REST"| identity
-    gateway -->|"REST"| pricing
-    gateway -->|"REST"| property
-    gateway -->|"REST"| quotation
-
-    identity --> identitydb
-    pricing --> pricingdb
-    property --> propertydb
-    quotation --> quotationdb
-    notification --> notificationdb
-
-    quotation -->|"REST: snapshot autorizado"| pricing
-    quotation -->|"REST: propiedad y version"| property
-
-    sbs -->|"Ingestion revisada de fuentes"| pricing
-    identity -->|"HTTPS mediante adaptador"| reniec
-    identity -->|"Adaptador de suscripcion"| payment
-
-    quotation -->|"Outbox: eventos y exportaciones"| broker
-    pricing -->|"Outbox: cambios de reglas"| broker
-    identity -->|"Outbox: eventos de acceso"| broker
-
-    broker -->|"Eventos comerciales"| notification
-    broker -->|"Trabajos de exportacion"| quotation
-
-    quotation -->|"Escribe y recupera documentos"| files
-    notification -->|"HTTPS"| provider
+%% C4 Nivel 2 representado con flowchart para portabilidad.
+%% Cada servicio posee su almacenamiento.
+comprador["Persona: Comprador"]
+asesor["Persona: Asesor Inmobiliario"]
+subgraph CC["Limite del sistema CrediCasa"]
+web["Container: Single-Page App<br/>TypeScript / Web"]
+mobile["Container: Mobile App<br/>Android / Kotlin"]
+gateway["Container: API Gateway<br/>Spring Cloud Gateway"]
+identity["Container: Identity & Access Service<br/>Spring Boot"]
+pricing["Container: Mortgage Pricing & Simulator Service<br/>Spring Boot / BigDecimal"]
+property["Container: Property & Project Service<br/>Spring Boot"]
+quotation["Container: Quotation & Deal Service<br/>Spring Boot"]
+notification["Container: Notification Service<br/>Node.js / TypeScript"]
+broker["Container: RabbitMQ<br/>Eventos y trabajos asincronos"]
+identitydb[("Identity DB<br/>PostgreSQL")]
+pricingdb[("Pricing DB<br/>PostgreSQL")]
+propertydb[("Property DB<br/>PostgreSQL")]
+quotationdb[("Quotation DB<br/>PostgreSQL")]
+notificationdb[("Notification DB<br/>PostgreSQL")]
+files[("Almacen de objetos privado<br/>PDF y XLSX")]
+end
+sbs["Externo: SBS<br/>Fuentes documentales"]
+reniec["Externo: RENIEC<br/>Acceso autorizado o mock"]
+payment["Externo: Pasarela de Pagos"]
+provider["Externo: Proveedor de Notificaciones"]
+comprador --> web
+comprador --> mobile
+asesor --> web
+web -->|"HTTPS / JSON"| gateway
+mobile -->|"HTTPS / JSON"| gateway
+gateway -->|"REST"| identity
+gateway -->|"REST"| pricing
+gateway -->|"REST"| property
+gateway -->|"REST"| quotation
+identity --> identitydb
+pricing --> pricingdb
+property --> propertydb
+quotation --> quotationdb
+notification --> notificationdb
+quotation -->|"REST: snapshot autorizado"| pricing
+quotation -->|"REST: propiedad y version"| property
+sbs -->|"Ingestion revisada de fuentes"| pricing
+identity -->|"HTTPS mediante adaptador"| reniec
+identity -->|"Adaptador de suscripcion"| payment
+quotation -->|"Outbox: eventos y exportaciones"| broker
+pricing -->|"Outbox: cambios de reglas"| broker
+identity -->|"Outbox: eventos de acceso"| broker
+broker -->|"Eventos comerciales"| notification
+broker -->|"Trabajos de exportacion"| quotation
+quotation -->|"Escribe y recupera documentos"| files
+notification -->|"HTTPS"| provider
 ```
 
 ### A.3. Código Mermaid de la figura 3
 
-
-```mermaid
+``` mermaid
 erDiagram
-    %% Modelo integrado.
-    %% FK indica una restriccion dentro de la base del servicio.
-    %% Las referencias entre contextos se documentan como logicas.
-
-    Tenants {
-        uuid tenant_id PK
-        varchar tenant_type
-        varchar display_name
-        varchar status
-        timestamptz created_at
-    }
-
-    Users {
-        uuid user_id PK
-        varchar email UK
-        varchar identity_subject UK
-        varchar display_name
-        varchar status
-        timestamptz created_at
-    }
-
-    TenantMemberships {
-        uuid membership_id PK
-        uuid tenant_id FK
-        uuid user_id FK
-        varchar role
-        varchar status
-    }
-
-    Projects {
-        uuid project_id PK
-        uuid tenant_id "Referencia logica a Identity"
-        varchar name
-        varchar location
-        varchar status
-    }
-
-    Properties {
-        uuid property_id PK
-        uuid project_id FK
-        uuid tenant_id "Referencia logica a Identity"
-        varchar property_code
-        varchar currency
-        decimal sale_price
-        decimal insured_value
-        varchar availability_status
-        bigint row_version
-    }
-
-    FinancialEntities {
-        uuid financial_entity_id PK
-        varchar legal_name
-        varchar entity_code UK
-        varchar status
-    }
-
-    FinancialProductVersions {
-        uuid product_version_id PK
-        uuid financial_entity_id FK
-        varchar product_name
-        integer version_number
-        varchar currency
-        decimal annual_rate
-        varchar rate_type
-        integer capitalization_days
-        jsonb insurance_policy
-        jsonb charge_policy
-        varchar source_reference
-        timestamptz valid_from
-        timestamptz valid_until
-    }
-
-    SimulationScenarios {
-        uuid simulation_id PK
-        uuid tenant_id "Referencia logica a Identity"
-        uuid owner_user_id "Referencia logica a Identity"
-        uuid property_id "Referencia logica a Property"
-        uuid product_version_id FK
-        varchar currency
-        decimal principal
-        integer term_months
-        integer total_grace_months
-        integer partial_grace_months
-        decimal effective_annual_rate
-        jsonb normalized_inputs
-        varchar engine_version
-        varchar ruleset_version
-        varchar rounding_policy_version
-        jsonb indicators
-        jsonb solver_diagnostics
-        varchar result_hash
-        timestamptz created_at
-    }
-
-    AmortizationScheduleItems {
-        uuid schedule_item_id PK
-        uuid simulation_id FK
-        integer installment_number
-        date due_date
-        varchar period_type
-        decimal opening_balance
-        decimal interest_amount
-        decimal capitalized_interest
-        decimal principal_amortization
-        decimal debt_service
-        decimal extraordinary_payment
-        decimal credit_life_insurance
-        decimal property_insurance
-        decimal charges
-        decimal total_payment
-        decimal closing_balance
-    }
-
-    Quotations {
-        uuid quotation_id PK
-        uuid tenant_id "Referencia logica a Identity"
-        uuid advisor_user_id "Referencia logica a Identity"
-        uuid buyer_user_id "Referencia logica opcional"
-        uuid property_id "Referencia logica a Property"
-        varchar status
-        integer current_version_number
-        bigint row_version
-        timestamptz created_at
-    }
-
-    QuotationVersions {
-        uuid quotation_version_id PK
-        uuid quotation_id FK
-        integer version_number
-        uuid simulation_id "Referencia logica a Pricing"
-        jsonb property_snapshot
-        jsonb financial_snapshot
-        jsonb commercial_snapshot
-        varchar snapshot_hash
-        varchar created_by_subject
-        timestamptz issued_at
-        timestamptz expires_at
-    }
-
-    ExportJobs {
-        uuid export_job_id PK
-        uuid quotation_version_id FK
-        varchar format
-        varchar status
-        varchar object_key
-        varchar file_hash
-        integer attempt_count
-        timestamptz created_at
-    }
-
-    OutboxEvents {
-        uuid event_id PK
-        uuid quotation_id FK
-        varchar event_type
-        integer schema_version
-        jsonb payload
-        timestamptz occurred_at
-        timestamptz published_at
-    }
-
-    Users ||--o{ TenantMemberships : participa
-    Tenants ||--o{ TenantMemberships : contiene
-
-    Tenants ||..o{ Projects : referencia_logica
-    Projects ||--o{ Properties : agrupa
-
-    FinancialEntities ||--o{ FinancialProductVersions : publica
-    FinancialProductVersions ||--o{ SimulationScenarios : parametriza
-    SimulationScenarios ||--|{ AmortizationScheduleItems : contiene
-
-    Users ||..o{ SimulationScenarios : referencia_logica
-    Properties o|..o{ SimulationScenarios : referencia_logica
-
-    Tenants ||..o{ Quotations : referencia_logica
-    Users ||..o{ Quotations : referencia_logica_asesor
-    Properties ||..o{ Quotations : referencia_logica
-
-    Quotations ||--o{ QuotationVersions : conserva
-    SimulationScenarios ||..o{ QuotationVersions : referencia_logica
-
-    QuotationVersions ||--o{ ExportJobs : genera
-    Quotations ||--o{ OutboxEvents : origina
+%% Modelo integrado.
+%% FK indica una restriccion dentro de la base del servicio.
+%% Las referencias entre contextos se documentan como logicas.
+Tenants {
+uuid tenant_id PK
+varchar tenant_type
+varchar display_name
+varchar status
+timestamptz created_at
+}
+Users {
+uuid user_id PK
+varchar email UK
+varchar identity_subject UK
+varchar display_name
+varchar status
+timestamptz created_at
+}
+TenantMemberships {
+uuid membership_id PK
+uuid tenant_id FK
+uuid user_id FK
+varchar role
+varchar status
+}
+Projects {
+uuid project_id PK
+uuid tenant_id "Referencia logica a Identity"
+varchar name
+varchar location
+varchar status
+}
+Properties {
+uuid property_id PK
+uuid project_id FK
+uuid tenant_id "Referencia logica a Identity"
+varchar property_code
+varchar currency
+decimal sale_price
+decimal insured_value
+varchar availability_status
+bigint row_version
+}
+FinancialEntities {
+uuid financial_entity_id PK
+varchar legal_name
+varchar entity_code UK
+varchar status
+}
+FinancialProductVersions {
+uuid product_version_id PK
+uuid financial_entity_id FK
+varchar product_name
+integer version_number
+varchar currency
+decimal annual_rate
+varchar rate_type
+integer capitalization_days
+jsonb insurance_policy
+jsonb charge_policy
+varchar source_reference
+timestamptz valid_from
+timestamptz valid_until
+}
+SimulationScenarios {
+uuid simulation_id PK
+uuid tenant_id "Referencia logica a Identity"
+uuid owner_user_id "Referencia logica a Identity"
+uuid property_id "Referencia logica a Property"
+uuid product_version_id FK
+varchar currency
+decimal principal
+integer term_months
+integer total_grace_months
+integer partial_grace_months
+decimal effective_annual_rate
+jsonb normalized_inputs
+varchar engine_version
+varchar ruleset_version
+varchar rounding_policy_version
+jsonb indicators
+jsonb solver_diagnostics
+varchar result_hash
+timestamptz created_at
+}
+AmortizationScheduleItems {
+uuid schedule_item_id PK
+uuid simulation_id FK
+integer installment_number
+date due_date
+varchar period_type
+decimal opening_balance
+decimal interest_amount
+decimal capitalized_interest
+decimal principal_amortization
+decimal debt_service
+decimal extraordinary_payment
+decimal credit_life_insurance
+decimal property_insurance
+decimal charges
+decimal total_payment
+decimal closing_balance
+}
+Quotations {
+uuid quotation_id PK
+uuid tenant_id "Referencia logica a Identity"
+uuid advisor_user_id "Referencia logica a Identity"
+uuid buyer_user_id "Referencia logica opcional"
+uuid property_id "Referencia logica a Property"
+varchar status
+integer current_version_number
+bigint row_version
+timestamptz created_at
+}
+QuotationVersions {
+uuid quotation_version_id PK
+uuid quotation_id FK
+integer version_number
+uuid simulation_id "Referencia logica a Pricing"
+jsonb property_snapshot
+jsonb financial_snapshot
+jsonb commercial_snapshot
+varchar snapshot_hash
+varchar created_by_subject
+timestamptz issued_at
+timestamptz expires_at
+}
+ExportJobs {
+uuid export_job_id PK
+uuid quotation_version_id FK
+varchar format
+varchar status
+varchar object_key
+varchar file_hash
+integer attempt_count
+timestamptz created_at
+}
+OutboxEvents {
+uuid event_id PK
+uuid quotation_id FK
+varchar event_type
+integer schema_version
+jsonb payload
+timestamptz occurred_at
+timestamptz published_at
+}
+Users ||--o{ TenantMemberships : participa
+Tenants ||--o{ TenantMemberships : contiene
+Tenants ||..o{ Projects : referencia_logica
+Projects ||--o{ Properties : agrupa
+FinancialEntities ||--o{ FinancialProductVersions : publica
+FinancialProductVersions ||--o{ SimulationScenarios : parametriza
+SimulationScenarios ||--|{ AmortizationScheduleItems : contiene
+Users ||..o{ SimulationScenarios : referencia_logica
+Properties o|..o{ SimulationScenarios : referencia_logica
+Tenants ||..o{ Quotations : referencia_logica
+Users ||..o{ Quotations : referencia_logica_asesor
+Properties ||..o{ Quotations : referencia_logica
+Quotations ||--o{ QuotationVersions : conserva
+SimulationScenarios ||..o{ QuotationVersions : referencia_logica
+QuotationVersions ||--o{ ExportJobs : genera
+Quotations ||--o{ OutboxEvents : origina
 ```
 
 ### A.4. Código Mermaid de la figura 4
 
-
-```mermaid
+``` mermaid
 sequenceDiagram
-    autonumber
-    actor U as Comprador o Asesor
-    participant C as Web o Android
-    participant ID as Identity Provider
-    participant G as API Gateway
-    participant Q as Quotation Service
-    participant DB as Quotation DB
-
-    U->>C: Iniciar sesion
-    C->>ID: Authorization Code con PKCE
-    ID-->>C: Tokens segun politica
-
-    C->>G: GET cotizacion con access token
-    G->>G: Validar token y limites
-    G->>Q: Solicitud y contexto verificado
-    Q->>Q: Validar token y ambito
-    Q->>DB: Consultar por ID y tenant autorizado
-    DB-->>Q: Recurso o ausencia
-
-    alt Recurso visible y accion permitida
-        Q->>Q: Evaluar propietario o comparticion
-        Q-->>G: Cotizacion autorizada
-        G-->>C: 200 OK
-    else Recurso no visible
-        Q->>Q: Registrar rechazo correlacionado
-        Q-->>G: 404 sin datos del recurso
-        G-->>C: Respuesta controlada
-    end
+autonumber
+actor U as Comprador o Asesor
+participant C as Web o Android
+participant ID as Identity Provider
+participant G as API Gateway
+participant Q as Quotation Service
+participant DB as Quotation DB
+U->>C: Iniciar sesion
+C->>ID: Authorization Code con PKCE
+ID-->>C: Tokens segun politica
+C->>G: GET cotizacion con access token
+G->>G: Validar token y limites
+G->>Q: Solicitud y contexto verificado
+Q->>Q: Validar token y ambito
+Q->>DB: Consultar por ID y tenant autorizado
+DB-->>Q: Recurso o ausencia
+alt Recurso visible y accion permitida
+Q->>Q: Evaluar propietario o comparticion
+Q-->>G: Cotizacion autorizada
+G-->>C: 200 OK
+else Recurso no visible
+Q->>Q: Registrar rechazo correlacionado
+Q-->>G: 404 sin datos del recurso
+G-->>C: Respuesta controlada
+end
 ```
 
 ### A.5. Código Mermaid de la figura 5
 
-
-```mermaid
+``` mermaid
 flowchart LR
-    %% C4 Nivel 3: componentes de Pricing.
-
-    caller["Gateway o Quotation Service"]
-
-    subgraph PR["Mortgage Pricing & Simulator Service"]
-        api["Simulation Controller<br/>Adaptador REST"]
-        usecase["Calculate Simulation<br/>Caso de uso"]
-        normalizer["Normalizer y Validator"]
-        resolver["RuleSet Resolver"]
-        rate["Rate Converter"]
-        engine["French Amortization Engine"]
-        policies["Grace, Payment e Insurance Policies"]
-        rounding["Rounding Policy"]
-        flows["Cash Flow Builder"]
-        solver["VAN, TIR y TCEA Solver"]
-        snapshot["Snapshot Assembler"]
-        repo["Simulation Repository<br/>Puerto"]
-        adapter["PostgreSQL Adapter"]
-    end
-
-    db[("Pricing DB")]
-
-    caller --> api
-    api --> usecase
-    usecase --> normalizer
-    usecase --> resolver
-    usecase --> rate
-    usecase --> engine
-    engine --> policies
-    usecase --> rounding
-    usecase --> flows
-    flows --> solver
-    usecase --> snapshot
-    usecase --> repo
-    repo --> adapter
-    adapter --> db
+%% C4 Nivel 3: componentes de Pricing.
+caller["Gateway o Quotation Service"]
+subgraph PR["Mortgage Pricing & Simulator Service"]
+api["Simulation Controller<br/>Adaptador REST"]
+usecase["Calculate Simulation<br/>Caso de uso"]
+normalizer["Normalizer y Validator"]
+resolver["RuleSet Resolver"]
+rate["Rate Converter"]
+engine["French Amortization Engine"]
+policies["Grace, Payment e Insurance Policies"]
+rounding["Rounding Policy"]
+flows["Cash Flow Builder"]
+solver["VAN, TIR y TCEA Solver"]
+snapshot["Snapshot Assembler"]
+repo["Simulation Repository<br/>Puerto"]
+adapter["PostgreSQL Adapter"]
+end
+db[("Pricing DB")]
+caller --> api
+api --> usecase
+usecase --> normalizer
+usecase --> resolver
+usecase --> rate
+usecase --> engine
+engine --> policies
+usecase --> rounding
+usecase --> flows
+flows --> solver
+usecase --> snapshot
+usecase --> repo
+repo --> adapter
+adapter --> db
 ```
 
 ### A.6. Código Mermaid de la figura 6
 
-
-```mermaid
+``` mermaid
 classDiagram
-    class ScheduleCreator {
-        <<abstract>>
-        +createScheduleBuilder() ScheduleBuilder
-        +generate(scenario) AmortizationSchedule
-    }
-
-    class FrenchScheduleCreator {
-        +createScheduleBuilder() ScheduleBuilder
-    }
-
-    class ScheduleBuilder {
-        <<interface>>
-        +build(scenario) AmortizationSchedule
-    }
-
-    class FrenchScheduleBuilder {
-        +build(scenario) AmortizationSchedule
-    }
-
-    class AmortizationStrategy {
-        <<interface>>
-        +calculate(scenario, policies) AmortizationSchedule
-    }
-
-    class FrenchOrdinaryStrategy {
-        +calculate(scenario, policies) AmortizationSchedule
-    }
-
-    class CalculationPolicy {
-        +precision
-        +dayCountConvention
-        +roundingVersion
-    }
-
-    class AmortizationSchedule {
-        +items
-        +currency
-        +validateBalance()
-    }
-
-    ScheduleCreator <|-- FrenchScheduleCreator
-    ScheduleBuilder <|.. FrenchScheduleBuilder
-    AmortizationStrategy <|.. FrenchOrdinaryStrategy
-    FrenchScheduleCreator ..> FrenchScheduleBuilder : crea
-    FrenchScheduleBuilder --> AmortizationStrategy : utiliza
-    FrenchOrdinaryStrategy --> CalculationPolicy : aplica
-    FrenchOrdinaryStrategy ..> AmortizationSchedule : produce
+class ScheduleCreator {
+<<abstract>>
++createScheduleBuilder() ScheduleBuilder
++generate(scenario) AmortizationSchedule
+}
+class FrenchScheduleCreator {
++createScheduleBuilder() ScheduleBuilder
+}
+class ScheduleBuilder {
+<<interface>>
++build(scenario) AmortizationSchedule
+}
+class FrenchScheduleBuilder {
++build(scenario) AmortizationSchedule
+}
+class AmortizationStrategy {
+<<interface>>
++calculate(scenario, policies) AmortizationSchedule
+}
+class FrenchOrdinaryStrategy {
++calculate(scenario, policies) AmortizationSchedule
+}
+class CalculationPolicy {
++precision
++dayCountConvention
++roundingVersion
+}
+class AmortizationSchedule {
++items
++currency
++validateBalance()
+}
+ScheduleCreator <|-- FrenchScheduleCreator
+ScheduleBuilder <|.. FrenchScheduleBuilder
+AmortizationStrategy <|.. FrenchOrdinaryStrategy
+FrenchScheduleCreator ..> FrenchScheduleBuilder : crea
+FrenchScheduleBuilder --> AmortizationStrategy : utiliza
+FrenchOrdinaryStrategy --> CalculationPolicy : aplica
+FrenchOrdinaryStrategy ..> AmortizationSchedule : produce
 ```
 
 ### A.7. Código Mermaid de la figura 7
 
-
-```mermaid
+``` mermaid
 flowchart LR
-    %% C4 Nivel 3: componentes de Quotation.
-
-    gateway["API Gateway"]
-    pricing["Pricing Service"]
-    property["Property Service"]
-
-    subgraph QS["Quotation & Deal Service"]
-        api["Quotation Controller"]
-        app["Issue Version Use Case"]
-        auth["Resource Authorization"]
-        assembler["Snapshot Assembler"]
-        repository["Quotation Repository"]
-        publisher["Outbox Publisher"]
-        worker["Export Worker"]
-        renderer["PDF y XLSX Renderers"]
-    end
-
-    db[("Quotation DB<br/>Versions, Jobs, Outbox e Inbox")]
-    mq["RabbitMQ"]
-    storage[("Almacen privado")]
-    notify["Notification Service"]
-
-    gateway --> api
-    api --> app
-    app --> auth
-    app -->|"Snapshot autorizado"| pricing
-    app -->|"Propiedad y version"| property
-    app --> assembler
-    app --> repository
-    repository --> db
-
-    publisher -->|"Lee pendientes"| db
-    publisher -->|"Eventos confirmados"| mq
-
-    mq -->|"ExportRequested"| worker
-    worker -->|"Lee snapshot"| db
-    worker --> renderer
-    renderer --> storage
-    worker -->|"Persiste resultado"| db
-
-    mq -->|"Eventos de cotizacion"| notify
+%% C4 Nivel 3: componentes de Quotation.
+gateway["API Gateway"]
+pricing["Pricing Service"]
+property["Property Service"]
+subgraph QS["Quotation & Deal Service"]
+api["Quotation Controller"]
+app["Issue Version Use Case"]
+auth["Resource Authorization"]
+assembler["Snapshot Assembler"]
+repository["Quotation Repository"]
+publisher["Outbox Publisher"]
+worker["Export Worker"]
+renderer["PDF y XLSX Renderers"]
+end
+db[("Quotation DB<br/>Versions, Jobs, Outbox e Inbox")]
+mq["RabbitMQ"]
+storage[("Almacen privado")]
+notify["Notification Service"]
+gateway --> api
+api --> app
+app --> auth
+app -->|"Snapshot autorizado"| pricing
+app -->|"Propiedad y version"| property
+app --> assembler
+app --> repository
+repository --> db
+publisher -->|"Lee pendientes"| db
+publisher -->|"Eventos confirmados"| mq
+mq -->|"ExportRequested"| worker
+worker -->|"Lee snapshot"| db
+worker --> renderer
+renderer --> storage
+worker -->|"Persiste resultado"| db
+mq -->|"Eventos de cotizacion"| notify
 ```
 
 ### A.8. Código Mermaid de la figura 8
 
-
-```mermaid
+``` mermaid
 sequenceDiagram
-    autonumber
-    actor A as Asesor
-    participant Q as Quotation API
-    participant P as Pricing Service
-    participant C as Property Service
-    participant DB as Quotation DB
-    participant O as Outbox Publisher
-    participant MQ as RabbitMQ
-    participant W as Export Worker
-    participant S as Almacen privado
-
-    A->>Q: Emitir version con Idempotency-Key
-    Q->>Q: Autorizar tenant y cotizacion
-    Q->>P: Obtener snapshot autorizado
-    P-->>Q: Resultado, versiones y hash
-    Q->>C: Obtener propiedad y version
-    C-->>Q: Datos comerciales
-    Q->>Q: Construir snapshot inmutable
-    Q->>DB: TX version, agregado y outbox
-    DB-->>Q: Commit
-    Q-->>A: 201 version emitida
-
-    O->>DB: Leer eventos pendientes
-    O->>MQ: Publicar con publisher confirm
-    MQ-->>O: Confirmacion
-    O->>DB: Registrar publicacion
-
-    A->>Q: Solicitar PDF o XLSX
-    Q->>DB: TX job y evento outbox
-    DB-->>Q: Commit
-    Q-->>A: 202 job registrado
-
-    O->>MQ: Publicar solicitud de exportacion
-    MQ->>W: Entregar mensaje
-    W->>DB: Verificar deduplicacion y leer snapshot
-    W->>S: Guardar archivo derivado del snapshot
-    S-->>W: Referencia y hash
-    W->>DB: TX resultado y registro de consumo
-    DB-->>W: Commit
-    W-->>MQ: Acknowledge
+autonumber
+actor A as Asesor
+participant Q as Quotation API
+participant P as Pricing Service
+participant C as Property Service
+participant DB as Quotation DB
+participant O as Outbox Publisher
+participant MQ as RabbitMQ
+participant W as Export Worker
+participant S as Almacen privado
+A->>Q: Emitir version con Idempotency-Key
+Q->>Q: Autorizar tenant y cotizacion
+Q->>P: Obtener snapshot autorizado
+P-->>Q: Resultado, versiones y hash
+Q->>C: Obtener propiedad y version
+C-->>Q: Datos comerciales
+Q->>Q: Construir snapshot inmutable
+Q->>DB: TX version, agregado y outbox
+DB-->>Q: Commit
+Q-->>A: 201 version emitida
+O->>DB: Leer eventos pendientes
+O->>MQ: Publicar con publisher confirm
+MQ-->>O: Confirmacion
+O->>DB: Registrar publicacion
+A->>Q: Solicitar PDF o XLSX
+Q->>DB: TX job y evento outbox
+DB-->>Q: Commit
+Q-->>A: 202 job registrado
+O->>MQ: Publicar solicitud de exportacion
+MQ->>W: Entregar mensaje
+W->>DB: Verificar deduplicacion y leer snapshot
+W->>S: Guardar archivo derivado del snapshot
+S-->>W: Referencia y hash
+W->>DB: TX resultado y registro de consumo
+DB-->>W: Commit
+W-->>MQ: Acknowledge
 ```
 
 ### A.9. Código Mermaid de la figura 9
 
-
-```mermaid
+``` mermaid
 stateDiagram-v2
-    [*] --> Draft
-    Draft --> Issued: Emitir primera version
-    Draft --> Cancelled: Cancelar borrador
-    Issued --> Issued: Emitir nueva version inmutable
-    Issued --> Accepted: Registrar aceptacion comercial
-    Issued --> Expired: Finalizar vigencia
-    Issued --> Cancelled: Cancelar propuesta
-    Expired --> Issued: Emitir nueva version
-    Accepted --> [*]
-    Cancelled --> [*]
+[*] --> Draft
+Draft --> Issued: Emitir primera version
+Draft --> Cancelled: Cancelar borrador
+Issued --> Issued: Emitir nueva version inmutable
+Issued --> Accepted: Registrar aceptacion comercial
+Issued --> Expired: Finalizar vigencia
+Issued --> Cancelled: Cancelar propuesta
+Expired --> Issued: Emitir nueva version
+Accepted --> [*]
+Cancelled --> [*]
+```
+
+## Anexo B — Ética y Responsabilidad: Términos y Condiciones de Servicio (ACM/IEEE, CIP y Ley 29733)
+
+Los términos siguientes acompañan el uso académico de CrediCasa y se alinean con el Código de Ética de ACM (Association for Computing Machinery, 2018), el Código de Ética de IEEE (Institute of Electrical and Electronics Engineers, 2020), el Código de Ética del Colegio de Ingenieros del Perú (s.f.) y la Ley N.° 29733 (Congreso de la República del Perú, 2011).
+
+**1. Naturaleza del servicio**
+
+CrediCasa es un prototipo académico. Las simulaciones, ofertas y tasas son referenciales o DEMO: no constituyen una aprobación crediticia, una oferta vinculante ni una recomendación financiera. La decisión de crédito corresponde siempre a la entidad financiera.
+
+**2. Protección de datos personales (Ley N.° 29733)**
+
+- Se recogen solo los datos necesarios para el servicio: nombres, correo, credenciales y datos de las simulaciones.
+
+- Las contraseñas se guardan con BCrypt, los secretos TOTP se cifran y cada usuario accede únicamente a sus propios recursos.
+
+- El titular puede solicitar el acceso, la rectificación o la eliminación de sus datos a los responsables del proyecto.
+
+- Los datos no se ceden a terceros. Las pasarelas de pago y la consulta SUNARP funcionan en modo sandbox o simulado.
+
+**3. Compromiso ético del equipo (ACM/IEEE y CIP)**
+
+> - Honestidad y transparencia (ACM 1.3; IEEE 1): el informe distingue de forma explícita lo verificado en código de lo pendiente y declara el carácter referencial o DEMO de las tasas, pagos y ofertas.
+>
+> - Prevención de daño y calidad técnica (ACM 1.2 y 2.1; CIP): los cálculos financieros se ejecutan con aritmética decimal exacta (BigDecimal), saldo final conciliado en 0.00 y contraste contra casos de referencia independientes.
+>
+> - Privacidad y seguridad por diseño (ACM 1.6 y 1.7): las brechas de autorización detectadas durante las auditorías se corrigieron antes del cierre y quedaron cubiertas por pruebas adversariales automatizadas (\*AdversarialIT y QA-03).
+>
+> - Auditabilidad: las fórmulas de TEA, TNA, TCEA, VAN y TIR y las decisiones arquitectónicas (ADR-001 a ADR-007) se documentan íntegramente en el Capítulo IV para permitir su revisión independiente.
+
+**4. Responsabilidades del usuario**
+
+El usuario es responsable de la veracidad de los datos que ingresa y del uso de sus credenciales. El equipo no responde por decisiones financieras tomadas a partir de simulaciones referenciales.
+
+**5. Propiedad intelectual y uso académico**
+
+El código fuente, la documentación técnica, los diagramas y las interfaces de CrediCasa han sido desarrollados por el equipo FidiaCorp en el marco del curso 1ASI0657 Fundamentos de Arquitectura de Software (UPC) con fines estrictamente académicos y demostrativos. Las marcas de terceros mencionadas (BCP, BBVA, Interbank, SUNARP, Culqi, Izipay, Stripe) pertenecen a sus respectivos titulares y se citan únicamente como referencia de dominio o modo sandbox.
+
+**6. Modificaciones y canal de contacto**
+
+FidiaCorp podrá actualizar estos términos ante cambios funcionales o normativos del proyecto. Para consultas sobre el prototipo o el ejercicio de derechos ARCO sobre cuentas de prueba creadas en entornos de demostración, el usuario puede comunicarse a través de los repositorios oficiales del equipo indicados en la sección Links.
+
+## Anexo C — Individual Member Performance Report
+
+Los informes de participación TB4 y TF1 corresponden a documentos separados según el formato del curso. Los siguientes nombres identifican esos entregables; sus archivos no están incorporados en este repositorio:
+
+| **Entregable** | **Archivo** |
+| --- | --- |
+| Performance Report TB4 | upc-pre-202620-si657-15987-FidiaCorp-performance-tb4.docx |
+| Performance Report TF1 | upc-pre-202620-si657-15987-FidiaCorp-performance-tf1.docx |
+
+## Anexo D — Especificaciones Gherkin (.feature) de los microservicios
+
+Cada microservicio del backend ejecuta un archivo Gherkin con Cucumber dentro de mvn verify. Los escenarios usan las historias de usuario como etiqueta, de modo que cada criterio de aceptación de la sección 3.2 queda trazado a una prueba ejecutable. Fuente: rama feature/tf1-jgs de FidiaCorp-backend (commit 15386d3).
+
+**identity-subscription.feature (identity-subscription-service) — historias US01–US06**
+
+```gherkin
+# language: en
+Feature: identity-subscription-service — acceso, perfil, segundo factor, sesiones, pasarelas y suscripciones (US01–US06)
+Las credenciales se validan sin estado, cada recurso pertenece al principal autenticado y los pagos son sandbox.
+Background:
+Given a client, a second client and an advisor registered in the identity service
+@US01
+Scenario: El usuario ingresa con su correo y contraseña correctos
+When the client logs in with the correct email in upper case and password
+Then a bearer token carrying the account identity is issued and the profile can be read with it
+@US01
+Scenario: El usuario no posee los datos correctos
+When the client logs in with a wrong password
+Then the login is rejected with status 401 and no token is issued
+@US02
+Scenario: Los cambios de perfil persisten tras un nuevo ingreso y los inválidos no se guardan
+When the client submits an invalid profile then saves a valid profile
+Then a new login reads the saved profile and the other client remains unchanged
+@US03
+Scenario: Solo un código TOTP válido activa el segundo factor
+When the client configures TOTP and tries an invalid code followed by a valid code
+Then login without the second factor issues no token
+And login with a fresh valid code issues a token
+@US04
+Scenario: El cierre de sesión revoca solo el token presentado
+When the client closes one of two active sessions
+Then the closed session is rejected and the other session can read its profile
+And the token introspection used by the API Gateway reports the closed session as inactive
+@US05
+Scenario: El usuario elige una pasarela, la transacción es rechazada por fondos y reintenta con otro procesador
+When the client lists the available payment gateways
+And the client pays plan "PREMIUM" through gateway "IZIPAY" with card token "tok_DECLINED_INSUFFICIENT_FUNDS"
+Then the payment is rejected with status 402 and decline code "INSUFFICIENT_FUNDS"
+When the client pays plan "PREMIUM" through gateway "CULQI" with card token "tok_visa_approved"
+Then the gateway approves the charge with a signed transaction reference
+@US06
+Scenario: Un cliente consulta el estado de su suscripción y verifica un pago aprobado para activarla
+When the client pays plan "PRO" through gateway "STRIPE" with card token "tok_mastercard_ok"
+And the client verifies the approved payment for plan "PRO" with amount "99.90"
+Then the subscription is active with confirmed payment status and 1 payment
+@US06
+Scenario: Un pago con monto o plan inválido no activa la suscripción
+When the client attempts to verify a payment with zero amount
+Then the payment verification is rejected with status 400
+When the client pays plan "PRO" through gateway "CULQI" with card token "tok_visa_approved"
+And the client verifies the approved payment for plan "PRO" with amount "0.01"
+Then the payment verification is rejected with status 422
+And the client subscription remains inactive
+When the client verifies the approved payment for plan "PRO" with amount "99.90"
+And the second client tries to verify the client's approved payment
+Then the payment verification is rejected with status 409
+```
+
+**property-catalog.feature (property-catalog-service) — historias US07–US09, US13–US15**
+
+```gherkin
+Feature: property-catalog-service — catálogo, legitimidad registral y asesor hipotecario IA (US07–US09, US13–US15)
+El catálogo autenticado es compartido; solo el propietario modifica o verifica su inmueble y el asesor usa BigDecimal.
+Background:
+Given a client, a second client and an advisor authenticated with JWTs issued by the identity service
+@US07
+Scenario: Registro exitoso de un inmueble
+When the client registers the property "Departamento Barranco" priced "385000.00" PEN with tags "vista-mar, terraza"
+Then the property is stored with its owner and can be read by its ID
+@US07
+Scenario: Campos obligatorios incompletos no registran el inmueble
+When the client submits a property without title and with a negative price
+Then the property registration is rejected with validation errors for "title" and "price"
+@US08
+Scenario: Solo el propietario puede eliminar un inmueble registrado
+When another client tries to delete the property before its owner deletes it
+Then the deleted property is no longer in the catalogue or available by ID
+@US09
+Scenario: El propietario valida la autenticidad registral del inmueble mediante SUNARP
+When the client registers a property and verifies registry with entry "14298172"
+Then the property legitimacy report is verified with a valid certificate hash
+And the catalogue card of the property shows the verified badge
+@US09
+Scenario: Una consulta registral sobre un inmueble inexistente o ajeno es rechazada
+When a registry verification is requested for a non-existent property ID
+Then the registry verification attempt returns status 404
+When the other client tries to verify the registry of the client's property
+Then the registry verification attempt returns status 403
+And the property remains pending verification
+@US13
+Scenario: Búsqueda con resultados coincidentes
+When the client registers the property "Casa Chorrillos Bajo" priced "410000.00" PEN with tags "jardin"
+And the client searches the catalogue for "chorrillos"
+Then the search returns the property "Casa Chorrillos Bajo"
+@US13
+Scenario: Búsqueda sin resultados
+When the client searches the catalogue for "termino-inexistente-xyz"
+Then the search returns no properties
+@US14
+Scenario: Las etiquetas normalizadas se combinan con texto y propiedad mediante AND
+When properties with overlapping tags are registered
+Then the search returns only properties matching every requested tag and owner
+@US15
+Scenario: El asistente hipotecario IA evalúa el ingreso mensual y recomienda inmuebles que no superen el 35% SBS
+When the client queries AI recommendations with monthly income "7500.00" and down payment "50000.00"
+Then the AI borrower evaluation limits installment to "2625.00" and explains the 35 percent SBS rule
+@US15
+Scenario: El asistente hipotecario IA filtra por distrito y etiquetas preferidas asignando un score
+When properties in Miraflores and Surco are registered
+And the client requests AI recommendations for district "MIRAFLORES" with tag "terraza"
+Then the Miraflores property ranks first with a high compatibility score
+```
+
+**mortgage-pricing.feature (mortgage-pricing-service) — historias US11, US12, US19, US20**
+
+```gherkin
+Feature: mortgage-pricing-service — cronograma francés, exportación, TNA/TEA y comparador (US11, US12, US19, US20)
+Los cálculos usan BigDecimal DECIMAL128/HALF_EVEN, cada simulación pertenece al JWT y nada depende del proveedor externo.
+Background:
+Given a client and a second client authenticated with JWTs issued by the identity service
+@US11
+Scenario: Cálculo de cronograma con método francés y liquidación exacta
+When the client simulates a loan of "200000.00" PEN at TEA "0.09" for 240 months
+Then the schedule has 240 installments and the final balance is "0.00"
+And the response exposes TCEA, VAN and TIR as exact decimal strings
+@US11
+Scenario: Datos de crédito inválidos no generan cronograma
+When the client simulates a loan of "300000.00" PEN at TEA "8.5" for 240 months
+Then the simulation is rejected with status 400
+@US12
+Scenario: El propietario exporta su cronograma a Excel y otro usuario no puede
+When the client simulates a loan of "150000.00" PEN at TEA "0.095" for 120 months
+Then the client downloads the schedule as a valid XLSX workbook
+And the second client cannot download that schedule
+@US19
+Scenario: Simulación con TNA y capitalización diaria
+When the client simulates a loan of "200000.00" PEN at TNA "0.12" compounded 360 times per year for 240 months
+Then the simulation reports rate type "TNA" and effective annual rate "0.12747431"
+And retrieving that simulation exposes exactly the same rate terms and TEA
+@US19
+Scenario: Simulación con TNA sin capitalización es rechazada
+When the client simulates a TNA loan without compounding periods
+Then the simulation is rejected with status 400
+@US20
+Scenario: Listado de simulaciones propias
+When the client simulates a loan of "200000.00" PEN at TEA "0.09" for 240 months
+And the client simulates a loan of "200000.00" PEN at TNA "0.12" compounded 12 times per year for 240 months
+Then the client lists 2 own simulations with the most recent first
+And the second client lists 0 own simulations
+@US20
+Scenario: Comparación de escenarios con pago extraordinario
+When the client compares a TEA 9.5% scenario, a TNA 9% monthly scenario and a TEA 9.5% scenario with a 30000.00 prepayment after installment 24
+Then the comparison returns 3 scenarios with the TNA scenario best by TCEA
+And the prepayment scenario shortens the term and saves interest
+```
+
+**quotation-deal.feature (quotation-deal-service) — historias US10, US11, US12, US21, US22**
+
+```gherkin
+Feature: quotation-deal-service — ofertas, cronograma, versiones inmutables y exportación (US10, US11, US12, US21, US22)
+Destinatario e inmueble se validan por API interna (sin FKs); el cálculo financiero lo hace mortgage-pricing-service.
+Background:
+Given an advisor owning a property of "250000.00" PEN and a registered client
+@US10
+Scenario: El asesor emite una oferta DEMO y el aviso queda en el outbox
+When the advisor issues a BCP offer of "200000.00" to the client
+Then the client sees the offer in the received list
+And the outbox holds a "credit.offer.issued.v1" event addressed to the client
+@US10
+Scenario: Una oferta a un correo que no es cliente no se emite
+When the advisor issues a BCP offer of "200000.00" to an unknown email
+Then the offer request is rejected with status 404 and nothing is stored
+@US11
+Scenario: El destinatario genera una sola vez el cronograma de su oferta
+When the advisor issues a BCP offer of "200000.00" to the client
+And the client generates the offer schedule twice
+Then both responses are the same 12 installment schedule ending at balance "0.00"
+@US12
+Scenario: El destinatario descarga la cotización en Excel
+When the advisor issues a BCP offer of "200000.00" to the client
+Then the client downloads the "xlsx" export of version 1
+@US21
+Scenario: El asesor emite una nueva versión inmutable con mejor tasa
+When the advisor issues a BCP offer of "200000.00" to the client
+And the advisor issues version 2 with rate "0.0825" valid for 7 days
+Then the client sees 2 versions with distinct SHA-256 hashes and version 2 first
+And version 1 still keeps its original rate "0.08512345"
+And the outbox holds a "quotation.version.issued.v1" event addressed to the client
+@US22
+Scenario: PDF y XLSX se generan desde el mismo snapshot y quedan registrados
+When the advisor issues a BCP offer of "200000.00" to the client
+Then the client downloads the "pdf" export of version 1
+And the client downloads the "xlsx" export of version 1
+And the export history lists 2 completed jobs sharing the same snapshot hash
+```
+
+**communication-notification.feature (communication-notification-service) — historias US10, US16–US18**
+
+```gherkin
+Feature: communication-notification-service — bandeja de avisos y mensajería privada (US10, US16, US17, US18)
+Los avisos llegan por RabbitMQ de forma idempotente y los mensajes exigen membresía estricta en la conversación.
+Background:
+Given two clients registered in the identity service
+@US10
+Scenario: El cliente recibe el aviso de una oferta emitida una sola vez aunque el evento se reentregue
+When the event "credit.offer.issued.v1" for the first client is delivered twice
+Then the first client has 1 unread notification titled "Oferta demostrativa de Banco de Crédito del Perú"
+And the second client has 0 notifications
+@US10
+Scenario: El cliente marca como leído su aviso
+When the event "credit.offer.issued.v1" for the first client is delivered twice
+And the first client marks the notification as read
+Then the first client has 0 unread notifications
+@US16
+Scenario: Contactar al propietario abre una conversación privada sobre un inmueble activo
+When the first client contacts the second client about an active property
+And the first client sends the message "¿Sigue disponible el departamento?"
+Then the second client reads 1 message from "Ana Perez"
+And a third user cannot read that conversation
+@US17
+Scenario: Un usuario bloqueado no puede enviar mensajes
+When the first client contacts the second client about an active property
+And the second client blocks the first client
+Then the first client cannot send messages in that conversation
+@US18
+Scenario: El participante exporta la conversación en texto y JSON
+When the first client contacts the second client about an active property
+And the first client sends the message "Hola, quisiera visitar el inmueble"
+Then the first client exports the conversation as text and JSON with 1 message
 ```
 
 # Links
 
 | **Descripción** | **Enlace** |
 | --- | --- |
-| Repositorio del Reporte | [Abrir repositorio](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report) |
-| Repositorio del Backend | [Abrir repositorio](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend) |
-| Repositorio del Frontend | [Abrir repositorio](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd) |
-
-
+| Repositorio del Reporte | [https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report) |
+| Repositorio del Backend | [https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend) |
+| Repositorio del Frontend | [https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd) |
+| Prototipo web (Figma) | [https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1](https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1) |
+| Prototipo móvil (Figma) | [https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1](https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1) |
+| Entrevista COM-01 (YouTube) | [https://youtu.be/dxpYHIc\_uVc](https://youtu.be/dxpYHIc_uVc) |
+| Entrevista INM-01 (YouTube) | [https://youtu.be/THMsHq\_-tks](https://youtu.be/THMsHq_-tks) |
