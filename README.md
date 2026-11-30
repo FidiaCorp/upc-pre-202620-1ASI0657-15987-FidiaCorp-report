@@ -3378,6 +3378,8 @@ Situación de Sprint 1 en el TP1: avance técnico parcial y cierre pendiente de 
 
 #### 5.3.1.8. Kanban Board
 
+El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-1) relaciona este corte histórico con el estado actual y sus evidencias.
+
 Se conserva la captura aportada del tablero del Sprint 1 como registro de seguimiento. Sus estados visibles deben contrastarse con las tareas y evidencias de aceptación. El tablero del capítulo IV pertenece al diseño arquitectónico y no sustituye este seguimiento de implementación. La publicación del enlace operativo y la revisión de responsables siguen sujetas a confirmación del equipo.
 
 Captura aportada del tablero de Sprint 1: dos tareas en To-do, tres en In-Process, diez en To-Review y siete en Done. Done identifica el estado de tarjetas en la imagen y no demuestra por sí solo la aceptación de una historia completa.
@@ -3652,6 +3654,8 @@ Se conserva la distribución propuesta del Sprint 1 como referencia histórica. 
 
 #### 5.3.2.8. Kanban Board
 
+El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-2) relaciona este corte histórico con el estado actual y sus evidencias.
+
 El tablero siguiente representa el estado documental del corte del 30 de octubre. Su función es organizar la revisión del Avance 3 con base en código y verificaciones reproducidas; no se presenta como captura de un tablero externo ni como historial de movimientos durante el sprint.
 
 | **To-do** | **In-Process** | **To-Review** | **Done técnico** |
@@ -3788,6 +3792,8 @@ El historial registra commits de Diego Ramos el 15 de noviembre (implementacione
 | Documentación | El informe quedó detrás del código durante el sprint. | Actualizar el informe al cerrar cada incremento. |
 
 #### 5.3.3.8. Kanban Board
+
+El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-3) relaciona este corte histórico con el estado actual y sus evidencias.
 
 El tablero siguiente representa el estado documental del corte del 24 de noviembre.
 
@@ -4097,6 +4103,8 @@ Los commits del Sprint 4 figuran bajo el autor Git JGS. Esa autoría identifica 
 | Colaboración | La mayor parte de los commits quedó bajo un mismo autor Git. | Registrar PRs individuales y revisiones cruzadas en el siguiente ciclo. |
 
 #### 5.3.4.8. Kanban Board
+
+El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-4) relaciona este corte histórico con el estado actual y sus evidencias.
 
 Estado documental del corte del 25 de noviembre. El Product Backlog queda con las 22 historias implementadas y verificadas.
 
