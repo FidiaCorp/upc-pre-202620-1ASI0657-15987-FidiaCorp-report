@@ -4106,31 +4106,25 @@ Los contratos, pruebas y correcciones descritos en este sprint permiten revisar 
 
 #### 5.3.4.8. Kanban Board
 
-La revisión del TF1 conserva el estado documental del 25 de noviembre, reconciliado con la revisión del 29 de noviembre. La tabla registra las tareas técnicas S4-T01 a S4-T09 y el Quality Gate 2 (7/7 pasos). El diagnóstico de US20 y la aceptación por historia siguen abiertos. El estado de las tarjetas de CrediCasa y la captura de cierre del Sprint 4 quedaron sin verificar en Trello. [Registro documental del Sprint 4](Resources/revision-tf1/KANBAN.md#sprint-4)
+La revisión del TF1 conserva el estado documental del 25 de noviembre, reconciliado con la revisión del 29 de noviembre. La tabla registra las tareas técnicas S4-T01 a S4-T09 y el Quality Gate 2 (7/7 pasos). El diagnóstico de US20 y la aceptación por historia siguen abiertos. [Registro documental del Sprint 4](Resources/revision-tf1/KANBAN.md#sprint-4)
 
 **Seguimiento del Sprint 4 (TF1).** Las columnas sintetizan el corte del informe. Done técnico identifica tareas con evidencia de ejecución.
 
 | **To-do** | **In-Process** | **To-Review** | **Done técnico** |
 | --- | --- | --- | --- |
-| Despliegue en Azure, push de develop y publicación del tablero externo. | Sin actividad en curso acreditada en el corte. | Aceptación organizativa de US19–US22. | S4-T01 a S4-T09; Quality Gate 2 aprobado (7/7 pasos). |
+| Despliegue en Azure y publicación de los cambios del informe en GitHub. | Sin actividad en curso acreditada en el corte. | Aceptación organizativa de US19–US22. | S4-T01 a S4-T09; Quality Gate 2 aprobado (7/7 pasos). |
 
-**Consulta de Trello (29/11/2026, hora de Lima).** El tablero es privado y requiere acceso concedido en Trello. [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp)
+**Tablero del Sprint 4 en Trello (actualizado el 29/11/2026, hora de Lima).** El tablero privado reúne 18 tarjetas con referencias al informe y a las pruebas del TF1. [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp)
 
-| Columna | Tarjetas visibles |
-| --- | ---: |
-| How to use this Board | 3 |
-| Backlog | 1 |
-| Committed backlog | 1 |
-| Dev | 1 |
-| Dev done 🎉 | 1 |
-| Code Review | 1 |
-| Code Review Done 🎉 | 0 |
-| Testing | 0 |
-| Testing done 🎉 | 0 |
-| Deployed - How did it go? 🎉 | 1 |
-| Done 🎉 | 2 |
+| Columna | Tarjetas activas | Evidencia en Trello |
+| --- | ---: | --- |
+| Backlog | 6 | [GAP-US20](https://trello.com/c/AcB8rnrB), [GAP-QA01](https://trello.com/c/Y1wEbWSB), [GAP-QA02](https://trello.com/c/uTWCJ8XB), [GAP-QA03](https://trello.com/c/ureMXgMZ), [GAP-QA04](https://trello.com/c/XE6x0Q37), [EXT-CLOUD](https://trello.com/c/QmSELIYN) |
+| Dev done 🎉 | 7 | [S4-T01](https://trello.com/c/fkbIsbJL), [S4-T02](https://trello.com/c/u3uSMiJ9), [S4-T03](https://trello.com/c/NU2clnUy), [S4-T04](https://trello.com/c/dISX9pyE), [S4-T05](https://trello.com/c/us9E8wCi), [S4-T06](https://trello.com/c/ywL2FnmL), [S4-T07](https://trello.com/c/feDAK4wU) |
+| Code Review | 1 | [EXT-ACCEPT](https://trello.com/c/85fPlWLY) |
+| Testing done 🎉 | 3 | [S4-T08](https://trello.com/c/J9vTyjG5), [S4-T09](https://trello.com/c/OfM8vt08), [TF1-QG2](https://trello.com/c/R8Ydnhwp) |
+| Done 🎉 | 1 | [DOC-01](https://trello.com/c/rH3v4vrG) |
 
-Las 11 tarjetas visibles corresponden a la plantilla Corrello. Entre ellas figuran la guía de inicio, un ejemplo de bloqueo en Dev y un ejemplo de despliegue en Done. Los tres adjuntos encontrados son ilustraciones de las tarjetas de guía. La consulta de tarjetas abiertas y archivadas no devolvió tareas de CrediCasa, y el historial consultado no devolvió movimientos que permitieran reconstruir los sprints. [Guía de inicio](https://trello.com/c/o2amStlA) · [Tarjeta de ejemplo en Dev](https://trello.com/c/hXK00IhY) · [Tarjeta de ejemplo en Done](https://trello.com/c/nLT0lFLQ)
+Las tarjetas documentan el seguimiento cargado en la fecha indicada. La captura contemporánea al cierre original del Sprint 4 sigue sin verificarse.
 
 ## 5.4. Microservices Deployment
 
