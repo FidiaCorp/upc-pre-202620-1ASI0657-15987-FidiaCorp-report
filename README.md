@@ -4148,15 +4148,13 @@ La infraestructura cloud está definida como código y el despliegue en Azure no
 
 # Conclusiones
 
-CrediCasa presenta implementaciones y pruebas asociadas a las 22 historias del backlog. El escenario de indicador no calculable de US20 carece de prueba específica y la aceptación del incremento no está registrada por historia. La simulación hipotecaria (TEA y TNA, gracia, cuota balón, seguros y saldo final en 0.00), la verificación registral, el asistente con límite DTI, el versionado de cotizaciones y la exportación PDF/XLSX funcionan en una sola plataforma, siempre con ofertas DEMO y referencias bancarias simuladas.
+CrediCasa dispone de implementaciones y escenarios asociados a las 22 historias del catálogo. El alcance se revisa por criterio: el diagnóstico de indicador no calculable de US20 carece de prueba específica y no hay aceptación organizativa registrada por historia. Los 105 Story Points representan estimaciones del backlog y no una medida de trabajo aceptado.
 
-La descomposición en cinco microservicios con bases aisladas, API Gateway y librería compartida materializó los bounded contexts del capítulo IV. ArchUnit (35/35 reglas) y 301 pruebas automatizadas, con cobertura de líneas entre 91.73 % y 100 % por módulo, sostienen esa estructura en cada build.
+La arquitectura TF1 se materializa en cinco microservicios de negocio, un gateway y una librería compartida. Los registros de pruebas y de ejecución local respaldan capacidades de acceso, catálogo, simulación, cotizaciones y comunicación. La reconciliación arquitectónica delimita las diferencias con el diseño objetivo, entre ellas el aislamiento por propietario y participante, la exportación síncrona y la ausencia de RuleSets versionados.
 
-Los registros de calidad respaldan resultados acotados: QA-01 obtuvo p95 de 155.88 ms en 60 segundos de carga local; QA-02 mostró fallback y recuperación; QA-03 aprobó los 20 vectores y 21 aserciones; QA-04 bloqueó una dependencia ilegal. Ninguno acredita íntegramente todas las condiciones de su escenario: faltan duración y recursos de referencia, caída sostenida, auditoría por cada rechazo y medición del cambio regulatorio, respectivamente. El contraste de calidad identifica las fuentes y los límites de cada resultado.
+Los experimentos de calidad aportan evidencia acotada. La carga de 60 segundos, la recuperación ante fallos, los vectores adversariales y la mutación de dependencias no acreditan íntegramente todas las condiciones de QA-01 a QA-04. La matriz de calidad conserva los umbrales, los resultados y las condiciones sin medición suficiente.
 
-Los Sprints 3 y 4 confirmaron que revisar seguridad y contratos durante el desarrollo es más barato que corregir al final: las brechas BOLA/IDOR y los desajustes entre frontend y backend se detectaron y cerraron con pruebas.
-
-Quedan pendientes el despliegue real en Azure, la integración GitFlow en GitHub (PR de feature/tf1-jgs hacia develop, release/v2.0.0, main y etiqueta v2.0.0) y las evidencias humanas (entrevistas adicionales, tablero externo y videos).
+El producto opera con ofertas DEMO, pagos sandbox y adaptadores de demostración. La consulta registral simulada no acredita legitimidad real de un inmueble y el indicador de tasas EN VIVO del entorno local no demuestra conexión con una entidad financiera. La plantilla Azure define infraestructura, pero no hay evidencia de operación pública. Las dos entrevistas disponibles orientan el diseño sin validar las hipótesis de adopción o los resultados de negocio.
 
 ## Contraste de los resultados con el enfoque Lean UX
 
@@ -4167,7 +4165,7 @@ El TF1 demuestra que el producto implementa las capacidades que cada enunciado e
 | Problem Statement 1 — Comprador: opacidad de la cuota, la TCEA, la gracia y las cuotas extraordinarias | Simulador con TEA o TNA capitalizable, gracia total y parcial, cuota balón, seguros, cronograma completo con saldo final 0.00 y TCEA, VAN y TIR; comparador de escenarios e historial (US11, US19, US20). Verificado con pruebas unitarias, Cucumber y E2E. | Atendido en el producto; falta medir la comprensión con compradores reales. |
 | Problem Statement 2 — Inmobiliaria: cotización lenta y dependiente de varios agentes | Catálogo con verificación registral, ofertas con versiones inmutables (SHA-256), exportación PDF/XLSX y mensajería privada (US07–US10, US16–US18, US21, US22). | Atendido en el producto; no se cronometró el proceso en una sala de ventas. |
 | Business Assumptions (1,500 simulaciones al mes, 10 alianzas, modelo SaaS B2B) | No evaluables sin despliegue público ni piloto comercial. | Pendiente (fase 1 del Roadmap). |
-| User Assumptions: interfaz sin tecnicismos y cálculo en menos de un segundo | QA-01: P95 de 155.88 ms frente a un umbral de 350 ms en laboratorio local; interfaz con indicadores destacados (cuota, TCEA, VAN y TIR) y gráfico de capital e intereses. | Verificado técnicamente; la percepción de claridad no se midió con usuarios. |
+| User Assumptions: interfaz sin tecnicismos y cálculo en menos de un segundo | QA-01: P95 de 155.88 ms frente a un umbral de 350 ms en laboratorio local; interfaz con indicadores destacados (cuota, TCEA, VAN y TIR) y gráfico de capital e intereses. | Rendimiento medido en la corrida local; la percepción de claridad no se midió con usuarios. |
 | H1: conversión mayor al 25 % entre simulación completa y solicitud de expediente | El flujo simulación → oferta → contacto existe de extremo a extremo; no hay analítica de embudo ni usuarios reales. | No medido. |
 | H2: emitir una propuesta en menos de 5 minutos (antes, 45 minutos) | La emisión y el versionado de una cotización se completan en un solo flujo de la aplicación (prueba E2E de US21 y US22). | No medido con asesores; requiere una prueba cronometrada. |
 | H3: 70 % de usuarios recurrentes usa el comparador antes de decidir | Comparador de 2 a 3 escenarios con prepago y criterio ganador por métrica (US20). | No medido. |
@@ -4176,25 +4174,29 @@ Con solo dos entrevistas registradas en el capítulo II, la evidencia de usuario
 
 # Recomendaciones
 
-Ejecutar deploy-azure.ps1 con la suscripción académica y registrar las URLs públicas y las capturas en 5.4.2.
+El cierre de la entrega y la evolución del producto tienen condiciones distintas. Las siguientes actividades completan evidencia o criterios ya comprometidos; no se trasladan al roadmap para presentarlas como mejoras opcionales.
 
-Integrar feature/tf1-jgs en develop, cerrar release/v2.0.0 hacia main con la etiqueta v2.0.0 y trabajar en adelante con PRs individuales y revisiones cruzadas, de modo que la autoría refleje la participación real de cada integrante.
+| Actividad de cierre | Evidencia o resultado requerido | Seguimiento |
+| --- | --- | --- |
+| Criterio de US20 | Diagnóstico del indicador no calculable y prueba de aceptación específica. | GAP-US20 del Kanban. |
+| Escenarios de calidad | Duración y recursos de QA-01, caída sostenida de QA-02, auditoría por rechazo de QA-03 y medición representativa de QA-04. | GAP-QA01 a GAP-QA04. |
+| Publicación cloud | Despliegue ejecutado, URLs públicas, salud, versión y registros del entorno. | EXT-CLOUD. |
+| Investigación y artefactos | Cuatro sesiones restantes, fichas completas y evidencia de las herramientas requeridas. | EXT-INT y EXT-UX. |
+| Evidencias audiovisuales | Sprint Reviews y About-the-Team publicados con resumen y tiempos reales. | EXT-VIDEO. |
+| Participación y aceptación | Performance Reports respaldados y decisiones de aceptación por historia. | EXT-PERF y EXT-ACCEPT. |
+| Gestión externa y liberación | Tablero externo si lo exige la entrega; revisión e integración del código TF1 y release cuando corresponda. | EXT-BOARD y registro SCM. |
 
-Aumentar la cobertura de ramas de api-gateway y quotation-deal-service, actualmente entre 64 % y 67 %.
-
-Repetir QA-01 y QA-02 en el entorno cloud y ajustar los umbrales del circuit breaker con datos reales.
-
-Completar las entrevistas COM-02/03 e INM-02/03 para contrastar las hipótesis Lean UX con más usuarios.
+El [Kanban](Resources/revision-tf1/KANBAN.md) mantiene el estado de esas actividades. Los cambios documentales no ejecutan un despliegue, no sustituyen entrevistas y no crean decisiones humanas de aceptación.
 
 ## Roadmap del producto
 
-Los siguientes pasos se ordenan por dependencia: primero se publica y se mide; después se amplía el modelo; al final se conectan servicios productivos.
+Las siguientes capacidades amplían el MVP y no sustituyen las actividades de cierre anteriores.
 
-| **Fase** | **Alcance** | **Criterio de salida** |
+| Fase | Evolución prevista | Evidencia de resultado esperada |
 | --- | --- | --- |
-| Fase 1 — Despliegue y piloto | Despliegue en Azure (Container Apps, PostgreSQL Flexible Server, Static Web Apps), CI/CD desde GitHub, analítica del embudo simulación → contacto, entrevistas COM-02/03 e INM-02/03, piloto con una o dos inmobiliarias y corrida de 15 minutos de QA-01. | URLs públicas estables; H1, H2 y H3 medidas con datos del piloto. |
-| Fase 2 — Multi-inmobiliaria y móvil | Tenants, TenantMemberships y Projects (ADR-006), RuleSets versionados y prueba automatizada del indicador no calculable de US20 (ADR-002), cola asíncrona de exportaciones (ADR-003) y aplicación Android con los flujos de simulación, comparador, ofertas y mensajería. | Aislamiento entre inmobiliarias verificado con QA-03; app Android publicada en prueba interna. |
-| Fase 3 — Integraciones productivas | Pasarelas de pago en producción (Culqi, Izipay), tasas de referencia desde fuentes oficiales o APIs bancarias en lugar del simulador, consulta registral real y auditoría de cumplimiento de la Ley 29733 y su reglamento. | Contratos y credenciales productivas; revisión de seguridad y de protección de datos aprobada. |
+| Piloto y medición de uso | Analítica del embudo, comparación recurrente y tareas de cotización con usuarios reales, una vez disponible el entorno. | Medición de H1, H2 y H3 con muestra, período y limitaciones explícitos. |
+| Extensión del modelo | Aislamiento multi-inmobiliaria, Projects, RuleSets y procesamiento asíncrono de exportaciones; evolución del cliente móvil. | Contratos y pruebas propios de cada capacidad, conservación histórica y controles de aislamiento. |
+| Integraciones productivas | Contratos y credenciales para bancos, pasarelas y consulta registral, junto con revisión de privacidad y operación. | Conexiones reales y evidencia de las condiciones autorizadas; retiro del modo DEMO solo donde corresponda. |
 
 # Video About-the-Team
 
