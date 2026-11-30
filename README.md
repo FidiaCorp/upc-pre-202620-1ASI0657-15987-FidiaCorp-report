@@ -16,7 +16,7 @@
 
 ## Trabajo Final
 
-**Nombre del producto: CrediCasa** 
+**Nombre del producto: CrediCasa**
 
 **Integrantes:**
 
@@ -171,29 +171,14 @@ El equipo organizó y distribuyó de forma colaborativa la investigación, el di
 
 # Student Outcome
 
-<table>
-	<thead>
-		<tr>
-			<th>Criterio</th>
-			<th>Acción realizada</th>
-			<th>Conclusión</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td>Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.</td>
-			<td><strong>Jonseck Choque, Oliver:</strong><br> <b>AV1:</b> Realicé los primeros bocetos e ideas de la startup, junto a ello desarrollé la documentación acerca de los diferentes requerimientos necesarios y las necesidades del cliente.<br><br><b>TB1:</b> Actualicé de forma autónoma mis conocimientos en el desarrollo de APIs RESTful bajo Spring Boot 3.3 y la especificación OpenAPI 3.0 mediante SpringDoc (<code>springdoc-openapi-starter-webmvc-ui 2.6.0</code>). Diseñé e implementé la capa de interfaces REST con DTOs inmutables para peticiones y respuestas (<code>SimulationRequestDto</code>, <code>SimulationResponseDto</code>, <code>InstallmentDto</code>, <code>BankRateResponseDto</code>), incorporando validaciones de entrada basadas en Jakarta Validation (<code>@NotNull</code>, <code>@DecimalMin</code>, <code>@Min</code>, <code>@Max</code>). Asimismo, aseguré la publicación interactiva de los contratos en Swagger UI (<code>/swagger-ui.html</code>) y verifiqué la integración de respuestas JSON con códigos de estado HTTP semánticos (201 Created, 200 OK, 400 Bad Request, 401 Unauthorized, 403 Forbidden).<br><br><br><b>TB3 (Avance 3):</b> Actualicé de forma autónoma mis conocimientos en el desarrollo de SPAs modernas y reactivas con Vue 3.5, Vite 8 y Tailwind CSS 4.3, adoptando el gestor de paquetes pnpm para garantizar reproducibilidad en las dependencias. Diseñé e implementé la vista de catálogo inmobiliario (<code>PropertiesView.vue</code>), integrando formularios de registro con validaciones dinámicas, filtros combinados multicriterio mediante operadores lógicos AND, modales de confirmación para borrado lógico de propiedades y el centro de notificaciones con sondeo reactivo cada 5 segundos.<br><br><b>TB4 (Avance 4):</b> Actualicé de forma autónoma mis conocimientos en la integración de modelos SaaS de monetización y gestión reactiva de suscripciones recurrentes en el frontend con Vue 3.5 y Pinia. Diseñé e implementé el componente <code>SubscriptionStatusCard.vue</code> y el cliente de suscripciones (<code>src/subscriptions/api.js</code>), conectando la consulta del plan activo y la verificación inmediata de comprobantes bancarios contra los nuevos endpoints del backend. Asimismo, investigué directivas de diseño UI/UX para estados de cuenta, asegurando retroalimentación visual clara para planes Free, Basic, Premium y Pro.<strong><br>Godoy Santillan, Jesus Andres:</strong><br> <b>AV1:</b> Investigué y apliqué de manera autónoma metodologías avanzadas de diseño centrado en el usuario (UCD) y análisis de requerimientos para optimizar la experiencia en la plataforma CrediCasa. Conduje las entrevistas a profundidad correspondientes al segmento 1, lo que me permitió extraer insights reales del mercado para estructurar el Mapa de Empatía y definir los User Personas. A partir de estos hallazgos, elaboré el User Task Matrix, el Scenario Mapping y el User Journey Mapping, traduciendo las necesidades de los clientes en mejoras estratégicas y funcionales directas para los flujos de interacción del usuario con los servicios del sistema.<br><br><b>TB1:</b> Profundicé de manera autónoma en el desacoplamiento de persistencia mediante el patrón Repository y Spring Data JPA bajo Arquitectura Hexagonal. Implementé el puerto de salida <code>QuotationRepositoryPort</code> y su adaptador de infraestructura <code>QuotationRepositoryAdapter</code>, orquestando la persistencia transaccional (<code>@Transactional</code>) de cotizaciones y cronogramas de cuotas en PostgreSQL y H2 mediante <code>QuotationJpaRepository</code>. Desarrollé mapeadores canónicos bidireccionales entre las entidades relacionales (<code>QuotationJpaEntity</code>, <code>InstallmentJpaEntity</code>) y los agregados inmutables de dominio (<code>Quotation</code>, <code>Installment</code>), garantizando integridad referencial y optimizando las consultas con join fetch (<code>findByIdWithInstallments</code>) para evitar problemas de N+1 queries.<br><br><br><b>TB3 (Avance 3):</b> Profundicé de forma autónoma en el versionado y evolución inmutable de esquemas de bases de datos relacionales mediante Flyway Migrations (<code>flyway-core 10.10</code>) integrado con PostgreSQL 16 y Spring Boot 3.3.4. Diseñé los scripts de migración DDL V1 a V7 asegurando integridad referencial, índices únicos compuestos, constraints de auditoría y borrado lógico en tablas críticas (<code>properties</code>, <code>credit_offers</code>, <code>offer_notifications</code>, <code>token_revocations</code>), configurando el pipeline con <code>hibernate.ddl-auto=validate</code> y validando la migración en suites aisladas con <code>PostgresMigrationIT</code>.<br><br><b>TB4 (Avance 4):</b> Profundicé de forma autónoma en la integración de servicios de interoperabilidad registral inmobiliaria con la Superintendencia Nacional de los Registros Públicos (SUNARP) bajo Arquitectura Hexagonal. Implementé el puerto <code>SunarpRegistryVerificationPort</code> y su adaptador <code>SunarpRegistryAdapter</code>, junto con el servicio de dominio <code>PropertyLegitimacyService</code>. Diseñé la estructura de persistencia en Flyway V8 y V9 para respaldar partidas electrónicas, zonas registrales y hashes SHA-256 de certificados registrales, garantizando que el catálogo de inmuebles distinga bienes formalmente saneados (<code>VERIFIED_GENUINE</code>) frente a anomalías registrales.<strong><br>Pumahualcca Garcia, Diego Rodrigo:</strong><br> <b>AV1:</b> Investigué y actualicé de manera autónoma mis conocimientos en patrones de arquitectura orientados a microservicios y despliegue en la nube (Cloud Computing), evaluando su aplicabilidad específica para el entorno SaaS de CrediCasa. Además, me documenté sobre la integración segura de APIs financieras, lo cual fue clave para estructurar la comunicación entre el simulador de cuotas y el motor de cálculo, garantizando la correcta aplicación del método francés y los lineamientos de la SBS.<br><br><b>TB1:</b> Investigué y apliqué los nuevos estándares de seguridad de Spring Security 6 y el manejo de tokens criptográficos con JJWT (<code>jjwt 0.12.6</code>). Diseñé la arquitectura de seguridad sin estado (<code>SessionCreationPolicy.STATELESS</code>) materializada en <code>SecurityConfig</code>, <code>JwtTokenProvider</code> y <code>JwtAuthFilter</code>, implementando control de acceso basado en roles (RBAC) para proteger los endpoints de simulación y cotización bancaria (<code>ROLE_CLIENT</code>, <code>ROLE_REALTOR</code>) frente a vulnerabilidades como IDOR/BOLA (QA-03). Desarrollé pruebas automatizadas de seguridad para validar el rechazo de tokens expirados, firmas manipuladas y credenciales inválidas, satisfaciendo estrictamente el Driver 1 de Seguridad (ASR-SEC).<br><br><br><b>TB3 (Avance 3):</b> Investigué y apliqué estándares criptográficos avanzados para la protección de la identidad y la privacidad en aplicaciones FinTech. Diseñé la arquitectura de seguridad multifactor TOTP conforme al estándar RFC 6238, implementando el cifrado simétrico AES-256 en modo GCM con vector de inicialización aleatorio para el almacenamiento seguro de secretos TOTP en reposo (<code>AesGcmSecretProtectionAdapter</code>). Asimismo, diseñé el mecanismo de revocación persistente de tokens JWT al cerrar sesión (<code>TokenRevocationService</code>), mitigando ataques de reutilización de credenciales y satisfaciendo el driver de seguridad ASR-SEC.<br><br><b>TB4 (Avance 4):</b> Investigué y apliqué estándares avanzados de gobernanza de privacidad y controles de seguridad en mensajería privada entre usuarios. Diseñé la arquitectura y el modelo relacional para el bloqueo unidireccional y bidireccional de contactos (<code>UserBlock</code>, <code>MessagingControlService</code>), implementando restricciones semánticas HTTP 409 Conflict ante intentos de comunicación no consentida. Asimismo, diseñé e implementé el componente <code>MessagingCenter.vue</code> en el frontend, incorporando mecanismos de exportación segura de transcripciones cronológicas en formatos texto plano (<code>.txt</code>) y JSON estructurado.<strong><br>Ramos Hinostroza, Diego Antonio:</strong><br> <b>AV1:</b> Investigué y actualicé de manera autónoma conceptos avanzados de arquitectura empresarial y descomposición por microservicios basados en Domain-Driven Design (DDD). Asimismo, asimilé la normativa técnica y financiera de la SBS relativa a la transparencia en créditos hipotecarios, lo que me permitió traducir reglas de negocio complejas (método francés, conversión de regímenes de capitalización, VAN, TIR y TCEA) en especificaciones directas para el modelado del motor de cálculo y el diseño preliminar de los bounded contexts de la plataforma CrediCasa.<br><br><b>TB1:</b> Asimilé y apliqué la matemática financiera estricta y los lineamientos de la SBS (Resolución SBS N.° 3274-2017 y N.° 00890-2025) en el motor determinista <code>FrenchAmortizationEngine</code> y <code>FinancialMetricsCalculator</code>. Implementé el cálculo de cronogramas franceses bajo convención 30/360 utilizando aritmética de precisión arbitraria (<code>BigDecimal</code> con escala 6 para tasas y redondeo bancario <code>HALF_EVEN</code> a 2 decimales), resolviendo la capitalización en gracia total, mantenimiento en gracia parcial, absorción de cuotas balón y la liquidación del saldo insoluto a 0.00 exacto en la cuota final (AC-02). Implementé el solver numérico de bisección para TIR mensual y TCEA, construyendo la suite completa de pruebas unitarias en JUnit 5 para satisfacer el Driver 2 de Rendimiento y Precisión (ASR-PERF).<br><br><br><b>TB3 (Avance 3):</b> Asimilé las directivas de interoperabilidad y gobierno de APIs REST para arquitecturas empresariales, formalizando la especificación OpenAPI 3.0 para los 24 endpoints del backend de CrediCasa mediante <code>ApiContractDocumentation</code>. Estandaricé la serialización determinista de importes y tasas financieras evitando representaciones en coma flotante o notación científica (<code>PlainDecimalSerializer</code>), e implementé la orquestación transaccional e idempotente para la generación y persistencia de cronogramas de pago derivados de ofertas bancarias DEMO (<code>OfferScheduleService</code>).<br><br><b>TB4 (Avance 4):</b> Asimilé y apliqué la normativa prudencial de la SBS sobre capacidad de endeudamiento y límite de carga financiera (ratio cuota/ingreso no mayor al 35% de los ingresos netos del solicitante), diseñando el motor determinista de recomendación hipotecaria <code>AiPropertyRecommendationEngine</code> y su servicio <code>AiPropertyRecommendationService</code>. Adicionalmente, investigué la especificación OpenXML de hojas de cálculo electrónicas (ISO/IEC 29500), diseñando el motor de exportación <code>ExcelScheduleExportEngine</code> para generar archivos <code>.xlsx</code> nativos sin dependencias externas pesadas, asegurando la descarga binaria segura de cronogramas en microservicios.<strong><br>Rubio Ortiz, Luis Sebastián:</strong><br> <b>AV1:</b> Investigué los mecanismos de interoperabilidad entre plataformas FinTech/PropTech y entidades financieras bancarias reguladas en el Perú, analizando los modelos de integración mediante APIs y la estructura normativa de tasas activas y seguro de desgravamen de la SBS, estableciendo las bases conceptuales para la comparación multiproducto en CrediCasa.<br><br><b>TB1:</b> Me capacité en la implementación práctica del patrón Ports & Adapters (Clean Architecture) y en la automatización de pruebas de arquitectura con ArchUnit 1.3.0. Desarrollé el puerto <code>BankingIntegrationPort</code> y los adaptadores concretos (<code>BankingIntegrationCompositeAdapter</code>, <code>BcpBankingAdapter</code>, <code>InterbankBankingAdapter</code>, <code>SbsAdapter</code>), garantizando que los contratos externos propietarios sean traducidos al modelo canónico de CrediCasa (<code>BankRateBenchmark</code>) sin contaminar el núcleo de dominio. Adicionalmente, construí la suite <code>HexagonalArchitectureTest</code> con ArchUnit para verificar en tiempo de compilación que el dominio permanezca completamente aislado de frameworks y dependencias de infraestructura, satisfaciendo el Driver 3 de Modificabilidad e Interoperabilidad (ASR-MOD).<br><br><b>TB3 (Avance 3):</b> Me capacité en metodologías avanzadas de aseguramiento de calidad automatizada con enfoque BDD y pruebas end-to-end (E2E) en entornos web. Diseñé la especificación formal de características en Gherkin (<code>sprint2.feature</code>) para Cucumber JVM, implementé la suite de 36 pruebas unitarias frontend con Node.js, y construí la batería completa de pruebas de aceptación de navegador con Playwright (<code>acceptance.spec.js</code>), validando de forma automatizada 6 flujos de usuario críticos (login, 2FA TOTP, catálogo con filtros, borrado autorizado, notificaciones por sondeo y cronogramas con saldo final 0.00).<br><br><b>TB4 (Avance 4):</b> Me capacité en técnicas avanzadas de automatización de pruebas BDD con Cucumber JVM y pruebas end-to-end de navegador con Playwright para flujos transaccionales y de exportación de archivos binarios. Diseñé la especificación formal de características <code>sprint3.feature</code> con 12 escenarios en Gherkin cubriendo suscripciones, validación SUNARP, descarga XLSX, asesor IA y mensajería segura, e implementé la suite de pruebas de aceptación de navegador <code>sprint3-acceptance.spec.js</code>, elevando la cobertura a 42 pruebas unitarias y 12 escenarios BDD automatizados en verde.</td>
-			<td><b>AV1:</b> El equipo identificó los fundamentos conceptuales de la plataforma y tradujo la problemática del mercado inmobiliario y crediticio en especificaciones funcionales y de arquitectura preliminar.<br><br><b>TB1:</b> El equipo consolidó una asimilación técnica profunda y autónoma de las tecnologías estándar de la industria, transitando exitosamente desde los modelos abstractos del Capítulo IV hacia una implementación backend funcional y rigurosamente validada en Spring Boot 3.3.4 con Java 21. Se dominó la configuración moderna de Spring Security 6 basada en cadenas funcionales de filtros y autenticación sin estado con tokens JWT (JJWT), protegiendo los recursos críticos del sistema bajo control de acceso RBAC para satisfacer el driver de seguridad (ASR-SEC). Asimismo, se logró traducir la rigurosa normativa de la SBS (Resolución SBS N.° 3274-2017 y modificatorias) en algoritmos matemáticos deterministas ejecutados con <code>BigDecimal</code>, resolviendo el cronograma de amortización francés con saldo final exacto de 0.00 (criterio AC-02), períodos de gracia, cuota balón, TIR mensual por bisección y TCEA bajo el driver de rendimiento y precisión numérica (ASR-PERF). Finalmente, el equipo incorporó ArchUnit 1.3.0 para auditar y salvaguardar automáticamente la pureza de la Arquitectura Hexagonal en el pipeline de testing, demostrando capacidad integral para seleccionar, adoptar y validar tecnologías avanzadas frente a problemas de ingeniería complejos sin dependencias de frameworks en el núcleo de dominio (ASR-MOD).<br><br><b>TB3 (Avance 3):</b> El equipo demostró una sólida capacidad de autoaprendizaje y actualización técnica continua al transitar de un prototipo básico hacia una solución empresarial desacoplada y robusta. Se adoptaron exitosamente herramientas de vanguardia como Flyway 10 para versionamiento inmutable de esquemas de datos, algoritmos criptográficos AES-256-GCM y TOTP RFC 6238 para seguridad de acceso, la especificación OpenAPI 3.0 con contratos enriquecidos, y marcos de automatización BDD (Cucumber) y E2E (Playwright) ejecutados de forma determinista contra APIs reales.<br><br><b>TB4 (Avance 4):</b> El equipo consolidó una asimilación técnica integral y multidisciplinaria al materializar el incremento del Sprint 3, expandiendo la plataforma hacia capacidades avanzadas de monetización SaaS, verificación de autenticidad registral con SUNARP, recomendación hipotecaria con IA alineada a la normativa del 35% DTI de la SBS, y exportación de cronogramas a formatos abiertos de hoja de cálculo OpenXML (.xlsx). La sincronización entre el backend en Spring Boot 3.3.4 y el frontend en Vue 3.5 con Vite 8 demostró la madurez técnica alcanzada, sustentada por una cobertura de pruebas automatizadas del 100% en suites BDD (12/12) y frontend unitario (42/42), sin desviaciones arquitectónicas.</td>
-		</tr>
-		<tr>
-			<td>Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.</td>
-			<td><strong>Jonseck Choque, Oliver:</strong><br> <b>AV1:</b> Descubrí la importancia de entender al cliente y sus necesidades al momento de realizar pagos de suma importancia.<br><br><b>TB1:</b> Comprendí que el diseño de contratos de software no es una actividad estática, sino que exige aprendizaje permanente para adaptarse a la evolución de las especificaciones de API y las expectativas de los clientes. Al diseñar los DTOs y la documentación Swagger/OpenAPI 3.0, reconocí que los desarrolladores debemos capacitarnos continuamente en estándares de diseño de interfaces abiertas y buenas prácticas de validación de esquemas (Jakarta Validation), asegurando que el backend pueda interoperar de manera transparente y desacoplada con clientes web, móviles o servicios de terceros sin introducir deuda técnica.<br><br><b>TB3 (Avance 3):</b> Reconocí que el desarrollo frontend en el sector financiero exige un aprendizaje continuo no solo de frameworks visuales, sino de patrones de comunicación asíncrona y sincronización de estado. La implementación del centro de notificaciones mediante polling adaptativo y el manejo seguro de tokens en <code>sessionStorage</code> me demostró la importancia de actualizarse permanentemente en directivas de experiencia de usuario (UX) y seguridad del lado del cliente.<br><br><b>TB4 (Avance 4):</b> Reconocí que la evolución de modelos SaaS y monetización en plataformas tecnológicas exige una capacitación continua en estándares de integración de pagos y validación transaccional. Implementar la validación reactiva de comprobantes bancarios y el manejo de suscripciones me demostró que un ingeniero de software debe anticipar requerimientos cambiantes de negocio y diseñar interfaces desacopladas y tolerantes a fallos.<br><strong><br>Godoy Santillan, Jesus Andres:</strong><br> <b>AV1:</b> Reconocí que la evolución constante de las expectativas y comportamientos del usuario en el ecosistema financiero y proptech exige una mentalidad de aprendizaje permanente. Al enfrentarme al reto de traducir los hallazgos de las entrevistas en artefactos de diseño centrado en el usuario (Mapa de Empatía, User Journey Mapping y Scenario Mapping), comprendí que mi desempeño profesional requiere una actualización continua en nuevas metodologías de investigación (User Research) y psicología del consumidor. Asimilé que, para garantizar el éxito y la adopción de nuestras soluciones de software, debo investigar y adoptar proactivamente nuevos estándares de usabilidad y accesibilidad que me permitan anticiparme a las demandas dinámicas del mercado.<br><br><b>TB1:</b> Reconocí la trascendencia del aprendizaje continuo al enfrentar el reto de desacoplar la lógica de dominio de los mecanismos de almacenamiento relacional. Al implementar el patrón Repository y el mapeo canónico entre agregados DDD y entidades JPA en Spring Boot 3, comprendí que los marcos de trabajo y ORMs evolucionan rápidamente, exigiendo que un ingeniero de software domine tanto los conceptos teóricos de modelado de datos como los patrones arquitectónicos que aíslan el código de negocio frente a cambios en la infraestructura o en los motores de base de datos.<br><br><b>TB3 (Avance 3):</b> Comprendí que la gestión de persistencia en microservicios y aplicaciones empresariales requiere una capacitación continua más allá de las consultas SQL tradicionales. Integrar migraciones versionadas inmutables con Flyway me enseñó que la trazabilidad de los datos y la reproducibilidad de despliegues entre ambientes de desarrollo, testing y producción son habilidades que un arquitecto de software debe perfeccionar constantemente.<br><br><b>TB4 (Avance 4):</b> Comprendí que la ingeniería de software moderna en el sector PropTech no opera en un vacío técnico, sino que debe integrarse estrechamente con entidades públicas y registros jurídicos. Aprender los mecanismos de consulta registral de SUNARP y diseñar adaptadores resilientes reafirmó mi convicción de que el aprendizaje continuo en normativas legales e interoperabilidad gubernamental es esencial para liderar proyectos tecnológicos viables y confiables.<br><strong><br>Pumahualcca Garcia, Diego Rodrigo:</strong><br> <b>AV1:</b> Comprendí que el desarrollo de soluciones dentro del ecosistema financiero y proptech exige una actualización tecnológica y regulatoria constante. Al enfrentarme a los cálculos de TCEA, VAN y TIR, reconocí que como ingeniero de software debo integrar proactivamente nuevas herramientas de la industria, arquitecturas escalables y estándares de seguridad para asegurar que la plataforma pueda adaptarse rápidamente a futuros cambios en el mercado inmobiliario y las normativas peruanas.<br><br><b>TB1:</b> Asimilé que la seguridad en aplicaciones web y de microservicios es un área altamente dinámica donde las amenazas, vectores de ataque (como BOLA/IDOR) y directrices de protección de datos cambian vertiginosamente. La transición de versiones anteriores de Spring Security hacia Spring Security 6 demandó una autoformación constante para comprender el nuevo paradigma funcional sin adaptadores heredados (<code>SecurityFilterChain</code> declarativo), reforzando mi convicción de que el aprendizaje continuo y la adopción de principios de Security by Design y OWASP son indispensables para mantener soluciones confiables y resilientes en el sector FinTech.<br><br><b>TB3 (Avance 3):</b> Reconocí la trascendencia del aprendizaje continuo frente a las vulnerabilidades emergentes en aplicaciones distribuidas. Implementar TOTP y la revocación de tokens JWT en bases de datos me evidenció que los vectores de ataque evolucionan continuamente, exigiendo que los ingenieros nos capacitemos permanentemente en normativas de ciberseguridad, criptografía aplicada y estándares de autenticación abierta.<br><br><b>TB4 (Avance 4):</b> Asimilé que la privacidad y los controles de interacción social son aspectos críticos en plataformas colaborativas. Enfrentar el diseño de mecanismos de bloqueo de usuarios y exportación de transcripciones auditables me enseñó que la ciberseguridad y la protección de datos personales (Directiva de Protección de Datos Personales en el Perú) exigen un estudio constante de directivas éticas y técnicas de desarrollo seguro.<br><strong><br>Ramos Hinostroza, Diego Antonio:</strong><br> <b>AV1:</b> Reconocí la importancia de la autoformación continua al enfrentar la brecha entre los requerimientos funcionales del dominio inmobiliario-financiero y la definición de requerimientos de calidad arquitectónicos (ASRs). Comprendí que el rol de arquitecto de software exige investigar activamente estándares emergentes de la industria, metodologías de diseño como Attribute-Driven Design (ADD) y patrones cloud nativos para garantizar soluciones escalables, auditables y con alta mantenibilidad frente a entornos regulatorios dinámicos.<br><br><b>TB1:</b> Experimenté de primera mano el valor del autoaprendizaje permanente al tener que dominar el rigor de las matemáticas financieras aplicadas al desarrollo de software empresarial. Pasar de fórmulas teóricas a un motor computacional determinista que previene errores de precisión flotante y garantiza el balance a cero absoluto me demostró que el ingeniero de software debe adquirir competencias multidisciplinarias continuas (matemáticas financieras, finanzas cuantitativas y algoritmos numéricos) para construir sistemas que satisfagan rigurosos requerimientos regulatorios y de calidad sin margen de error.<br><br><b>TB3 (Avance 3):</b> Asimilé que el diseño de contratos de software abiertos (OpenAPI/Swagger) y la consistencia matemática son fundamentales para evitar la fricción entre equipos backend y frontend. Comprender la necesidad de serializar importes monetarios mediante <code>BigDecimal</code> exacto me confirmó que un profesional del software debe cultivar una mentalidad de rigor analítico y estudio continuo en normas contables y financieras.<br><br><b>TB4 (Avance 4):</b> Experimenté cómo la inteligencia artificial aplicada a finanzas requiere una sólida comprensión de las regulaciones bancarias y un estricto rigor numérico determinista. Implementar la heurística de matching financiero bajo la normativa de la SBS y generar estructuras OpenXML nativas me confirmó que un profesional del software debe formarse permanentemente tanto en algoritmos matemáticos como en estándares abiertos de interoperabilidad documental para resolver problemas reales del mercado financiero.<br><strong><br>Rubio Ortiz, Luis Sebastián:</strong><br> <b>AV1:</b> Reconocí que el análisis de la competencia y el entorno normativo en el sector financiero requiere una constante labor de investigación y vigilancia tecnológica, dado que las entidades bancarias y reguladores actualizan continuamente sus productos y plataformas digitales.<br><br><b>TB1:</b> Comprendí que la sostenibilidad de una arquitectura de software a largo plazo depende de la capacidad del equipo de formarse permanentemente en principios de diseño limpio y gobernanza del código fuente. La adopción de ArchUnit como herramienta de arquitectura como código me enseñó que el aseguramiento de calidad debe ser automatizado y continuo; mantener la disciplina arquitectónica exige actualizarse en técnicas modernas de testing para que las reglas de diseño evolucionen armónicamente con el sistema y prevengan la erosión arquitectónica a medida que se incorporan nuevas integraciones bancarias.<br><br><b>TB3 (Avance 3):</b> Reconocí que el aseguramiento de la calidad del software no puede basarse en pruebas manuales, sino en una cultura de automatización permanente. Dominar Cucumber para pruebas BDD y Playwright para pruebas de aceptación en navegador me enseñó que la ingeniería de calidad evoluciona vertiginosamente, obligándome a investigar constantemente nuevas herramientas de pruebas para garantizar software mantenible y confiable.<br><br><b>TB4 (Avance 4):</b> Reconocí que el aseguramiento continuo de la calidad es un proceso dinámico que evoluciona con cada incremento de software. Implementar escenarios en Gherkin y validar flujos interactivos complejos con Playwright me demostró que un ingeniero debe capacitarse permanentemente en patrones de automatización y observabilidad para garantizar la estabilidad de arquitecturas distribuidas frente a ciclos ágiles de entrega continua.</td>
-			<td><b>AV1:</b> El equipo reconoció que el desarrollo de software requiere un proceso de aprendizaje continuo y adaptación a las necesidades cambiantes de los usuarios y del negocio inmobiliario.<br><br><b>TB1:</b> El equipo concluyó que el aprendizaje continuo es un imperativo profesional esencial en la ingeniería de software, especialmente al desarrollar aplicaciones en sectores de alta exigencia analítica como FinTech y PropTech. La experiencia de construir el backend de CrediCasa evidenció que el éxito de un proyecto no radica únicamente en dominar una tecnología particular, sino en cultivar la capacidad adaptativa para asimilar nuevos marcos de trabajo (Spring Boot 3, Spring Security 6), metodologías de diseño (Domain-Driven Design, Arquitectura Hexagonal) y herramientas de aseguramiento de calidad automatizada (JUnit 5, ArchUnit, Swagger OpenAPI). El aprendizaje permanente permitió al equipo transformar desafíos técnicos —como la prevención de aberraciones de redondeo mediante aritmética determinista, el desacoplamiento de dependencias externas a través de Ports & Adapters y la automatización de la gobernanza arquitectónica— en ventajas competitivas y código de alta mantenibilidad. Mantener esta actitud proactiva de capacitación constante asegura que el equipo esté preparado para afrontar la evolución continua de estándares cloud nativos, requisitos regulatorios de la SBS y demandas dinámicas del mercado crediticio.<br><br><b>TB3 (Avance 3):</b> El equipo reafirmó que el aprendizaje permanente es el pilar para el éxito en el desarrollo de software crítico en FinTech y PropTech. La experiencia acumulada al implementar el incremento del Sprint 2 evidenció que la integración fluida entre capas, la seguridad criptográfica multicapa, el versionamiento estricto de base de datos y la cobertura de pruebas multinivel (unitarias, BDD y E2E) demandan una actitud de superación constante y adaptabilidad a las mejores prácticas de la industria de software moderna.<br><br><b>TB4 (Avance 4):</b> El equipo reafirmó que el aprendizaje permanente y la actitud de investigación autónoma son determinantes para el éxito en proyectos de arquitectura de software empresarial. Al abordar dominios complejos como la verificación registral en SUNARP, la generación binaria de hojas de cálculo OpenXML, la IA aplicada bajo regulaciones de solvencia SBS y el gobierno de privacidad en mensajería, el equipo constató que la excelencia técnica surge de la capacidad de investigar, adaptar y validar proactivamente soluciones de ingeniería de alto impacto frente a problemas reales del ecosistema FinTech/PropTech.</td>
-		</tr>
-	</tbody>
-</table>
+ABET – EAC - Student Outcome 7: Aprendizaje Continuo y Autónomo
 
-<div style="page-break-after: always;"></div>
+Criterio: La capacidad de adquirir y aplicar nuevos conocimientos según sea necesario, utilizando estrategias de aprendizaje apropiadas.
+
+| **Criterio específico** | **Acciones Realizadas** | **Conclusiones** |
+| --- | --- | --- |
+| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Jonseck Choque, Oliver:<br>TB1:** Realicé los primeros bocetos e ideas de la startup; junto a ello, desarrollé la documentación acerca de los diferentes requerimientos necesarios y las necesidades del cliente.<br>**TB2:** Investigué patrones de diseño de interfaces FinTech y flujos de interacción multiplataforma para elaborar los prototipos de CrediCasa en Figma (web y móvil Android) y los User Flow Diagrams, alineando las pantallas con el modelo de contexto y las rutas propuestas del API Gateway.<br>**TP1:** Actualicé mis conocimientos en Vue 3.5, Vue Router, Vite 8 y Tailwind CSS 4 para estructurar la base del repositorio FidiaCorp-FrontEnd (layout, enrutamiento y vista inicial) y contrastar los contratos JSON expuestos en Swagger UI para la futura integración.<br>**TB3:** Profundicé en el consumo de APIs REST autenticadas con Bearer JWT y manejo de estados en el navegador para implementar las vistas funcionales del Sprint 2 (registro, perfil, configuración TOTP, catálogo con filtros AND, ofertas DEMO, polling de avisos cada 5 segundos y tabla de cronogramas), respaldadas con 36 pruebas unitarias web.**<br>TB4:** Revisé los contratos reales del backend antes de ajustar las vistas de suscripciones, verificación registral y mensajería. Aprendí a leer la documentación OpenAPI y a interpretar los errores que devuelve la API para mostrarlos de forma clara al usuario.**<br>TF1:** Trabajé sobre las vistas del Sprint 4 (selector TEA/TNA, comparador de escenarios e historial de versiones) y estudié cómo el API Gateway centraliza rutas y CORS, lo que simplificó la configuración del frontend.<br><br>**Godoy Santillan, Jesus Andres:<br>TB1:** Investigué y apliqué de manera autónoma metodologías avanzadas de diseño centrado en el usuario (UCD) y análisis de requerimientos para optimizar la experiencia en la plataforma CrediCasa. Conduje las entrevistas a profundidad correspondientes al segmento 1, lo que me permitió extraer insights reales del mercado para estructurar el Mapa de Empatía y definir los User Personas. A partir de estos hallazgos, elaboré el User Task Matrix, el Scenario Mapping y el User Journey Mapping, traduciendo las necesidades de los clientes en mejoras estratégicas y funcionales directas para los flujos de interacción del usuario con los servicios del sistema.<br>**TB2:** Estudié la especificación de requisitos de calidad bajo el enfoque SEI (escenarios de seis partes QA-01 a QA-04) y traduje los hallazgos de negocio del TB1 en las historias conductoras (US19–US22) y los flujos de trazabilidad comercial modelados en las iteraciones ADD 1 y 3.<br>**TP1:** Apliqué prácticas de gestión ágil y de configuración de software (SCM, GitFlow y Conventional Commits) para estructurar el Sprint Backlog 1, definir criterios de aceptación verificables por historia (CA-US01 a CA-US16), organizar el tablero Kanban y documentar el entorno de desarrollo.<br>**TB3:** Investigué pruebas de aceptación end-to-end con Playwright y especificación ejecutable en Gherkin para coordinar la integración entre el backend persistente y la aplicación Vue, validando en Chrome los seis recorridos reales del Sprint 2 contra la API sin mocks de respuesta.**<br>TB4:** Coordiné la integración del Sprint 3 entre backend y frontend y ejecuté el Quality Gate 1 en Windows. Para cerrar los hallazgos de la auditoría estudié OWASP API Security (BOLA/IDOR) y comprendí por qué cada consulta debe validar al propietario del recurso.**<br>TF1:** Estudié la descomposición de un monolito en microservicios con bases de datos independientes y el patrón Transactional Outbox. Apliqué ese conocimiento al integrar los cinco servicios y al ejecutar el Quality Gate 2 con Docker Compose.<br><br>**Pumahualcca Garcia, Diego Rodrigo:<br>TB1:** Investigué y actualicé de manera autónoma mis conocimientos en patrones de arquitectura orientados a microservicios y despliegue en la nube (Cloud Computing), evaluando su aplicabilidad específica para el entorno SaaS de CrediCasa. Además, me documenté sobre la integración segura de APIs financieras, lo cual fue clave para estructurar la comunicación entre el simulador de cuotas y el motor de cálculo, garantizando la correcta aplicación del método francés y los lineamientos de la SBS.<br>**TB2:** Profundicé en modelado de datos para arquitecturas distribuidas y tácticas de disponibilidad y seguridad, diseñando los diagramas entidad-relación por bounded context y la política inicial de Circuit Breaker con Resilience4j.<br>**TP1:** Apliqué conceptos de contenerización reproducible e integración desacoplada mediante Anti-Corruption Layers y patrón Cache-Aside en los adaptadores bancarios simulados (BCP, Interbank y SBS).<br>**TB3:** Incorporé migraciones de esquema versionadas con Flyway (V1–V7) y validación estricta de Hibernate (ddl-auto: validate), comprobando la adopción de esquema sobre PostgreSQL 16 (PostgresMigrationIT) y definiendo la configuración de despliegue SPA con proxy Nginx y manejo de variables de entorno.**<br>TB4:** Investigué los servicios de Microsoft Azure para contenedores y bases de datos administradas y comparé su costo con la suscripción Azure for Students, como insumo para la arquitectura cloud de la sección 5.4.1.**<br>TF1:** Revisé la infraestructura como código en Bicep para Azure Container Apps y PostgreSQL Flexible Server, y analicé cómo Resilience4j protege la consulta de tasas bancarias cuando el proveedor externo no responde.<br><br>**Ramos Hinostroza, Diego Antonio:<br>TB1**: Investigué y actualicé de manera autónoma conceptos avanzados de arquitectura empresarial y descomposición por microservicios basados en Domain-Driven Design (DDD). Asimismo, asimilé la normativa técnica y financiera de la SBS relativa a la transparencia en créditos hipotecarios, lo que me permitió traducir reglas de negocio complejas (método francés, conversión de regímenes de capitalización, VAN, TIR y TCEA) en especificaciones directas para el modelado del motor de cálculo y el diseño preliminar de los bounded contexts de la plataforma CrediCasa.<br>**TB2:** Apliqué formalmente la metodología Attribute-Driven Design (ADD 3.0) a lo largo de tres iteraciones arquitectónicas, formalizando las vistas C4 y UML, las ecuaciones del modelo financiero (conversión de tasas, método francés, gracia, cuotas dobles, balón y solver Newton-Raphson con bisección) y los registros ADR-001 a ADR-003.<br>**TP1:** Implementé el núcleo del backend en Java 21 y Spring Boot 3.3.4 bajo Arquitectura Hexagonal (Ports & Adapters), desarrollando el motor francés con conciliación determinista de saldo final a 0.00 (AC-02), seguridad stateless con Spring Security 6 y JWT y los contratos iniciales en OpenAPI 3.0.<br>**TB3:** Desarrollé la persistencia relacional de cuentas, perfil y revocación selectiva de tokens en cierre de sesión (US01–US04), autenticación de dos pasos TOTP cifrada con AES-256-GCM (US03), catálogo con borrado lógico y etiquetas AND (US07–US08, US13–US14), emisión atómica de ofertas DEMO con avisos privados (US10) y migración del motor financiero a precisión decimal estricta (US11).**<br>TB4:** Implementé en ramas feature las historias del Sprint 3 (verificación de pagos, legitimidad SUNARP, exportación XLSX, asistente IA y controles de mensajería) junto con sus escenarios Cucumber, cuidando que el asistente use BigDecimal y no mezcle monedas.**<br>TF1:** Refiné los bounded contexts del capítulo IV al pasar a microservicios y contrasté la conversión TNA→TEA y el comparador de escenarios (US19–US20) con las fórmulas de transparencia de la SBS.<br><br>**Rubio Ortiz, Luis Sebastián:<br>** **TB1:** Investigué técnicas de pruebas automatizadas con JUnit 5 y pruebas de arquitectura con ArchUnit para verificar que el motor financiero cumpla las reglas del método francés antes de integrarlo con otros componentes.<br>**TB2:** Investigué tácticas de verificabilidad arquitectónica y estrategias de oráculo numérico independiente para definir la matriz de validación financiera y de recuperación que respalda las iteraciones ADD 2 y 3 (tasas equivalentes, gracia, balón, redondeo acumulado e idempotencia).<br>**TP1:** Estructuré la estrategia de Pirámide de Testing y consolidé las pruebas unitarias del motor financiero en JUnit 5 junto con las cinco reglas automatizadas de gobernanza arquitectónica en bytecode con ArchUnit 1.3.0.<br>**TB3:** Amplié la verificación del backend a 77 pruebas automatizadas, incorporando 9 escenarios contrastados contra referencias decimales independientes, pruebas de integración MockMvc por módulo y los siete escenarios BDD en Cucumber.**<br>TB4:** Revisé los informes de cobertura JaCoCo y las pruebas adversariales del Sprint 3. Aprendí a convertir un hallazgo de seguridad en una prueba que falla antes de aplicar la corrección.**<br>TF1:** Me enfoqué en la validación de los atributos de calidad: revisé los experimentos QA-01 a QA-04 (k6, caos con Docker, Newman y mutación ArchUnit) y la interpretación de sus métricas. | **TB1:** El equipo identificó los conocimientos de dominio (método francés, TCEA, VAN, TIR y normativa SBS) y de diseño centrado en el usuario necesarios para plantear CrediCasa.<br>**TB2:** El equipo consolidó el diseño arquitectónico de CrediCasa aplicando ADD 3.0, vistas C4/UML y decisiones documentadas (ADR-001 a ADR-003), traduciendo los requisitos funcionales y los escenarios de calidad (QA-01 a QA-04) en cinco bounded contexts, un modelo de datos con precisión decimal y tácticas concretas de seguridad, disponibilidad y modificabilidad.<br>**TP1:** El grupo trasladó los conceptos de Arquitectura Hexagonal, patrones de diseño y gestión de configuración (GitFlow, Docker y OpenAPI) a un primer núcleo ejecutable en Java 21 / Spring Boot 3.3 y una base web en Vue 3, comprobando mediante JUnit 5 y ArchUnit que la separación de capas y el cierre de saldo a cero se sostienen en código real.<br>**TB3:** En el Sprint 2 el equipo incorporó prácticas de seguridad aplicativa (TOTP cifrado con AES-256-GCM y revocación persistente de JWT), migraciones versionadas con Flyway, precisión matemática pura con BigDecimal y pruebas multinivel (77 pruebas backend con Cucumber, 36 unitarias web y 6 recorridos Playwright), logrando un recorrido integrado y verificable de extremo a extremo.<br>**TB4:** Para el Sprint 3 el grupo incorporó conocimientos de seguridad de APIs (OWASP), contratos OpenAPI y errores RFC 7807, y los aplicó al cerrar brechas de autorización y alinear frontend y backend.**<br>TF1:** En el cierre, el grupo aplicó microservicios, mensajería asíncrona, tolerancia a fallos e infraestructura como código, y verificó las decisiones con 301 pruebas automatizadas y cuatro experimentos de atributos de calidad. |
+| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Jonseck Choque, Oliver:<br>TB1:** Descubrí la importancia de entender al cliente y sus necesidades al momento de realizar pagos de suma importancia.<br>**TB2:** Comprendí que el diseño de interfaces en soluciones financieras no puede desligarse de la arquitectura del sistema; necesito continuar formándome en sistemas de diseño y flujos orientados a contratos para que los prototipos reflejen fielmente las reglas y restricciones del backend.<br>**TP1:** Al iniciar el proyecto con versiones recientes de Vue 3, Vite y Tailwind CSS y detectar errores de importación y configuración, reconocí que el ecosistema frontend evoluciona con rapidez y exige consultar documentación actualizada de forma constante.<br>**TB3:** Integrar flujos con segundo factor TOTP, estados de error controlados y polling de notificaciones me mostró que el desarrollo frontend profesional requiere actualización continua en manejo seguro de sesiones, resiliencia en cliente y pruebas automatizadas de interfaz.**<br>TB4:** Entendí que una pantalla depende de lo que realmente devuelve el servidor; cuando el contrato cambió tuve que estudiarlo de nuevo y ajustar la interfaz, algo que seguirá ocurriendo en cualquier proyecto.**<br>TF1:** Reconozco que debo seguir aprendiendo sobre accesibilidad y pruebas de interfaz, porque los recorridos E2E detectaron detalles que una revisión visual no muestra.<br><br>**Godoy Santillan, Jesus Andres:<br>** **TB1:** Reconocí que la evolución constante de las expectativas y comportamientos del usuario en el ecosistema financiero y proptech exige una mentalidad de aprendizaje permanente. Al enfrentarme al reto de traducir los hallazgos de las entrevistas en artefactos de diseño centrado en el usuario (Mapa de Empatía, User Journey Mapping y Scenario Mapping), comprendí que mi desempeño profesional requiere una actualización continua en nuevas metodologías de investigación (User Research) y psicología del consumidor. Asimilé que, para garantizar el éxito y la adopción de nuestras soluciones de software, debo investigar y adoptar proactivamente nuevos estándares de usabilidad y accesibilidad que me permitan anticiparme a las demandas dinámicas del mercado.<br>**TB2:** Al vincular las necesidades de los usuarios con atributos de calidad medibles y decisiones de diseño ADD, reconocí que un ingeniero de software debe actualizarse permanentemente para tender puentes entre la experiencia de usuario y las restricciones técnicas de la arquitectura.<br>**TP1:** Al contrastar el avance técnico del backend con los criterios de aceptación pendientes del Sprint 1, comprendí que la gestión ágil y la disciplina de configuración exigen aprendizaje continuo en trazabilidad, control de alcance y documentación honesta del estado real del producto.<br>**TB3:** Coordinar la validación integrada con Gherkin y Playwright me hizo ver que los flujos reales de usuario revelan fallos de contrato y entorno que las revisiones aisladas omiten, reafirmando mi necesidad de seguir formándome en automatización de pruebas de aceptación.**<br>TB4:** Reconocí que la seguridad no se agrega al final: las vulnerabilidades encontradas me obligaron a estudiar estándares que no conocía y a aplicarlos en poco tiempo.<br>**TF1:** La migración a microservicios me mostró que cada decisión de arquitectura trae herramientas nuevas (RabbitMQ, Spring Cloud Gateway, Docker Compose). Mantenerme actualizado es parte del trabajo del ingeniero.<br><br>**Pumahualcca Garcia, Diego Rodrigo:<br>** **TB1**: Comprendí que el desarrollo de soluciones dentro del ecosistema financiero y proptech exige una actualización tecnológica y regulatoria constante. Al enfrentarme a los cálculos de TCEA, VAN y TIR, reconocí que como ingeniero de software debo integrar proactivamente nuevas herramientas de la industria, arquitecturas escalables y estándares de seguridad para asegurar que la plataforma pueda adaptarse rápidamente a futuros cambios en el mercado inmobiliario y las normativas peruanas.<br>**TB2:** Al evaluar tácticas de resiliencia y aislamiento de datos para un entorno SaaS financiero, reconocí que las buenas prácticas de persistencia distribuida y tolerancia a fallos cambian continuamente y requieren estudio constante más allá de los fundamentos académicos.<br>**TP1:** Preparar contenedores Docker y adaptadores bancarios me mostró que la portabilidad y la interoperabilidad dependen de detalles de configuración que evolucionan con cada versión de los frameworks, lo que exige una actualización técnica permanente.<br>**TB3:** Verificar migraciones Flyway y validar esquemas reales en PostgreSQL 16 me demostró que administrar la evolución de bases de datos sin perder integridad histórica requiere perfeccionamiento continuo en ingeniería de datos y prácticas DevOps.**<br>TB4:** Al comparar proveedores cloud noté lo rápido que cambian sus servicios y precios; debo apoyarme en la documentación oficial vigente y no solo en lo aprendido antes.<br>**TF1:** Preparar el despliegue en Azure me hizo ver que aún me falta práctica operativa en monitoreo, gestión de secretos y control de costos, por lo que planeo seguir formándome en certificaciones cloud.<br><br>**Ramos Hinostroza, Diego Antonio:<br>** **TB1**: Reconocí la importancia de la autoformación continua al enfrentar la brecha entre los requerimientos funcionales del dominio inmobiliario-financiero y la definición de requerimientos de calidad arquitectónicos (ASRs). Comprendí que el rol de arquitecto de software exige investigar activamente estándares emergentes de la industria, metodologías de diseño como Attribute-Driven Design (ADD) y patrones cloud nativos para garantizar soluciones escalables, auditables y con alta mantenibilidad frente a entornos regulatorios dinámicos.<br>**TB2:** Desarrollar las tres iteraciones de ADD y documentar trade-offs en los ADR me confirmó que la arquitectura de software no ofrece recetas fijas; exige aprendizaje permanente sobre estilos, patrones y normativa financiera para justificar cada decisión con rigor técnico.<br>**TP1:** Al implementar el motor financiero y detectar los límites de mezclar aritmética en punto flotante con BigDecimal o desalineaciones 400/404 en contratos REST, comprobé que mantener la calidad del código requiere estudio continuo en precisión numérica, seguridad y diseño de APIs.<br>**TB3:** Implementar cifrado AES-256-GCM para TOTP, revocación de JWT y migración completa a BigDecimal reforzó mi convicción de que la ingeniería backend en dominios regulados demanda actualizarse constantemente en criptografía aplicada y pruebas de integración.**<br>TB4:** Trabajar con la normativa de la SBS y con requisitos de seguridad me confirmó que el dominio financiero exige estudiar regulación y técnica al mismo tiempo.<br>**TF1:** Al validar empíricamente los drivers comprendí que un diseño se sostiene con evidencia medible; seguiré aprendiendo métodos de evaluación de arquitectura como ATAM.<br><br>**Rubio Ortiz, Luis Sebastián:<br>TB1**: Comprendí que las pruebas automatizadas evolucionan junto con sus herramientas y que debo actualizarme de forma continua para sostener la calidad de un sistema financiero.<br>**TB2:** Al definir los criterios de verificación para el motor financiero y las cotizaciones inmutables, reconocí que diseñar arquitecturas comprobables exige aprender de forma continua técnicas de validación matemática y análisis de riesgos de calidad.<br>**TP1:** Comprobar cómo cinco reglas de ArchUnit detectan acoplamientos indebidos pero no cubren seguridad ni integración me llevó a reconocer que debo seguir capacitándome en pruebas de contrato, pruebas de seguridad y gobernanza automatizada.<br>**TB3:** Construir suites con oráculos financieros independientes, escenarios Cucumber y pruebas de integración me confirmó que el aseguramiento de calidad evoluciona junto con la complejidad del sistema y requiere formación permanente en pruebas automatizadas multinivel.**<br>TB4:** Aprendí que una cobertura alta no garantiza ausencia de errores; necesito seguir estudiando diseño de casos de prueba y pruebas basadas en riesgo.**<br>TF1:** Las pruebas de carga y de caos eran nuevas para mí. Los sistemas distribuidos fallan de formas que las pruebas unitarias no cubren, por lo que debo seguir practicándolas. | **TB1:** El equipo reconoció que el dominio financiero y proptech cambia de forma constante y exige aprendizaje continuo.**<br>TB2:** El diseño formal bajo ADD 3.0 y la redacción de ADR demostraron al equipo que tomar decisiones arquitectónicas con trade-offs explícitos exige una actualización permanente en estándares de diseño, modelado y regulación del dominio financiero.<br>**TP1:** El paso del diseño a la primera implementación evidenció brechas reales entre los diagramas y el código ejecutable (pruebas de seguridad, alineación de contratos y arranque frontend), confirmando que el aprendizaje continuo es indispensable para detectar y cerrar deudas técnicas de forma temprana.<br>**TB3:** La consolidación del Sprint 2 mostró que incorporar seguridad robusta, migraciones controladas y pruebas automatizadas de extremo a extremo requiere aprender nuevas herramientas y estándares en cada iteración, afianzando en el equipo una cultura de autoaprendizaje constante.<br>**TB4:** Las correcciones de seguridad y de contratos mostraron que una parte importante del trabajo consiste en aprender estándares durante el propio desarrollo.<br>**TF1:** La adopción de herramientas nuevas en poco tiempo (Spring Cloud Gateway, RabbitMQ, Resilience4j, k6, Bicep) confirmó que el aprendizaje permanente es una condición del ejercicio profesional y no una actividad aislada. |
 
 # Capítulo I: Introducción
 
@@ -211,42 +196,13 @@ CrediCasa articula una arquitectura empresarial moderna basada en microservicios
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
-<table>
-	<thead>
-		<tr>
-			<th>Integrante</th>
-			<th>Perfil</th>
-			<th>Imagen</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td>Jonseck Choque, Oliver - u202312912</td>
-			<td>Mi nombre es Oliver, poseo 21 años. Poseo mucho interés en la programación y llevo haciendo varios proyectos personales desde que ingrese a la universidad. No trabajo bajo contrato actualmente, pero trabajo cómo freelancer por periodos de tiempo</td>
-			<td>  <img src="Resources/Perfil_Oliver.jpeg" alt="Oliver Jonseck Profile"> </td>
-		</tr>
-		<tr>
-			<td>Godoy Santillan, Jesus Andres - u20251c350</td>
-			<td>Soy Jesús, tengo 22 años, me gusta mucho programar desde pequeño haciendo pequeños proyectos en videojuegos hasta lo último que hice que fue un gran proyecto en un evento online con creadores de contenido, patrocinadores y premios. Actualmente no trabajo formalmente pero ayudo a mi padre y junto a mi hermano haciendo sistemas y programas de una empresa que tiene junto a su amigo relacionado con la agroindustria y con el conocimiento que tengo de tecnología y solución de problemas también asesoró o ayudó a amigos de mi padre que tienen problemas técnicos relacionados con la tecnología ya sea personales o de trabajo.</td>
-			<td>  <img src="Resources/Perfil_Jesus.jpeg" alt="Jesus Godoy Profile"> </td>
-		</tr>
-		<tr>
-			<td>Pumahualcca Garcia, Diego Rodrigo - u202219266</td>
-			<td>Estudiante de sexto ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Cuento con un conocimiento en el diseño de arquitectura de software y desarrollo backend. En el desarrollo de CrediCasa, mi objetivo principal es utilizar la tecnología para resolver un problema real y social: la falta de transparencia en los créditos hipotecarios.</td>
-			<td>  <img src="Resources/Perfil_DiegoPumahualcca.svg" alt="Diego Pumahualcca Profile" width="150"> </td>
-		</tr>
-		<tr>
-			<td>Ramos Hinostroza, Diego Antonio - u202224130</td>
-			<td>Estudiante de sexto ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Cuenta con dominio en diseño de arquitectura de software, desarrollo backend y consumo/integración de servicios web bajo estándares de la industria. Posee experiencia técnica en la construcción e integración de APIs REST utilizando Java (Spring Boot), C# y Python, así como en el diseño y modelado de bases de datos relacionales y NoSQL.</td>
-			<td>  <img src="Resources/Perfil_DiegoRamos.png" alt="Diego Ramos Profile"> </td>
-		</tr>
-		<tr>
-			<td>Rubio Ortiz, Luis Sebastián - u202310349</td>
-			<td>Soy Sebastián, soy estudiante de la carrera de ingenieria de software, tengo 20 años y me gusta lograr grandes cosas programando, suelo interesarme mucho por aprender cosas nuevas en el mundo de la programacián más que nada. Me gusta apoyar a mis compañeros para los trabajos, considero que soy de trabajar en equipo. Tengo conocimientos en C#, C++, JavaScript, Python y TypeScript.</td>
-			<td> <img src="Resources/Perfil_Sebastian.jpeg" alt="Sebastián Rubio Profile"> </td>
-		</tr>
-	</tbody>
-</table>
+| **Integrante** | **Perfil** | **Imagen** |
+| --- | --- | --- |
+| Godoy Santillan, Jesus Andres - u20251c350 | Estudiante de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC), de 22 años. Cuenta con experiencia práctica en programación orientada a proyectos personales, eventos digitales interactivos y desarrollo de sistemas de soporte para una empresa vinculada al sector agroindustrial, además de brindar asesoría técnica en resolución de incidencias tecnológicas. En CrediCasa aporta en análisis de requisitos, diseño centrado en el usuario (UCD) e integración de flujos. | ![Ilustración de CrediCasa](Resources/tf1/word-5bdb26afdb20.png) |
+| Pumahualcca Garcia, Diego Rodrigo - u202219266 | Estudiante de sexto ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Cuenta con conocimientos en diseño de arquitectura de software, desarrollo backend e infraestructura en la nube. En el desarrollo de CrediCasa, enfoca su trabajo en el diseño de contratos, la arquitectura cloud y la transparencia matemática en los créditos hipotecarios. | ![Ilustración de CrediCasa](Resources/tf1/word-1836061b178b.png) |
+| Jonseck Choque, Oliver - u202312912 | Estudiante de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC), de 21 años. Posee sólida motivación por la programación, desarrollando proyectos personales desde el inicio de su formación universitaria y desempeñándose periódicamente como desarrollador freelance. En CrediCasa contribuye en el desarrollo de interfaces web y la integración con las APIs del backend. | ![Ilustración de CrediCasa](Resources/tf1/word-d4c5ba4ecc90.png) |
+| Ramos Hinostroza, Diego Antonio - u202224130 | Estudiante de sexto ciclo de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Cuenta con dominio en diseño de arquitectura de software, desarrollo backend y consumo/integración de servicios web bajo estándares de la industria. Posee experiencia técnica en la construcción e integración de APIs REST utilizando Java (Spring Boot), C# y Python, así como en el diseño y modelado de bases de datos relacionales y NoSQL. En CrediCasa se desempeña como Team Leader y aporta en el diseño de la arquitectura de software, definición de contratos API y consolidación técnica del proyecto. | ![Ilustración de CrediCasa](Resources/tf1/word-cb2a12a4557d.png) |
+| Rubio Ortiz, Luis Sebastián - u202310349 | Estudiante de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC), de 20 años. Destaca por su orientación al trabajo en equipo y al aprendizaje continuo en programación y aseguramiento de la calidad. Cuenta con conocimientos en C#, C++, JavaScript, Python y TypeScript, aportando en CrediCasa en el diseño de pruebas automatizadas y validación de atributos de calidad. | ![Ilustración de CrediCasa](Resources/tf1/word-a9898766d929.png) |
 
 ## 1.2. Solution Profile
 
@@ -256,23 +212,21 @@ CrediCasa articula una arquitectura empresarial moderna basada en microservicios
 
 ### 1.2.2. Antecedentes y problemática
 
-El sector inmobiliario peruano experimenta una paradoja estructural: mientras la demanda habitacional supera las 1.8 millones de unidades a nivel nacional debido al déficit habitacional cualitativo y cuantitativo registrado por el Ministerio de Vivienda, Construcción y Saneamiento (MVCS, 2024), la tasa de colocación de créditos hipotecarios enfrenta severas barreras de entrada motivadas por la complejidad financiera y la desconfianza del usuario frente al sistema bancario.
+El sector inmobiliario peruano experimenta una paradoja estructural. Por un lado, más de un millón y medio de hogares viven en condiciones de déficit habitacional (Espinoza Benza et al., 2024); el Ministerio de Vivienda, Construcción y Saneamiento (MVCS) estimó ese déficit en 1 584 000 unidades, de las cuales 567 000 corresponden al déficit cuantitativo y 1 017 000 al cualitativo (MVCS, 2020, como se citó en Valdivia Rodríguez, 2021). Por otro, el acceso al crédito hipotecario enfrenta barreras de entrada relevantes: la principal es la calificación como sujeto de crédito (Espinoza Benza et al., 2024), a la que se suman la complejidad de los productos financieros y la desconfianza del usuario frente al sistema bancario.
 
-De acuerdo con reportes de la Superintendencia de Banca, Seguros y AFP (SBS, 2025), más del 65% de los solicitantes de crédito para vivienda declaran incomprensión de las hojas de liquidación y los factores que integran la Tasa de Costo Efectivo Anual (TCEA), confundiendo frecuentemente la Tasa Efectiva Anual (TEA) contractual con el desembolso total periódico. Esta opacidad se agudiza por la incorporación de conceptos como primas de seguro de desgravamen (con tasas fijas o porcentuales sobre saldo insoluto), pólizas multirriesgo obligatorias, comisiones de estructuración y esquemas de amortización con cuotas dobles o cuotas balón diferidas.
+La Encuesta Nacional de Capacidades Financieras 2022, elaborada por la Superintendencia de Banca, Seguros y AFP (SBS) y CAF, encontró que solo el 13 % de la población peruana tiene un nivel adecuado de educación financiera y que apenas el 21 % de los encuestados pudo calcular correctamente un interés simple (Agencia Andina, 2023). En ese contexto, es previsible que muchos solicitantes de crédito para vivienda tengan dificultades para interpretar las hojas de liquidación y los factores que integran la Tasa de Costo Efectivo Anual (TCEA), y que confundan la Tasa Efectiva Anual (TEA) contractual con el desembolso total periódico. Esta opacidad se agudiza por la incorporación de conceptos como primas de seguro de desgravamen (con tasas fijas o porcentuales sobre saldo insoluto), pólizas multirriesgo obligatorias, comisiones de estructuración y esquemas de amortización con cuotas dobles o cuotas balón diferidas.
 
-Asimismo, las empresas inmobiliarias y promotoras pierden entre un 25% y un 35% de prospectos calificados durante el proceso de preventa debido a los extensos tiempos de respuesta y la falta de herramientas inmediatas de pre-calificación que permitan modelar en tiempo real distintos escenarios financieros adaptados al perfil del comprador (financiamiento en Soles o Dólares, tasas fijas o mixtas, y períodos de gracia total o parcial).
+Asimismo, las empresas inmobiliarias y promotoras pueden perder prospectos calificados durante el proceso de preventa debido a los extensos tiempos de respuesta y la falta de herramientas inmediatas de precalificación que permitan modelar en tiempo real distintos escenarios financieros adaptados al perfil del comprador (financiamiento en Soles o Dólares, tasas fijas o mixtas, y períodos de gracia total o parcial). La magnitud de esta pérdida se plantea como hipótesis de trabajo y se contrasta con las entrevistas del Capítulo II.
 
-Para estructurar formalmente el análisis de la problemática, se aplica la técnica 5 W's y 2 H's:
-
-| Pregunta | Respuesta |
-|---|---|
+| **Pregunta** | **Respuesta** |
+| --- | --- |
 | **What (qué)** | La existencia de asimetría informativa, falta de transparencia y lentitud en la simulación, estructuración y evaluación matemática de créditos hipotecarios en el Perú, impidiendo que el comprador visualice el costo real del financiamiento (TCEA, VAN, TIR) y que la empresa inmobiliaria concrete colocaciones de forma ágil y fidedigna. |
 | **Why (por qué)** | Debido a la dispersión de la información bancaria, la complejidad de las fórmulas financieras aplicadas (conversiones entre tasas nominales/efectivas con capitalizaciones no estándar, cálculo francés de cuota constante con gracia e inclusión de seguros) y la dependencia de simuladores web bancarios cerrados, desactualizados y con omisión sistemática de gastos colaterales obligatorios. |
 | **Who (quién)** | Afecta en primera instancia a las familias y profesionales peruanos con intención de compra de su primer inmueble (deudores), y en segunda instancia a las empresas promotoras, constructoras e inmobiliarias que necesitan cerrar compromisos de venta sustentados en la viabilidad crediticia de sus clientes. |
 | **When (cuándo)** | Se suscita durante la etapa crítica de preventa y evaluación crediticia inicial, momento en el cual el comprador explora opciones de inmuebles y requiere definir su estructura de financiamiento a mediano o largo plazo (de 5 a 25 años) sin contar con certezas sobre su carga financiera mensual futura. |
-| **Where (dónde)** | El entorno de estudio se focaliza en el mercado inmobiliario de Lima Metropolitana, zona que concentra más del 55% de los créditos hipotecarios emitidos en el Perú (CAPECO, 2025), con visión de escalabilidad e integración a nivel nacional en las principales urbes del país. |
+| **Where (dónde)** | El entorno de estudio se focaliza en el mercado inmobiliario de Lima Metropolitana, principal mercado de vivienda nueva del país: según la Cámara Peruana de la Construcción, alrededor del 60 % de las ventas de vivienda nueva se concentra en Lima (Domínguez Domínguez, 2026). Se mantiene una visión de escalabilidad e integración a nivel nacional en las principales urbes del país. |
 | **How (cómo)** | A través de una plataforma web y móvil empresarial basada en microservicios que ofrece un motor de cálculo financiero auditable. Este motor modela el plan de pagos por el método francés vencido ordinario a 30 días, calcula indicadores financieros clave de decisión (VAN y TIR del deudor, TCEA oficial), evalúa opciones de configuración multimoneda, regímenes de tasa y períodos de gracia, y provee comparativas directas frente a benchmarks del sistema financiero autorizado. |
-| **How much (cuánto)** | A nivel de mercado, la caída de operaciones de preventa por falta de financiamiento viable representa pérdidas comerciales anuales estimadas en más de US$ 120 millones para el sector constructor limeño. A nivel técnico, el desarrollo e implementación de la arquitectura cloud de CrediCasa proyecta un presupuesto de inversión inicial acotado entre S/. 35,000 y S/. 65,000 para su fase de MVP y despliegue sobre infraestructura serverless y contenedores de alta disponibilidad. |
+| **How much (cuánto)** | A nivel de mercado, la caída de operaciones de preventa por falta de financiamiento viable representa pérdidas comerciales para el sector constructor limeño cuya magnitud no se cuantifica en este informe por falta de una fuente pública verificable. A nivel técnico, el desarrollo e implementación de la arquitectura cloud de CrediCasa proyecta, como estimación propia del equipo, un presupuesto de inversión inicial acotado entre S/. 35,000 y S/. 65,000 para su fase de MVP y despliegue sobre infraestructura serverless y contenedores de alta disponibilidad. |
 
 ### 1.2.3. Lean UX Process
 
@@ -286,451 +240,552 @@ El acceso a la primera vivienda en el Perú representa una de las decisiones pat
 
 **Problem Statement 2: Segmento Oferente - Empresas Inmobiliarias y Asesores**
 
-Las empresas promotoras e inmobiliarias peruanas enfrentan una alta tasa de deserción de compradores potenciales durante la etapa de cotización debido a la incapacidad de calcular de forma instantánea y fidedigna planes de financiamiento estructurado adaptados a la capacidad económica real de cada cliente. La necesidad de derivar al comprador a múltiples agentes bancarios para cotizaciones manuales genera fricción operativa, tiempos muertos de hasta 20 días laborales y pérdida irreversible de reservas de compra.
+Las empresas promotoras e inmobiliarias peruanas enfrentan una alta tasa de deserción de compradores potenciales durante la etapa de cotización debido a la incapacidad de calcular de forma instantánea y fidedigna planes de financiamiento estructurado adaptados a la capacidad económica real de cada cliente. La necesidad de derivar al comprador a múltiples agentes bancarios para cotizaciones manuales genera fricción operativa, tiempos muertos y pérdida de reservas de compra. La magnitud de esas demoras se plantea como hipótesis por validar; la entrevista INM-01 reporta un caso de 15 días de espera de la respuesta bancaria que terminó en la pérdida de una venta (2.2.2).
 
 *¿Cómo podemos proveer a las inmobiliarias y gestores comerciales de un sistema centralizado de simulación y evaluación hipotecaria multientidad que acelere la pre-calificación crediticia, optimice el cierre de ventas y genere cronogramas normativos en cuestión de minutos?*
 
 #### 1.2.3.2. Lean UX Assumptions
 
-##### Business Assumptions
+**Business Assumptions**
 
-1. Lograr una tasa de adopción de más de 1,500 simulaciones mensuales durante los primeros 4 meses de operaciones en Lima Metropolitana.
-2. Alcanzar alianzas con al menos 10 empresas promotoras inmobiliarias para integrar el motor de simulación de CrediCasa en sus salas de venta.
-3. Monetizar la plataforma a través de un modelo SaaS B2B para inmobiliarias (licenciamiento por sala de ventas y gestión de leads pre-calificados) y comisiones de referenciación con entidades financieras aliadas.
-4. Posicionar la marca FidiaCorp como líder tecnológico en soluciones FinTech y PropTech en el ámbito académico y profesional.
+1.  Lograr una tasa de adopción de más de 1,500 simulaciones mensuales durante los primeros 4 meses de operaciones en Lima Metropolitana.
 
-##### User Assumptions
+2.  Alcanzar alianzas con al menos 10 empresas promotoras inmobiliarias para integrar el motor de simulación de CrediCasa en sus salas de venta.
 
-1. **¿Quién es el usuario?:** Individuos y familias con capacidad de ahorro y estabilidad laboral que buscan adquirir una vivienda mediante crédito hipotecario (B2C), así como asesores comerciales y gestores de venta de proyectos inmobiliarios (B2B).
-2. **¿Dónde encaja el producto en su rutina?:** Como una plataforma de autoservicio y asesoría comercial accesible desde dispositivos móviles y navegadores web durante la fase de búsqueda de inmuebles, cotización y negociación de condiciones de crédito.
-3. **¿Cuándo y cómo se utiliza?:** Al momento de evaluar un proyecto inmobiliario específico, cotizar cuotas iniciales y plazos, comparar alternativas de tasa (efectiva vs. nominal con distintas capitalizaciones) o definir la pertinencia de solicitar meses de gracia.
-4. **¿Qué problemas resuelve la solución?:** Elimina la opacidad financiera, evita sobrecostos imprevistos derivados de primas y comisiones ocultas, y automatiza la generación de cronogramas de pagos bajo el método francés vencido con balance a saldo cero verificado matemáticamente.
-5. **¿Qué características son prioritarias?:**
-   - Gestión de Identidades
-   - Registro de propietario e inmobiliario
-   - Consulta de entidades bancarias
-   - Cálculo de métricas de decisión de inversión
-   - Generación de cronogramas y ayudas contextuales
-6. **¿Cómo debe comportarse la plataforma?:** La interfaz debe ser limpia, libre de tecnicismos bancarios confusos, con visualizaciones gráficas del flujo de amortización vs. intereses, y con tiempos de respuesta sub-segundo en el cálculo dinámico de cuotas.
+3.  Monetizar la plataforma a través de un modelo SaaS B2B para inmobiliarias (licenciamiento por sala de ventas y gestión de leads pre-calificados) y comisiones de referenciación con entidades financieras aliadas.
+
+4.  Posicionar la marca FidiaCorp como líder tecnológico en soluciones FinTech y PropTech en el ámbito académico y profesional.
+
+**User Assumptions**
+
+**¿Quién es el usuario?:** Individuos y familias con capacidad de ahorro y estabilidad laboral que buscan adquirir una vivienda mediante crédito hipotecario (B2C), así como asesores comerciales y gestores de venta de proyectos inmobiliarios (B2B).
+
+**¿Dónde encaja el producto en su rutina?:** Como una plataforma de autoservicio y asesoría comercial accesible desde dispositivos móviles y navegadores web durante la fase de búsqueda de inmuebles, cotización y negociación de condiciones de crédito.
+
+**¿Cuándo y cómo se utiliza?:** Al momento de evaluar un proyecto inmobiliario específico, cotizar cuotas iniciales y plazos, comparar alternativas de tasa (efectiva vs. nominal con distintas capitalizaciones) o definir la pertinencia de solicitar meses de gracia.
+
+**¿Qué problemas resuelve la solución?:** Elimina la opacidad financiera, evita sobrecostos imprevistos derivados de primas y comisiones ocultas, y automatiza la generación de cronogramas de pagos bajo el método francés vencido con balance a saldo cero verificado matemáticamente.
+
+**¿Qué características son prioritarias?:**
+
+- Gestión de Identidades
+
+- Registro de propietario e inmobiliario
+
+- Consulta de entidades bancarias
+
+- Cálculo de métricas de decisión de inversión
+
+- Generación de cronogramas y ayudas contextuales
+
+**¿Cómo debe comportarse la plataforma?:** La interfaz debe ser limpia, libre de tecnicismos bancarios confusos, con visualizaciones gráficas del flujo de amortización vs. intereses, y con tiempos de respuesta sub-segundo en el cálculo dinámico de cuotas.
 
 #### 1.2.3.3. Lean UX Hypothesis
 
-1. **H1:** Creemos que proporcionar a los compradores de vivienda una herramienta interactiva de simulación en tiempo real que transparente la TCEA y el cronograma de amortización francés aumentará su confianza y determinación de compra. Sabremos que hemos tenido éxito cuando alcancemos una tasa de conversión superior al 25% entre los usuarios que configuran una simulación completa y aquellos que solicitan la formalización de su expediente de crédito.
-2. **H2:** Creemos que al permitir a los promotores inmobiliarios estructurar planes de financiamiento con tasas nominales/efectivas, cuotas dobles y períodos de gracia total y parcial desde una sola plataforma se reducirán drásticamente los tiempos de cotización. Sabremos que hemos tenido éxito cuando el tiempo de atención y emisión de una propuesta de financiamiento en salas de venta disminuya de 45 minutos a menos de 5 minutos, validado en encuestas de satisfacción técnica de nuestros socios B2B.
-3. **H3:** Creemos que incorporar los indicadores VAN y TIR evaluados estrictamente desde la óptica del deudor permitirá a los usuarios comparar objetivamente las ofertas entre entidades financieras. Sabremos que esto es cierto cuando el 70% de los usuarios recurrentes utilicen la función de comparación multientidad antes de definir la entidad financiera para su solicitud formal.
+1.  **H1:** Creemos que proporcionar a los compradores de vivienda una herramienta interactiva de simulación en tiempo real que transparente la TCEA y el cronograma de amortización francés aumentará su confianza y determinación de compra. Sabremos que hemos tenido éxito cuando alcancemos una tasa de conversión superior al 25% entre los usuarios que configuran una simulación completa y aquellos que solicitan la formalización de su expediente de crédito.
+
+2.  **H2:** Creemos que al permitir a los promotores inmobiliarios estructurar planes de financiamiento con tasas nominales/efectivas, cuotas dobles y períodos de gracia total y parcial desde una sola plataforma se reducirán drásticamente los tiempos de cotización. Sabremos que hemos tenido éxito cuando el tiempo de atención y emisión de una propuesta de financiamiento en salas de venta disminuya de 45 minutos a menos de 5 minutos, validado en encuestas de satisfacción técnica de nuestros socios B2B.
+
+3.  **H3:** Creemos que incorporar los indicadores VAN y TIR evaluados estrictamente desde la óptica del deudor permitirá a los usuarios comparar objetivamente las ofertas entre entidades financieras. Sabremos que esto es cierto cuando el 70% de los usuarios recurrentes utilicen la función de comparación multientidad antes de definir la entidad financiera para su solicitud formal.
 
 #### 1.2.3.4. Lean UX Canvas
 
-<table>
-    <tr>
-        <td valign="top">
-            <div align="center"><br><b>Business Problem</b></div><br>
-            <p>El mercado de financiamiento hipotecario en Lima Metropolitana presenta una severa asimetría informativa y opacidad financiera, donde más del 65% de los solicitantes de crédito no comprende la composición real de la TCEA, seguros obligatorios ni el impacto de los períodos de gracia. A su vez, las empresas inmobiliarias experimentan pérdidas operativas y caídas de reservas de entre el 25% y el 35% debido a la lentitud en la evaluación crediticia y a la falta de herramientas ágiles de simulación en salas de venta.<br><br>¿Cómo podríamos facilitar un ecosistema digital confiable y auditable que automatice la simulación financiera hipotecaria multientidad, acelerando la pre-calificación comercial y transparentando el costo efectivo real (TCEA, VAN y TIR) para el deudor?</p><br>
-        </td>
-        <td rowspan="2" valign="top">
-            <div align="center"><br><b>Solutions</b></div><br>
-            <ul>
-                <li>Desarrollar un motor financiero cloud nativo que compute cronogramas de pago bajo el método francés ordinario vencido (meses de 30 días), soportando cuotas balón y períodos de gracia total o parcial.</li><br>
-                <li>Implementar un módulo de configuración financiera flexible para operaciones multimoneda (PEN y USD) con conversión de tasas efectivas y nominales según su capitalización.</li><br>
-                <li>Construir un dashboard interactivo de simulación para compradores que desglose en tiempo real cuotas, primas de seguros y métricas de rentabilidad (VAN y TIR desde la óptica del deudor).</li><br>
-                <li>Integrar un módulo de gestión de ventas para promotoras e inmobiliarias que permita generar cotizaciones formales, exportar cronogramas normativos en PDF/Excel y contrastar ofertas frente a benchmarks de la SBS.</li><br>
-            </ul><br>
-        </td>
-        <td valign="top">
-            <div align="center"><br><b>Business Outcomes</b></div><br>
-            <ul>
-                <li>Alcanzar un volumen superior a las 1,500 simulaciones mensuales completadas durante los primeros 4 meses de despliegue en Lima Metropolitana.</li><br>
-                <li>Concretar alianzas estratégicas con al menos 10 empresas promotoras e inmobiliarias para integrar CrediCasa en sus salas de venta en el primer semestre.</li><br>
-                <li>Reducir el tiempo promedio de estructuración y emisión de cotizaciones hipotecarias en sala de ventas de 45 minutos a menos de 5 minutos.</li><br>
-                <li>Lograr una tasa de conversión igual o mayor al 25% entre usuarios que configuran una simulación completa y aquellos que inician su pre-calificación formal.</li>
-            </ul><br>
-        </td>
-    </tr>
-    <tr>
-        <td valign="top">
-            <div align="center"><br><b>Users</b></div><br>
-            <ul>
-                <li><b>Empresas inmobiliarias y promotores de vivienda en Lima (B2B):</b> Jefes de venta y asesores comerciales que necesitan pre-calificar clientes y emitir cotizaciones financieras fidedignas al instante.</li><br>
-                <li><b>Compradores de vivienda y deudores hipotecarios (B2C):</b> Familias y profesionales bancarizados que buscan certidumbre sobre el desembolso mensual, tasas reales y costos colaterales de su financiamiento patrimonial.</li>
-            </ul><br>
-        </td>
-        <td valign="top">
-            <div align="center"><br><b>User Outcomes & Benefits</b></div><br>
-            <ul>
-                <li><b>Inmobiliarias:</b> Reducción de la tasa de cancelación de reservas, cierre ágil de preventas y asesoría comercial respaldada en cálculos financieros exactos y normativos.</li><br>
-                <li><b>Compradores:</b> Claridad absoluta del costo total de la deuda (TCEA), mitigación del sobreendeudamiento y visualización de la evolución real del saldo insoluto con balances a cero.</li><br>
-                <li><b>Ambos:</b> Eliminación de fricciones comerciales y asimetrías de información mediante cotizaciones estandarizadas y verificables frente al sistema bancario.</li>
-            </ul><br>
-        </td>
-    </tr>
-    <tr>
-        <td valign="top">
-            <div align="center"><br><b>Hypotheses</b></div><br>
-            <p>Creemos que la plataforma CrediCasa incrementará la colocación de viviendas y la certidumbre del deudor al transparentar el cronograma francés, la TCEA real y los indicadores VAN/TIR mediante un motor analítico en tiempo real.<br><br>Sabremos que esto es cierto cuando al menos el 70% de los usuarios recurrentes comparen ofertas financieras en la plataforma y se registre una conversión superior al 25% de simulaciones hacia solicitudes crediticias formalizadas en las salas de venta aliadas.</p><br>
-        </td>
-        <td valign="top">
-            <div align="center"><br><b>What's the most important thing we need to learn first?</b></div><br>
-            <ul>
-                <li>Validar si los compradores comprenden la diferencia e impacto económico entre una tasa nominal/efectiva y la TCEA con seguros de desgravamen incluidos.</li><br>
-                <li>Comprobar si los asesores inmobiliarios están dispuestos a sustituir sus plantillas locales en Excel por una solución web integrada para atender al cliente en sala.</li><br>
-                <li>Determinar qué indicadores de decisión (cuota mensual, TCEA o VAN/TIR) resultan más determinantes para que el usuario elija una entidad financiera.</li>
-            </ul><br>
-        </td>
-        <td valign="top">
-            <div align="center"><br><b>What's the least amount of work we need to do to learn the next most important thing?</b></div><br>
-            <ul>
-                <li>Desplegar un MVP funcional del simulador con el motor de cálculo francés, opciones de gracia total/parcial y desglose de TCEA conforme a la SBS.</li><br>
-                <li>Realizar pruebas piloto de usabilidad y cotización en vivo con 10 compradores potenciales y 5 asesores de proyectos inmobiliarios en Lima.</li><br>
-                <li>Auditar la concordancia matemática entre los cronogramas generados por la plataforma y liquidaciones bancarias reales para garantizar error cero.</li>
-            </ul><br>
-        </td>
-    </tr>
-</table>
-
+| **Business Problem**<br>El mercado de financiamiento hipotecario en Lima Metropolitana presenta una severa asimetría informativa y opacidad financiera, en la que solo el 13 % de la población peruana tiene un nivel adecuado de educación financiera (Agencia Andina, 2023); se plantea como hipótesis que una parte relevante de los solicitantes no comprende la composición real de la TCEA, los seguros obligatorios ni el impacto de los períodos de gracia. A su vez, se plantea como hipótesis que las empresas inmobiliarias pierden reservas debido a la lentitud en la evaluación crediticia y a la falta de herramientas ágiles de simulación en salas de venta.<br><br>¿Cómo podríamos facilitar un ecosistema digital confiable y auditable que automatice la simulación financiera hipotecaria multientidad, acelerando la pre-calificación comercial y transparentando el costo efectivo real (TCEA, VAN y TIR) para el deudor? | **Solutions**<br>Desarrollar un motor financiero cloud nativo que compute cronogramas de pago bajo el método francés ordinario vencido (meses de 30 días), soportando cuotas balón y períodos de gracia total o parcial.<br>Implementar un módulo de configuración financiera flexible para operaciones multimoneda (PEN y USD) con conversión de tasas efectivas y nominales según su capitalización.<br>Construir un dashboard interactivo de simulación para compradores que desglose en tiempo real cuotas, primas de seguros y métricas de rentabilidad (VAN y TIR desde la óptica del deudor).<br>Integrar un módulo de gestión de ventas para promotoras e inmobiliarias que permita generar cotizaciones formales, exportar cronogramas normativos en PDF/Excel y contrastar ofertas frente a benchmarks de la SBS. | **Business Outcomes**<br>Alcanzar un volumen superior a las 1,500 simulaciones mensuales completadas durante los primeros 4 meses de despliegue en Lima Metropolitana.<br>Concretar alianzas estratégicas con al menos 10 empresas promotoras e inmobiliarias para integrar CrediCasa en sus salas de venta en el primer semestre.<br>Reducir el tiempo promedio de estructuración y emisión de cotizaciones hipotecarias en sala de ventas de 45 minutos a menos de 5 minutos.<br>Lograr una tasa de conversión igual o mayor al 25% entre usuarios que configuran una simulación completa y aquellos que inician su pre-calificación formal. |
+| --- | --- | --- |
+| **Users**<br>**Empresas inmobiliarias y promotores de vivienda en Lima (B2B):** Jefes de venta y asesores comerciales que necesitan pre-calificar clientes y emitir cotizaciones financieras fidedignas al instante.<br>**Compradores de vivienda y deudores hipotecarios (B2C):** Familias y profesionales bancarizados que buscan certidumbre sobre el desembolso mensual, tasas reales y costos colaterales de su financiamiento patrimonial. | **User Outcomes & Benefits**<br>**Inmobiliarias:** Reducción de la tasa de cancelación de reservas, cierre ágil de preventas y asesoría comercial respaldada en cálculos financieros exactos y normativos.<br>**Compradores:** Claridad absoluta del costo total de la deuda (TCEA), mitigación del sobreendeudamiento y visualización de la evolución real del saldo insoluto con balances a cero.<br>**Ambos:** Eliminación de fricciones comerciales y asimetrías de información mediante cotizaciones estandarizadas y verificables frente al sistema bancario. |  |
+| **Hypotheses**<br>Creemos que la plataforma CrediCasa incrementará la colocación de viviendas y la certidumbre del deudor al transparentar el cronograma francés, la TCEA real y los indicadores VAN/TIR mediante un motor analítico en tiempo real.<br><br>Sabremos que esto es cierto cuando al menos el 70% de los usuarios recurrentes comparen ofertas financieras en la plataforma y se registre una conversión superior al 25% de simulaciones hacia solicitudes crediticias formalizadas en las salas de venta aliadas. | **What's the most important thing we need to learn first?**<br>Validar si los compradores comprenden la diferencia e impacto económico entre una tasa nominal/efectiva y la TCEA con seguros de desgravamen incluidos.<br>Comprobar si los asesores inmobiliarios están dispuestos a sustituir sus plantillas locales en Excel por una solución web integrada para atender al cliente en sala.<br>Determinar qué indicadores de decisión (cuota mensual, TCEA o VAN/TIR) resultan más determinantes para que el usuario elija una entidad financiera. | **What's the least amount of work we need to do to learn the next most important thing?**<br>Desplegar un MVP funcional del simulador con el motor de cálculo francés, opciones de gracia total/parcial y desglose de TCEA conforme a la SBS.<br>Realizar pruebas piloto de usabilidad y cotización en vivo con 10 compradores potenciales y 5 asesores de proyectos inmobiliarios en Lima.<br>Auditar la concordancia matemática entre los cronogramas generados por la plataforma y liquidaciones bancarias reales para garantizar error cero. |
 
 ## 1.3. Segmentos objetivo
 
 La propuesta de valor de FidiaCorp mediante el ecosistema CrediCasa se estructura bajo un modelo de mercado bilateral (two-sided market) dentro del sector inmobiliario y financiero de Lima Metropolitana. Este modelo articula a dos segmentos interdependientes cuyas operaciones son armonizadas mediante servicios cloud nativos y aplicaciones digitales:
 
-### Segmento 1: Empresas Inmobiliarias y Promotoras de Vivienda
+**Segmento 1: Compradores de Inmuebles Residenciales y Deudores Hipotecarios**
 
-#### Definición y Perfil Demográfico
-Empresas promotoras, constructoras y comercializadoras de proyectos residenciales que operan en los distritos de Lima Moderna, Lima Top y Lima Centro. Los actores representativos dentro de este segmento comprenden a gerentes comerciales, jefes de sala de ventas y asesores inmobiliarios técnicos con edades comprendidas entre los 28 y 55 años. Este perfil cuenta con educación superior y amplio dominio del proceso comercial de preventa, pero adolece de autonomía técnica en modelado financiero y depende de múltiples ventanillas bancarias para simular créditos a sus prospectos.
+**Definición y Perfil Demográfico**
 
-#### Sustento Estadístico y Problemática del Dominio
-- Según el 30° Informe del Mercado de Edificaciones Urbanas de CAPECO (2025), el tiempo promedio que una promotora inmobiliaria invierte en estructurar, derivar y confirmar la viabilidad crediticia de un cliente en sala de ventas oscila entre 15 y 25 días hábiles.
-- Esta fricción en el embudo comercial genera una tasa de desistimiento o pérdida de reservas de compra situada entre el 25% y el 35% de los leads atendidos en sala, provocada por la incertidumbre financiera del comprador y la incapacidad del asesor de presentar cronogramas normativos inmediatos.
-- Las inmobiliarias asumen sobrecostos operativos derivados del reprocesamiento de expedientes y la dispersión de datos entre hojas de cálculo locales desarticuladas y no auditables.
+Este segmento está constituido por hombres y mujeres de 25 a 48 años de edad, pertenecientes a los niveles socioeconómicos A, B y C de Lima Metropolitana. Se trata de profesionales dependientes o independientes con ingresos mensuales formales demostrables superiores a los S/. 3,500 (individual o mancomunado), que se encuentran en la búsqueda activa de adquisición de su primer departamento o casa para vivienda familiar. Poseen alta bancarización, mantienen cuentas de ahorro o tarjetas de crédito y utilizan de forma cotidiana aplicaciones móviles bancarias, canales digitales y plataformas web.
 
-#### Articulación con la Solución CrediCasa
-CrediCasa entrega a este segmento un módulo SaaS B2B para gestión de salas de venta, provisto de:
-- Un motor de cálculo financiero que genera cronogramas hipotecarios según el método francés a 30 días en menos de 5 segundos.
-- Capacidad de parametrizar cuotas iniciales, plazos (hasta 300 meses), tasas efectivas y nominales multimoneda (PEN y USD), e incorporar períodos de gracia total o parcial y cuotas balón según convenios promotor-banco.
-- Generación de cotizaciones formales auditables en PDF y Excel con desglose legal de la TCEA, reduciendo el ciclo de venta en más de un 80% y garantizando consistencia normativa ante la SBS.
+**Sustento Estadístico y Problemática del Dominio**
 
-### Segmento 2: Compradores de Inmuebles Residenciales y Deudores Hipotecarios
+La adquisición de un inmueble representa el pasivo financiero más prolongado y demandante para una persona o núcleo familiar (plazos promedio de 15 a 25 años). Pese a contar con educación superior o técnica, el comprador promedio presenta importantes vacíos de educación financiera en materia crediticia. La Encuesta Nacional de Capacidades Financieras 2022 de la SBS y CAF ofrece una referencia de esa brecha (Agencia Andina, 2023):
 
-#### Definición y Perfil Demográfico
-Personas naturales y núcleos familiares bancarizados residentes en Lima Metropolitana, con edades entre los 25 y 52 años, pertenecientes a los niveles socioeconómicos A, B y C+. Este segmento se compone de profesionales dependientes e independientes con capacidad demostrada de pago y ahorro para la cuota inicial (del 10% al 30% del valor del inmueble), motivados por adquirir su primera vivienda o invertir en un activo inmobiliario patrimonial.
+- Solo el 13 % de la población tiene un nivel adecuado de educación financiera, el 46 % alcanza un nivel medio y el 41 % carece de ella; además, solo el 21 % pudo calcular un interés simple, operación previa a distinguir una Tasa Efectiva Anual (TEA) de una Tasa de Costo Efectivo Anual (TCEA).
 
-#### Sustento Estadístico y Problemática del Dominio
-- De acuerdo con el Instituto Peruano de Economía (IPE, 2024) y datos de la SBS (2025), más del 65% de los deudores hipotecarios en el Perú admite no comprender la diferencia matemática entre la Tasa Efectiva Anual (TEA) y la Tasa de Costo Efectivo Anual (TCEA), ni la forma en que los seguros obligatorios (desgravamen y multirriesgo del bien) incrementan la cuota mensual.
-- La asimetría informativa bancaria y la falta de simuladores independientes multientidad inducen a decisiones subóptimas de endeudamiento a 15, 20 o 25 años, donde el comprador desconoce el costo real acumulado de los intereses y el impacto de solicitar meses de gracia.
-- El 78% de los compradores potenciales manifiesta desconfianza frente a los simuladores de los propios bancos comerciales al percibir omisión de comisiones ocultas y poca flexibilidad para comparar ofertas entre distintas entidades financieras.
+- El seguro de desgravamen y los seguros contra todo riesgo del inmueble modifican la cuota mensual y el costo total del crédito; además, en 2025 se actualizaron las reglas de contratación del seguro de desgravamen (Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones \[SBS\], 2025), lo que añade una variable más que el comprador debe comparar.
 
-#### Articulación con la Solución CrediCasa
-CrediCasa empodera al deudor hipotecario mediante una aplicación web de autoservicio provista de:
-- Simulación transparente multimoneda con balance a cero comprobado matemáticamente, permitiendo al usuario ingresar el precio del inmueble, cuota inicial, plazo y tasa para computar de inmediato su plan de amortización.
-- Desglose transparente e inalterable de amortización de capital, intereses, seguro de desgravamen y seguro multirriesgo según los estándares de la SBS.
-- Visualización de indicadores financieros de decisión de inversión: cálculo del Valor Actual Neto (VAN) y la Tasa Interna de Retorno (TIR) evaluados estrictamente desde la perspectiva del deudor, facilitando la comparación técnica entre múltiples propuestas bancarias antes de asumir un compromiso crediticio a largo plazo.
+- Evaluar si un período de gracia parcial o total resulta financieramente conveniente a largo plazo, o si representa una capitalización onerosa de intereses sobre el saldo adeudado, exige cálculos que superan el nivel de educación financiera descrito.
 
-<div style="page-break-after: always;"></div>
+- Como hipótesis a validar en las entrevistas del Capítulo II, se plantea la frustración por la discrepancia entre los simuladores bancarios genéricos de internet y la hoja de liquidación final entregada por los funcionarios bancarios al momento del cierre contractual.
 
-<a id="capítulo-ii-requirements-elicitation--analysis"></a>
+**Articulación con la Solución CrediCasa**
+
+CrediCasa entrega al comprador de vivienda una plataforma transparente, auditable e interactiva. El usuario no solo simula su cuota bajo el método francés tradicional en soles o dólares, sino que comprende la arquitectura de su deuda: visualiza la evolución del saldo insoluto, experimenta el efecto de capitalizaciones de tasas nominales a efectivas, proyecta periodos de gracia y analiza de manera comprensible el Valor Actual Neto (VAN) y la Tasa Interna de Retorno (TIR) de su financiamiento desde su propia perspectiva como deudor. Adicionalmente, cuenta con tooltips y asistentes contextuales en cada campo financiero, mitigando la brecha de conocimiento y empoderando al ciudadano en la negociación de su crédito hipotecario.
+
+**Fuentes de referencia:**
+
+- Agencia Andina. (2023, 20 de marzo). SBS: 46% de población cuenta con nivel medio de educación financiera. https://andina.pe/agencia/noticia-sbs-46-poblacion-cuenta-nivel-medio-educacion-financiera-933465.aspx
+
+- Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones. (2025, 12 de marzo). Resolución SBS N.° 00890-2025: Modifica los Reglamentos de Gestión de Conducta de Mercado del Sistema Financiero y del Sistema de Seguros en materia de seguro de desgravamen. Diario Oficial El Peruano. https://busquedas.elperuano.pe/dispositivo/NL/2378225-1
+
+**Segmento 2: Empresas Inmobiliarias y Promotoras de Vivienda**
+
+**Definición y Perfil Demográfico**
+
+Este segmento comprende a empresas medianas y grandes dedicadas al desarrollo inmobiliario, construcción y comercialización de proyectos de vivienda multifamiliar en distritos de Lima Top y Lima Moderna (Miraflores, San Isidro, Surco, Jesús María, Magdalena, Lince y San Miguel). El perfil del usuario operativo corresponde a jefes de ventas, ejecutivos comerciales y asesores inmobiliarios de entre 26 y 52 años, orientados al cumplimiento de metas de colocación mensual, habituados al uso de CRMs de ventas pero limitados tecnológicamente al manejo de hojas de cálculo aisladas para confeccionar cotizaciones crediticias preliminares.
+
+**Sustento Estadístico y Problemática del Dominio**
+
+El mercado de vivienda nueva en Lima Metropolitana se encuentra impulsado en buena medida por el financiamiento hipotecario y los programas del Fondo MIVIVIENDA. Según la Cámara Peruana de la Construcción (CAPECO), la venta de viviendas en Lima Metropolitana creció 23.3 % en 2024, impulsada por la vivienda social, y el segmento Mivivienda lideró con un alza de 31.0 % (Agencia Andina, 2025); en diciembre de 2025, las operaciones del Fondo Mivivienda aumentaron 24.2 % frente al mismo mes de 2024 (Domínguez Domínguez, 2026). Del lado de la oferta crediticia, cuatro bancos concentran más del 90 % de las colocaciones de la banca comercial en este rubro, y la principal barrera de acceso al Nuevo Crédito MIVIVIENDA es la calificación como sujeto de crédito (Espinoza Benza et al., 2024). Por ello, los desarrolladores inmobiliarios dependen de que la evaluación crediticia de sus clientes avance a tiempo, y el embudo de conversión de sus salas de venta enfrenta las siguientes fricciones:
+
+- Parte de las intenciones de reserva puede cancelarse en las primeras semanas cuando la calificación crediticia del cliente no se obtiene oportunamente; este efecto se plantea como hipótesis a validar con las entrevistas del Capítulo II.
+
+- Los asesores comerciales carecen de herramientas para simular estructuras complejas requeridas por el cliente (como financiamientos con períodos de gracia o amortización extraordinaria) en el momento exacto de la visita, perdiendo el impulso de compra.
+
+- Existe desconexión entre la lista de precios y cotizaciones de la promotora y las políticas de evaluación de las entidades financieras de crédito hipotecario.
+
+**Articulación con la Solución CrediCasa**
+
+CrediCasa proporciona a este segmento un módulo especializado de gestión comercial que permite a los asesores inmobiliarios simular planes de crédito personalizados en presencia del cliente en menos de tres minutos. Al estar configurado con parámetros financieros vigentes (normativa SBS, tipos de tasa, seguros obligatorios y opciones de gracia total/parcial), el asesor emite cotizaciones verificables con cálculo de TCEA y cuota final exacta, permitiendo formalizar pre-calificaciones y reservas comerciales de manera inmediata y reduciendo la tasa de deserción en preventa.
+
+**Fuentes de referencia:**
+
+- Agencia Andina. (2025, 8 de marzo). Sector construcción arranca el 2025 con crecimiento de 17.9%. https://andina.pe/agencia/noticia-sector-construccion-arranca-2025-crecimiento-179-1021545.aspx
+
+- Domínguez Domínguez, S. (2026, 9 de febrero). Guido Valdivia: Sector construcción seguirá en expansión este año y crecería 3% \[Entrevista\]. El Peruano. https://www.elperuano.pe/noticia/288847-guido-valdivia-sector-construccion-seguira-en-expansion-este-ano-y-creceria-3-entrevista
+
+- Espinoza Benza, Á., Rossbach, A., Silva, P., Lew, S., Márquez, J., Tórcida, I., Ruiz, A., Ruiz, F. de J., Porcuna, Á., Ceballos, F., & Amico, C. (2024). Cadena de valor de la vivienda en Perú: Diagnóstico sectorial y estrategias para mejorar el acceso a una vivienda adecuada (Nota Técnica N.° IDB-TN-02729). Banco Interamericano de Desarrollo. https://publications.iadb.org/publications/spanish/document/Cadena-de-Valor-de-la-Vivienda-en-Peru-diagnostico-sectorial-y-estrategias-para-mejorar-el-acceso-a-la-vivienda-adecuada.pdf
+
 # Capítulo II: Requirements Elicitation & Analysis
 
-Se consideran dos segmentos objetivo: Comprador, personas que buscan financiar una vivienda en Lima Metropolitana; e Inmobiliaria/Banca, segmento profesional que abarca la preparación de cotizaciones por la inmobiliaria y la evaluación por la banca.
+Este capítulo desarrolla el análisis de necesidades de CrediCasa, producto de FidiaCorp, a partir de la problemática y las hipótesis del capítulo I. Comprende el análisis competitivo, el diseño de entrevistas y la identificación de necesidades de los usuarios en el proceso de simulación y cotización de créditos hipotecarios.
 
-Estado de la investigación: el análisis competitivo utiliza fuentes públicas consultadas el 10 de septiembre de 2026. Los perfiles, tareas y escenarios son modelos preliminares basados en el capítulo I; su contraste con usuarios se realizará durante la ejecución de las entrevistas.
+Se consideran dos segmentos objetivo: **Comprador**, personas que buscan financiar una vivienda en Lima Metropolitana, e **Inmobiliaria/Banca**, asesores inmobiliarios, responsables comerciales y ejecutivos hipotecarios. Dentro del segundo segmento se distinguen responsabilidades: la inmobiliaria prepara propuestas y acompaña la venta; la banca evalúa y decide sobre el otorgamiento del crédito.
+
+**Estado de la investigación: el análisis competitivo utiliza fuentes públicas consultadas el 10 de septiembre de 2026. Se incorporan dos registros de entrevistas con enlaces a sus grabaciones; el reclutamiento restante y la validación de los modelos continúan pendientes. Las personas y mapas mantienen su condición preliminar. Los porcentajes del capítulo I no representan resultados obtenidos por esta muestra.**
 
 ## 2.1. Competidores
 
-CrediCasa participa en el espacio de simulación, comparación y preparación de propuestas de crédito hipotecario para vivienda en Lima Metropolitana. Sus alternativas actuales comprenden herramientas digitales especializadas, simuladores de entidades financieras y procesos tradicionales con hojas de cálculo.
+CrediCasa participa en el espacio de simulación, comparación y preparación de propuestas hipotecarias. Se identifican tres alternativas relevantes:
 
-- **Comparabien:** competidor directo en comparación de financiamiento. Su formulario hipotecario permite variar moneda, valor de la vivienda, inicial y plazo, y presenta una lista de productos ordenados por cuota estimada o TCEA. No ofrece simulación detallada de cuotas dobles, períodos de gracia ni integración con promotoras.
-- **BCP:** competidor indirecto mediante la simulación de sus propios productos. Su herramienta permite variar inicial, plazo y tipo de cuota, e informa cuota referencial, TEA y TCEA. Su alcance está limitado a sus propias condiciones y requiere derivación a sus canales comerciales.
-- **BBVA Perú:** competidor indirecto mediante su oferta y simulación hipotecaria. Publica un flujo de estimación con requisitos y tasas referenciales para sus productos. Mantiene las mismas limitaciones de ecosistema cerrado y cálculo dependiente de sus políticas internas.
+- **Comparabien:** competidor directo en comparación de financiamiento. Su formulario hipotecario permite indicar moneda, valor del inmueble, inicial, plazo e ingresos, y presenta un recorrido de comparación, elección y solicitud. [<u>Fuente: Comparabien</u>](https://comparabien.com.pe/creditos-hipotecarios).
 
-Las hojas de cálculo y la coordinación por correo o mensajería se consideran sustitutos informales relevantes en las salas de venta.
+- **BCP:** competidor indirecto mediante la simulación de sus propios productos. Su herramienta permite variar inicial, plazo y tipo de cuota; señala que los resultados son referenciales y que el crédito está sujeto a evaluación. [<u>Fuente: simulador hipotecario BCP</u>](https://www.viabcp.com/creditos/bmo-credito-hipotecario/simulador-credito-hipotecario).
+
+- **BBVA Perú:** competidor indirecto mediante su oferta y simulación hipotecaria. Publica un flujo de estimación y contacto con ejecutivos, así como opciones de cuotas dobles y períodos de gracia según las condiciones del producto. [<u>Fuente: Hipotecario BBVA</u>](https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html).
+
+Las hojas de cálculo y la coordinación por correo o mensajería se consideran sustitutos operativos planteados en el capítulo I. Su uso efectivo y sus limitaciones se contrastarán en entrevistas.
 
 ### 2.1.1. Análisis competitivo
 
-Competitive Analysis Landscape. El análisis busca identificar oportunidades para combinar comprensión del costo para el Comprador y agilidad en la cotización para Inmobiliaria/Banca.
+El análisis busca identificar oportunidades para combinar comprensión del financiamiento y continuidad del trabajo comercial. Las capacidades de CrediCasa son propuestas. Las limitaciones de los competidores describen el alcance observado en sus páginas públicas, no una auditoría de sus sistemas internos.
 
-| Dimensión | CrediCasa — propuesta | Comparabien | BCP | BBVA Perú |
-|---|---|---|---|---|
-| Perfil | Plataforma de simulación y estructuración hipotecaria independiente con desglose normativo y enfoque multientidad. | Comparador de productos financieros. | Entidad financiera con simulación propia de créditos hipotecarios. | Entidad financiera con simulación y asesoría para sus productos. |
-| Mercado objetivo | Comprador e Inmobiliaria/Banca. | Personas que comparan alternativas de crédito. | Personas interesadas en financiamiento BCP. | Personas interesadas en financiamiento BBVA. |
-| Precios y condiciones | Acceso libre para Comprador en simulación referencial; esquema propuesto para inmobiliarias por uso y servicios de integración. | Gratuito para el usuario; ingresos por referenciación y publicidad. | Costo incorporado en los productos de crédito de la entidad. | Costo incorporado en los productos de crédito de la entidad. |
-| Modelo de amortización | Método francés vencido con balance a cero comprobado; soporta cuotas simples, dobles, gracia total y parcial, y cuota balón. | Cuota estimada; no detalla fórmulas de amortización periódica. | Cronograma referencial basado en sus políticas y producto elegido. | Cronograma referencial basado en sus políticas y producto elegido. |
-| Transparencia de costos | Expone TCEA, TEA, desgravamen, multirriesgo, gastos y cronograma completo; incluye VAN y TIR desde la perspectiva del deudor. | Muestra cuota estimada y TCEA informada por las entidades; sin desglose de seguros ni flujos del deudor. | Informa cuota, TEA y TCEA de la alternativa simulada; desglose en cronograma preliminar. | Informa cuota, TEA y TCEA de la alternativa simulada; desglose en cronograma preliminar. |
-| Multimoneda y regímenes | PEN y USD; conversión entre tasa nominal y efectiva con capitalización configurable. | Opciones en PEN y USD con supuestos fijos por producto. | Simulaciones en PEN y USD para productos de la entidad. | Simulaciones en PEN y USD para productos de la entidad. |
-| Integración con el proceso comercial | Orientado a conectar la simulación del Comprador con la cotización de la inmobiliaria y derivación a entidades. | Redirige a formularios de solicitud o sitios de las entidades participantes. | Canaliza la solicitud a ejecutivos y agencias BCP. | Canaliza la solicitud a ejecutivos y agencias BBVA. |
-| Experiencia de usuario | Explicación interactiva de cuotas, indicadores de rentabilidad y escenarios comparativos en tiempo real. | Tabla comparativa ordenada por cuota o TCEA; navegación rápida. | Flujo guiado por pasos para clientes y no clientes BCP. | Flujo guiado por pasos integrado a la banca digital BBVA. |
+<table>
+<thead>
+<tr>
+<th colspan="5"><strong>Competitive Analysis Landscape</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2"><strong>¿Por qué llevar a cabo este análisis?</strong></td>
+<td colspan="3">Este análisis permite contrastar las capacidades, canales, modelos de acceso y brechas de las principales alternativas digitales de simulación y comparación hipotecaria en el Perú (Comparabien, BCP y BBVA Perú; Banco BBVA Perú, s.f.; Banco de Crédito del Perú, s.f.; Comparabien, s.f.), a fin de identificar oportunidades diferenciadoras para articular transparencia financiera (TCEA, VAN y TIR) con continuidad comercial B2B en CrediCasa.</td>
+</tr>
+<tr>
+<td><strong>Dimensión</strong></td>
+<td><strong>CrediCasa — propuesta</strong></td>
+<td><strong>Comparabien</strong></td>
+<td><strong>BCP</strong></td>
+<td><strong>BBVA Perú</strong></td>
+</tr>
+<tr>
+<td>Perfil</td>
+<td>Plataforma de simulación y estructuración hipotecaria.</td>
+<td>Comparador de productos financieros.</td>
+<td>Entidad financiera con simulación propia.</td>
+<td>Entidad financiera con simulación y asesoría propias.</td>
+</tr>
+<tr>
+<td>Mercado objetivo</td>
+<td>Comprador e Inmobiliaria/Banca.</td>
+<td>Personas que comparan alternativas de crédito.</td>
+<td>Personas interesadas en financiamiento BCP.</td>
+<td>Personas interesadas en financiamiento BBVA.</td>
+</tr>
+<tr>
+<td>Productos y servicios</td>
+<td>Escenarios, cronogramas, indicadores y cotizaciones versionadas.</td>
+<td>Comparación, selección y solicitud.</td>
+<td>Estimación hipotecaria y acceso a solicitud.</td>
+<td>Estimación y contacto comercial.</td>
+</tr>
+<tr>
+<td>Ventaja relevante</td>
+<td>Integración propuesta entre explicación financiera y preparación comercial.</td>
+<td>Consulta de alternativas desde un mismo formulario.</td>
+<td>Configuración de inicial, plazo y cuota simple o doble.</td>
+<td>Opciones de pago y acompañamiento comercial.</td>
+</tr>
+<tr>
+<td>Estrategias de marketing y canales</td>
+<td>Web y móvil propuestas; demostraciones y pilotos en salas de venta.</td>
+<td>Comparador web con llamadas a solicitar productos.</td>
+<td>Web con simulador y solicitud.</td>
+<td>Web con simulación y contacto con ejecutivos.</td>
+</tr>
+<tr>
+<td>Precios y costos</td>
+<td>SaaS B2B y referenciación planteados en el capítulo I; tarifas por validar.</td>
+<td>Formulario público; no se infiere su modelo comercial completo.</td>
+<td>Canal público asociado a contratación bancaria.</td>
+<td>Canal público asociado a contratación bancaria.</td>
+</tr>
+<tr>
+<td>Debilidad o límite observado</td>
+<td>Prototipo académico validado en entorno técnico, aún sin adopción comercial ni integración con APIs bancarias productivas.</td>
+<td>La página revisada no permite confirmar un flujo B2B de cotizaciones versionadas.</td>
+<td>El recorrido revisado corresponde a productos de la propia entidad.</td>
+<td>El recorrido revisado corresponde a productos de la propia entidad.</td>
+</tr>
+<tr>
+<td>Oportunidad para CrediCasa</td>
+<td>Unificar escenarios, explicación y seguimiento.</td>
+<td>Explorar mayor detalle y continuidad del trabajo del asesor.</td>
+<td>Comparar escenarios de distintas entidades con supuestos explícitos.</td>
+<td>Vincular opciones de pago con explicación de efectos y versiones.</td>
+</tr>
+</tbody>
+</table>
 
-Las descripciones de las alternativas se sustentan en las fuentes públicas enlazadas en la bibliografía y consultas a [Comparabien](https://comparabien.com.pe/creditos-hipotecarios), [BCP](https://www.viabcp.com/creditos/bmo-credito-hipotecario/simulador-credito-hipotecario) y [BBVA](https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html).
+Las descripciones de las alternativas se sustentan en las fuentes enlazadas en 2.1. Las oportunidades son interpretaciones del equipo; la ausencia de una función en una página no demuestra su inexistencia en el producto.
 
-#### Análisis SWOT de CrediCasa
+**Análisis SWOT de CrediCasa y competidores**
 
-| Componente | Análisis |
-|---|---|
-| Fortalezas propuestas | Especialización hipotecaria, cálculo explicable según método francés, soporte multimoneda, gracia total/parcial, cuotas dobles, evaluación de VAN y TIR del deudor, y articulación entre comprador e inmobiliaria. |
-| Debilidades | Marca nueva, recursos limitados y dependencia de que las condiciones ingresadas reflejen ofertas vigentes del mercado. |
-| Oportunidades | Complejidad percibida en la TCEA y desgravamen, necesidad de cotizaciones ágiles en inmobiliarias y demanda de herramientas independientes y transparentes. |
-| Amenazas | Cambios regulatorios o de tasas, acuerdos comerciales exclusivos entre inmobiliarias y bancos, y simuladores propios con precalificación directa. |
+| **Componente SWOT** | **CrediCasa (FidiaCorp)** | **Comparabien** | **BCP** | **BBVA Perú** |
+| --- | --- | --- | --- | --- |
+| **Fortalezas** | Especialización hipotecaria, cálculo determinista explicable (TEA/TNA, TCEA, VAN, TIR), versionado inmutable y atención a comprador y asesor. | Alto reconocimiento como comparador web, tráfico orgánico consolidado y formulario rápido multientidad. | Líder en participación de mercado hipotecario peruano, alta confianza de marca y vínculo directo con evaluación crediticia. | Sólida oferta hipotecaria, opciones flexibles de pago (cuotas dobles y gracia) y red amplia de ejecutivos comerciales. |
+| **Debilidades** | Marca nueva, recursos acotados, dependencia de parámetros referenciales y ausencia actual de despliegue productivo con bancos reales. | Orientado a generación de leads B2C; no evidencia en su portal público un flujo B2B de cotizaciones versionadas ni exportación de cronogramas auditables. | Simulador limitado exclusivamente a productos propios y con resultados referenciales sin comparación multientidad. | Simulador restringido al portafolio propio del banco; no facilita comparar condiciones equivalentes frente a otras entidades. |
+| **Oportunidades** | Demanda de transparencia financiera bajo lineamientos SBS, digitalización de salas de venta inmobiliarias y comparación estandarizada de escenarios. | Incorporar mayor desglose financiero y herramientas de seguimiento para intermediarios inmobiliarios. | Integrar simuladores más transparentes y APIs abiertas con portales PropTech e inmobiliarias aliadas. | Profundizar herramientas interactivas de educación financiera y precalificación digital en tiempo real. |
+| **Amenazas** | Evolución de simuladores bancarios, cambios normativos de la SBS y resistencia inicial de asesores a sustituir hojas de cálculo locales. | Competencia de fintechs especializadas, comparadores de bancos y cambios en costos de adquisición de leads. | Entrada de soluciones fintech/proptech independientes que reduzcan la asimetría informativa en la elección del banco. | Alta competencia por tasas hipotecarias y mayor exigencia regulatoria en conducta de mercado y transparencia. |
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
-| Estrategia | Tácticas propuestas |
-|---|---|
-| Facilitar la comprensión | Desglosar capital, intereses, seguros y gastos; explicar la diferencia entre TEA y TCEA; advertir supuestos del cronograma; mostrar VAN y TIR del deudor con indicaciones claras para su interpretación. |
-| Comparar escenarios equivalentes | Mostrar monto, moneda, plazo, fecha y fuente de los parámetros; advertir si una oferta incluye o no gastos obligatorios; mantener visibles las diferencias al modificar variables. |
-| Articular al Comprador con la Inmobiliaria | Permitir que el comprador comparta su simulación; que el asesor prepare una propuesta referencial reutilizando los datos sin reingresarlos; y emitir cotizaciones identificables con versión y fecha. |
-| Delimitar la simulación frente a la aprobación | Indicar que los resultados son referenciales y dependen de la evaluación de la entidad; no declarar preaprobaciones crediticias sin integración formal verificada. |
-| Mantener parámetros comprobables | Registrar fecha y procedencia de tasas, seguros y comisiones; advertir vigencia antes de calcular; documentar la convención de días utilizada en el cálculo. |
+| **Estrategia** | **Tácticas propuestas** |
+| --- | --- |
+| Facilitar la comprensión | Desglosar capital, intereses, seguros y gastos; incorporar ayudas y gráficos de saldo. |
+| Comparar escenarios equivalentes | Mostrar monto, moneda, plazo, fecha y fuente; señalar diferencias de supuestos. |
+| Agilizar la cotización | Reutilizar datos del inmueble y generar propuestas exportables y versionadas. |
+| Construir confianza | Conservar entradas y reglas; contrastar cronogramas con casos de referencia. |
+| Facilitar la adopción | Realizar pilotos y recoger necesidades diferenciadas de inmobiliaria y banca. |
 
-El énfasis en explicar el costo se sustenta en la orientación de la SBS: la TCEA refleja el costo total incorporando intereses, comisiones y gastos aplicables.
+El énfasis en explicar el costo se sustenta en la orientación de la SBS: la TCEA incorpora intereses, comisiones y gastos y se distingue de la tasa de interés. [<u>Fuente: SBS, Aprende sobre créditos</u>](https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/aprende-sobre-creditos).
 
 ## 2.2. Entrevistas
 
 ### 2.2.1. Diseño de entrevistas
 
-**Objetivo general:** comprender cómo ambos segmentos buscan, elaboran, comparan y explican propuestas hipotecarias; identificar dudas sobre amortización, seguros, gracia y TCEA; y levantar requerimientos para el motor financiero y la experiencia de simulación.
+**Objetivo general:** comprender cómo ambos segmentos buscan, elaboran, comparan y explican propuestas hipotecarias, identificando obstáculos y criterios de decisión antes de validar CrediCasa.
 
-Se realizarán entrevistas semiestructuradas de 30 a 40 minutos, presenciales o virtuales con grabación consentida.
+Se realizarán entrevistas semiestructuradas de 30 a 40 minutos, presenciales o virtuales, mediante selección intencional. La guía exige de tres a cinco entrevistas por segmento. Se planifican tres compradores (COM-01 a COM-03) y tres profesionales de Inmobiliaria/Banca (INM-01 a INM-03): dos asesores o responsables inmobiliarios y un ejecutivo hipotecario. Esta distribución profesional es una propuesta de reclutamiento; Daniel representa al asesor inmobiliario y las respuestas de banca se analizarán por separado. La muestra es exploratoria y no representa estadísticamente al mercado.
 
-| Segmento | Criterios de selección | Variación buscada | Objetivo específico |
-|---|---|---|---|
-| Comprador | Mayor de edad, vinculado a Lima Metropolitana, en búsqueda activa o con crédito contratado hace menos de 24 meses; dependiente o independiente. | Etapa de compra, trabajo dependiente o independiente, ingresos fijos o variables, y nivel de conocimiento financiero. | Identificar dudas, información necesaria, fuentes consultadas y dificultades para comparar alternativas y entender pagos. |
-| Inmobiliaria/Banca | Profesional que cotiza, asesora o evalúa créditos hipotecarios en Lima Metropolitana (asesores inmobiliarios, ejecutivos bancarios). | Inmobiliarias y bancos; responsabilidades comerciales y de evaluación crediticia; herramientas utilizadas (Excel vs. sistemas propios). | Reconstruir procesos, controles y traspasos; registrar parámetros utilizados; identificar demoras y errores frecuentes en salas de venta. |
+| **Segmento** | **Criterios de selección** | **Variación buscada** | **Objetivo específico** |
+| --- | --- | --- | --- |
+| Comprador | Mayor de edad, vinculado a Lima Metropolitana, buscando financiamiento o con una cotización hipotecaria solicitada en los últimos doce meses. | Etapa de compra, trabajo dependiente o independiente y familiaridad financiera. | Identificar dudas, información necesaria y criterios de comparación. |
+| Inmobiliaria/Banca | Profesional que cotiza, asesora o evalúa créditos hipotecarios en Lima Metropolitana, con al menos seis meses en estas tareas. | Inmobiliarias y bancos; responsabilidades comerciales y de evaluación. | Reconstruir procesos, controles y traspasos de información. |
 
-#### Procedimiento y Fases de la Entrevista
+**Procedimiento**
 
-| Momento | Duración orientativa | Intervención del entrevistador |
-|---|---|---|
-| Apertura y consentimiento | 3 minutos | Explicar propósito académico y confidencialidad; solicitar consentimiento para grabar y transcribir. |
-| Contexto personal o profesional | 5 minutos | Recoger la ficha de contexto y la experiencia con financiamiento hipotecario. |
-| Exploración de la experiencia real | 15 minutos | Preguntar por un caso reciente: búsqueda, preparación, dudas, comparación y decisiones. |
-| Reacción ante el concepto CrediCasa | 10 minutos | Presentar el concepto; observar la interpretación de una simulación ficticia; recoger utilidad percibida y observaciones. |
-| Cierre y prioridades | 2 minutos | Preguntar qué aspecto es imprescindible y cuál no usarían; agradecer la participación. |
+1.  Explicar el propósito académico y solicitar consentimiento para participar, grabar y compartir la evidencia en YouTube para la entrega. Si no se autoriza, la conversación solo podrá utilizarse como exploración con permiso; no cubrirá el requisito de entrevista registrada en video.
 
-#### Guion de preguntas para Comprador
+2.  Registrar código, nombres, apellidos, edad, distrito, segmento, rol y contexto de experiencia, con autorización para incluirlos en el informe. No solicitar claves ni copias de documentos identificatorios.
 
-1. Cuéntanos cómo fue la última vez que buscaste financiamiento para una vivienda. ¿En qué etapa estás actualmente?
-2. ¿Cómo determinaste la cuota inicial y el pago mensual que podrías asumir?
-3. ¿Qué bancos, simuladores u otras herramientas consultaste y qué hiciste con sus resultados?
-4. ¿Qué información comparaste entre propuestas? ¿Qué datos te faltaron?
-5. ¿Cómo interpretaste la tasa y la cuota recibidas? ¿Qué entendiste por TEA y TCEA?
-6. ¿Qué conceptos adicionales aparecieron y cuáles necesitaste que te explicaran?
-7. ¿Recibiste opciones con cuotas dobles, balón o gracia? ¿Cómo las evaluaste?
-8. ¿Encontraste diferencias entre una simulación y una propuesta posterior? ¿Cómo las manejaste?
-9. ¿Cómo guardaste o compartiste alternativas con quienes participan en tu decisión?
+3.  Preguntar primero por una experiencia reciente sin presentar la solución, para reducir respuestas inducidas.
+
+4.  Presentar después el concepto o prototipo y observar una tarea breve. Separar opiniones de comportamientos observados.
+
+5.  Cerrar con prioridades y dudas. Conservar evidencias anonimizadas con acceso controlado y publicar solo extractos autorizados.
+
+**Guion de conducción**
+
+| **Momento** | **Duración orientativa** | **Intervención del entrevistador** |
+| --- | --- | --- |
+| Apertura y consentimiento | 3 minutos | «Somos estudiantes y buscamos comprender cómo se comparan o preparan propuestas hipotecarias. ¿Nos autorizas a grabar y compartir la entrevista como evidencia académica en YouTube?» Explicar previamente qué datos y fragmentos se incluirán. |
+| Contexto personal o profesional | 5 minutos | Recoger la ficha de contexto y la experiencia reciente que se reconstruirá. |
+| Experiencia real | 15–20 minutos | Seguir las preguntas del segmento y profundizar en ejemplos, herramientas, dificultades y decisiones. |
+| Concepto y tarea exploratoria | 5–8 minutos | Presentar CrediCasa después de explorar el problema. Usar material ficticio preparado por el equipo y registrar las reacciones espontáneas. |
+| Cierre | 2–4 minutos | «¿Qué dificultad sería más importante resolver? ¿Qué no te preguntamos y deberíamos conocer?» Confirmar qué evidencia se puede compartir. |
+
+El guion organiza las preguntas del entrevistador. Cada participante responderá desde su experiencia; los ensayos internos y las tareas con datos ficticios se identificarán como tales y se separarán de las entrevistas de investigación.
+
+**Ficha de contexto y preguntas complementarias para ambos segmentos**
+
+- ¿Qué edad tienes, en qué distrito resides y a qué te dedicas? ¿Cómo describirías tu experiencia con créditos hipotecarios?
+
+- Si deseas compartirlo: ¿con qué género te identificas, cuál es tu estado civil y con quiénes tomas decisiones de vivienda o de presupuesto familiar?
+
+- ¿Qué dispositivos y canales digitales utilizas para buscar, guardar y compartir información financiera?
+
+- ¿Qué herramientas o marcas consultas habitualmente y por qué? ¿Qué personas o fuentes influyen en tus decisiones?
+
+- ¿Cómo prefieres evaluar una alternativa: revisar detalles por tu cuenta, conversar con alguien o combinar ambas opciones? Cuéntanos un ejemplo.
+
+- Para profesionales: ¿cuánto tiempo llevas en tu rol y qué partes de una cotización dependen de ti o de otra persona?
+
+Se registrará «prefiere no responder» cuando corresponda, sin completar datos por suposición. Como repreguntas neutrales se usarán «¿qué ocurrió después?», «¿puedes dar un ejemplo reciente?», «¿cómo lo resolviste?» y «¿qué información te faltó?».
+
+**Preguntas para Comprador**
+
+1.  Cuéntanos cómo fue la última vez que buscaste financiamiento para una vivienda. ¿En qué etapa estás?
+
+2.  ¿Cómo determinaste la cuota inicial y el pago mensual que podrías asumir?
+
+3.  ¿Qué bancos, simuladores u otras herramientas consultaste y qué hiciste con sus resultados?
+
+4.  ¿Qué información comparaste entre propuestas? ¿Qué datos te faltaron?
+
+5.  ¿Cómo interpretaste la tasa y la cuota recibidas? ¿Qué entendiste por TEA y TCEA?
+
+6.  ¿Qué conceptos adicionales aparecieron y cuáles necesitaste que te explicaran?
+
+7.  ¿Recibiste opciones con cuotas dobles, balón o gracia? ¿Cómo las evaluaste?
+
+8.  ¿Encontraste diferencias entre una simulación y una propuesta posterior? ¿Cómo las aclaraste?
+
+9.  ¿Cómo guardaste o compartiste alternativas con quienes participan en tu decisión?
+
 10. ¿Qué te hizo avanzar, detenerte o descartar una oferta? Describe un caso.
+
 11. ¿Qué respaldo necesitarías para confiar en un simulador independiente?
+
 12. Tras revisar CrediCasa, ¿qué parte te resultaría útil y cuál no usarías? ¿Por qué?
 
-**Tarea exploratoria del Comprador:** presentar dos propuestas ficticias con igual moneda, monto y plazo pero distinta cuota y TCEA; observar si identifica los componentes que explican la diferencia y qué información adicional solicita.
+**Tarea exploratoria del Comprador:** presentar dos propuestas ficticias con igual moneda, monto y plazo, pero distintos intereses y gastos. Pedir que explique qué pagaría, qué incluye cada alternativa y qué consultaría antes de decidir. Registrar dudas y ayuda requerida.
 
-#### Guion de preguntas para Inmobiliaria/Banca
+**Preguntas para Inmobiliaria/Banca**
 
-1. ¿Cuál es su rol y en qué etapas de la operación participa?
-2. Describa la última cotización que preparó o revisó, desde la solicitud hasta la respuesta al comprador.
-3. ¿Qué datos recibe del comprador y del inmueble? ¿Cuáles suelen faltar?
-4. ¿Qué herramientas utiliza y dónde vuelve a ingresar la misma información?
-5. ¿De dónde obtiene tasas, seguros y condiciones? ¿Cómo comprueba su vigencia?
-6. ¿Cómo maneja monedas distintas, gracia o pagos extraordinarios?
-7. ¿Qué revisa antes de entregar una propuesta y quién valida el resultado?
-8. ¿Qué dudas repiten los compradores y cómo las explica?
-9. ¿En qué etapas se producen esperas o correcciones? Describa un caso reciente.
+1.  ¿Cuál es su rol y en qué etapas de la operación participa?
+
+2.  Describa la última cotización que preparó o revisó, desde la solicitud hasta la entrega.
+
+3.  ¿Qué datos recibe del comprador y del inmueble? ¿Cuáles suelen faltar?
+
+4.  ¿Qué herramientas utiliza y dónde vuelve a ingresar la misma información?
+
+5.  ¿De dónde obtiene tasas, seguros y condiciones? ¿Cómo comprueba su vigencia?
+
+6.  ¿Cómo maneja monedas distintas, gracia o pagos extraordinarios?
+
+7.  ¿Qué revisa antes de entregar una propuesta y quién valida el resultado?
+
+8.  ¿Qué dudas repiten los compradores y cómo las explica?
+
+9.  ¿En qué etapas se producen esperas o correcciones? Describa un caso reciente.
+
 10. ¿Cómo comunica la diferencia entre simulación, cotización y aprobación crediticia?
-11. ¿Cómo conserva versiones, identifica responsables y comparte información con la banca?
-12. ¿Qué requisitos de acceso, exportación o integración necesita para adoptar una herramienta como CrediCasa?
+
+11. ¿Cómo conserva versiones, identifica responsables y comparte información con la otra organización?
+
+12. ¿Qué requisitos de acceso, exportación o integración necesita para adoptar una herramienta?
+
 13. ¿Qué condiciones justificarían contratar CrediCasa y quién tomaría esa decisión?
+
 14. Tras revisar el concepto, ¿qué parte no encaja con su trabajo?
 
-**Tarea exploratoria de Inmobiliaria/Banca:** entregar datos ficticios de un inmueble y un comprador, solicitar una propuesta y luego cambiar el plazo. Observar preparación, comprobación, explicación y conservación de ambas versiones.
+**Repreguntas por rol:** consultar a la inmobiliaria cómo vincula la propuesta con el inmueble y la reserva; a la banca, qué información necesita para evaluar y qué condiciones solo puede confirmar dentro de su proceso autorizado.
+
+**Tarea exploratoria de Inmobiliaria/Banca:** entregar datos ficticios de un inmueble y un comprador, solicitar una propuesta y luego cambiar el plazo. Observar preparación, comprobación, explicación y conservación de ambas versiones. Comparar con el proceso habitual cuando pueda demostrarse sin revelar datos de clientes.
 
 ### 2.2.2. Registro de entrevistas
 
-El registro de grabaciones, transcripciones y consentimientos se realizará durante la ejecución de las entrevistas. La tabla organiza las sesiones previstas y no acredita entrevistas realizadas.
+El registro reúne las fichas de Carlos y Wen con enlaces de video. Su incorporación no cubre todavía la muestra prevista de tres participantes por segmento ni acredita una entrevista con un ejecutivo bancario. La revisión de consentimientos, fechas, marcas de tiempo y la codificación completa se consolida con las grabaciones.
 
-| Códigos previstos | Segmento y rol | Sesiones | Estado | Evidencia |
-|---|---|---|---|---|
-| COM-01 a COM-04 | Comprador | 4 | Pendientes de reclutamiento y ejecución | Sin evidencia disponible. |
-| INM-01 a INM-02 | Inmobiliaria/Banca — asesor o responsable inmobiliario | 2 | Pendientes de reclutamiento y ejecución | Sin evidencia disponible. |
-| BAN-01 a BAN-02 | Inmobiliaria/Banca — ejecutivo hipotecario | 2 | Pendientes de reclutamiento y ejecución | Sin evidencia disponible. |
+| **Códigos previstos** | **Segmento y rol** | **Sesiones** | **Estado** | **Evidencia** |
+| --- | --- | --- | --- | --- |
+| COM-01 | Comprador | 1 | Registro descrito | Ficha y enlace de Carlos. |
+| COM-02 | Comprador | 1 prevista | Pendiente de ejecución | Sin ficha desarrollada en este corte. |
+| COM-03 | Comprador | 1 prevista | Pendiente de ejecución | Sin ficha desarrollada en este corte. |
+| INM-01 | Inmobiliaria/Banca — asesor inmobiliario | 1 | Registro descrito | Ficha y enlace de Wen. |
+| INM-02 | Inmobiliaria/Banca | 1 prevista | Pendiente de ejecución | Sin ficha desarrollada en este corte. |
+| INM-03 | Inmobiliaria/Banca — ejecutivo hipotecario | 1 prevista | Pendiente | Sin ficha desarrollada en este corte. |
 
-Por sesión se registrarán código, nombres y apellidos autorizados, edad, distrito, fecha, entrevistador, duración, rol, consentimiento, captura de un cuadro del video, URL de YouTube y tiempo de inicio de la entrevista. También se redactará un resumen descriptivo de las principales respuestas y se conservarán marcas de tiempo para cada hallazgo. Los datos de contacto se mantendrán separados del informe público. Está disponible la [plantilla de registro y análisis](Resources/avance-1/plantilla-entrevistas.md) para completar con las sesiones reales.
+Por sesión se registrarán código, nombres y apellidos autorizados, edad, distrito, fecha, entrevistador, duración, rol, consentimiento, captura de un cuadro del video, URL de YouTube y tiempo de inicio de la entrevista. También se redactará un resumen descriptivo de las principales respuestas y se conservarán marcas de tiempo para cada hallazgo. Los datos de contacto se mantendrán separados del informe público.
 
-#### Entrevistado #1
+**Entrevistado \#1 – segmento 1**
 
 - **Sexo:** Masculino
+
 - **Edad:** 30 años
+
 - **Distrito en el que vive:** San Borja
+
 - **Ocupación:** Arquitecto
-- **Enlace de la entrevista:** [Ver grabación en YouTube](https://youtu.be/dxpYHIc_uVc)
+
+- **Link:** [<u>https://youtu.be/dxpYHIc_uVc</u>](https://youtu.be/dxpYHIc_uVc)
 
 **Resumen:**
+
 Carlos, arquitecto de 30 años residente en San Borja, compartió su experiencia durante la búsqueda de su primer crédito hipotecario para financiar un departamento en planos. Carlos señaló que el proceso resultó pesado y confuso debido a la falta de transparencia bancaria, las letras pequeñas y cargos imprevistos como los seguros de desgravamen y del inmueble. Aunque él define de forma autónoma el diseño y la ubicación por su profesión, consulta el presupuesto con su familia, fijando como meta dar un 20% de cuota inicial y no comprometer más del 30% de sus ingresos mensuales. Para evaluar opciones, utilizó simuladores web (BCP y Scotiabank) y armó comparativas en Excel; sin embargo, experimentó frustración al ver que la cuota real en agencia se elevó notablemente frente a la simulación inicial por su perfil de riesgo. Además, descartó ofertas con cuotas dobles o condiciones atadas a otros productos financieros debido a la variabilidad de sus ingresos por proyectos. Finalmente, Carlos destacó que para confiar en un simulador independiente este debería estar respaldado por la SBS y presentar desgloses gráficos precisos del destino del dinero mes a mes.
+
+**Entrevistado \#2 – segmento 2**
+
+- **Sexo:** Femenino
+
+- **Edad: no consignada por inconsistencia entre las fichas disponibles.**
+
+- **Distrito en el que vive:** Miraflores
+
+- **Ocupación:** Arquitecta experta / Jefa de Proyectos y Ventas Inmobiliarias
+
+- **Link: [<u>https://youtu.be/THMsHq\_-tks</u>](https://youtu.be/THMsHq_-tks)**
+
+**Resumen:**
+
+Wen, arquitecta residente en Miraflores y actual Jefa de Proyectos y Ventas, compartió su experiencia diaria gestionando créditos hipotecarios desde la perspectiva comercial inmobiliaria. Señaló que su mayor frustración es la lentitud en la evaluación de los bancos, mencionando un caso reciente donde perdió una venta asegurada por una demora de 15 días en la respuesta del analista. Su flujo de trabajo actual presenta serias deficiencias operativas, ya que implica un "triple trabajo" manual: ingresar datos del cliente en el CRM, luego en hojas de Excel desactualizadas para simular cuotas con o sin periodos de gracia, y finalmente en los formularios del banco. Además, lidia constantemente con clientes que omiten sus verdaderas deudas y se molestan cuando la cuota final del banco es superior a la simulada debido a seguros y tasas de riesgo no contemplados. Wen destacó que, para adoptar y sustentar la contratación de una plataforma como CrediCasa ante su gerencia, la herramienta debe integrarse directamente con los bancos para eliminar el reingreso de datos, generar PDFs formales con el logo de su constructora y, sobre todo, garantizar que sus cálculos estén 100% sincronizados con la SBS para no poner en riesgo la reputación de la inmobiliaria por ofrecer tasas erróneas.
+
+El registro disponible comprende dos entrevistas con enlaces de video. Las sesiones COM-02, COM-03, INM-02 e INM-03 y las marcas de tiempo y capturas de las entrevistas no están incorporadas en esta versión.
 
 ### 2.2.3. Análisis de entrevistas
 
-Se aplicará codificación temática y agrupación por afinidad sobre notas y transcripciones. Cada hallazgo tendrá evidencia identificable, distinguirá declaraciones de conductas observadas e incluirá casos contradictorios. La recurrencia se expresará como número de participantes y porcentaje sobre el total de respuestas válidas del segmento para esa pregunta: `porcentaje = participantes con la característica / participantes con respuesta válida × 100`. Se indicarán las no respuestas y, dentro de Inmobiliaria/Banca, los resultados por rol. Los porcentajes describirán únicamente la muestra entrevistada, sin extrapolar al mercado.
+Se aplicará codificación temática y agrupación por afinidad sobre notas y transcripciones. Cada hallazgo tendrá evidencia identificable, distinguirá declaraciones de conductas observadas e incluirá casos contradictorios. La recurrencia se expresará como número de participantes y porcentaje sobre el total de respuestas válidas del segmento para esa pregunta: porcentaje = participantes con la característica / participantes con respuesta válida × 100. Se indicarán las no respuestas y, dentro de Inmobiliaria/Banca, los resultados por rol. Los porcentajes describirán únicamente la muestra entrevistada, sin extrapolar al mercado.
 
 **Comprador — hipótesis por contrastar**
 
-| ID | Hipótesis del capítulo I | Evidencia buscada | Necesidad candidata |
-|---|---|---|---|
+| **ID** | **Hipótesis del capítulo I** | **Evidencia buscada** | **Necesidad candidata** |
+| --- | --- | --- | --- |
 | HC-01 | La cuota aislada no permite comprender todos los pagos. | Interpretación espontánea y dudas sobre componentes. | Desglose comprensible de cuota, seguros y gastos. |
-| HC-02 | Comparar ofertas exige reconstruir datos dispersos. | Pasos y documentos de una comparación real; diferencias no advertidas. | Escenarios guardados con supuestos visibles y comparación estructurada. |
-| HC-03 | Quien busca crédito necesita respaldo antes de confiar en una simulación externa. | Fuentes consultadas, preguntas al asesor y dudas sobre cálculos. | Supuestos explícitos, respaldo metodológico y advertencia referencial. |
+| HC-02 | Comparar ofertas exige reconstruir datos de varias fuentes. | Pasos y documentos de una comparación reciente. | Escenarios guardados con supuestos visibles. |
+| HC-03 | El efecto de gracia y pagos extraordinarios es difícil de anticipar. | Explicación del cronograma antes y después de modificar condiciones. | Visualizar cambios en pagos, saldo y costo. |
 
 **Inmobiliaria/Banca — hipótesis por contrastar**
 
-| ID | Hipótesis del capítulo I | Evidencia buscada | Necesidad candidata |
-|---|---|---|---|
-| HI-01 | Reingresar información retrasa cotizaciones y provoca errores. | Secuencia, repeticiones y tiempos por ronda; errores corregidos. | Reutilizar datos y reducir pasos manuales en salas de venta. |
-| HI-02 | Identificar condiciones y versiones facilita explicar la propuesta. | Procedimiento de actualización y resolución de discrepancias con clientes o bancos. | Registrar fuente, fecha, parámetros y versión de cada cotización. |
-| HI-03 | El traspaso entre inmobiliaria y banco presenta demoras por datos incompletos. | Información faltante habitual y consultas previas a la evaluación formal. | Datos mínimos requeridos para derivar y estado visible de la solicitud. |
+| **ID** | **Hipótesis del capítulo I** | **Evidencia buscada** | **Necesidad candidata** |
+| --- | --- | --- | --- |
+| HI-01 | Reingresar información retrasa cotizaciones. | Secuencia, repeticiones y tiempos por rol. | Reutilizar datos y reducir pasos manuales. |
+| HI-02 | Identificar condiciones y versiones facilita revisar propuestas. | Procedimiento de actualización y resolución de discrepancias. | Registrar fuente, fecha, parámetros y responsable. |
+| HI-03 | El traspaso entre inmobiliaria y banca pierde contexto. | Casos de derivación y solicitudes de corrección. | Compartir una propuesta identificable con estado claro. |
 
-**Síntesis cruzada preliminar:** ambos segmentos necesitan comprender la misma propuesta. El Comprador para evaluar su compromiso financiero y la Inmobiliaria/Banca para explicarla con respaldo y derivarla sin reprocesos. La confirmación de necesidades candidatas se completará con los resultados de las entrevistas.
+**Síntesis cruzada preliminar:** ambos segmentos necesitan comprender la misma propuesta. El Comprador prioriza sus compromisos de pago; Inmobiliaria/Banca necesita preparar, revisar y explicar la información. Esta interpretación orienta el diseño y todavía no constituye un hallazgo de campo. Los resultados de asesores inmobiliarios y ejecutivos bancarios se conservarán diferenciados dentro del segmento.
+
+**Análisis preliminar (n = 1 por segmento).** Las dos entrevistas registradas en 2.2.2 permiten un primer contraste de las hipótesis a partir de sus resúmenes. Como todavía no se dispone de marcas de tiempo ni transcripciones, la evidencia se cita como resumen de la ficha y no como cita literal. Cada recurrencia se expresa sobre un participante por segmento (1/1) y no es generalizable hasta completar las seis entrevistas previstas (COM-01 a COM-03 e INM-01 a INM-03).
+
+**Comprador (COM-01, Carlos):**
+
+• HC-01, consistente (1/1): COM-01 describe cargos imprevistos (seguros de desgravamen y del inmueble) y una cuota real en agencia mayor que la simulada; la cuota aislada no le permitió anticipar el pago final.
+
+• HC-02, consistente (1/1): para comparar utilizó los simuladores web de BCP y Scotiabank y armó comparativas en Excel, es decir, reconstruyó datos de varias fuentes.
+
+• HC-03, sin evidencia directa (0/1): COM-01 descartó ofertas con cuotas dobles por la variabilidad de sus ingresos, pero su resumen no aborda la gracia ni los pagos extraordinarios; la hipótesis queda abierta.
+
+• Confianza: COM-01 condiciona su confianza en un simulador independiente al respaldo de la SBS y a desgloses gráficos mes a mes, lo que refuerza la necesidad candidata de HC-01.
+
+**Inmobiliaria/Banca (INM-01, Wen, asesora inmobiliaria):**
+
+• HI-01, consistente (1/1): describe un «triple trabajo» manual al ingresar los datos del cliente en el CRM, en hojas de Excel desactualizadas y en los formularios del banco.
+
+• HI-02, parcial (1/1): exige que los cálculos estén sincronizados con la SBS para no ofrecer tasas erróneas, lo que respalda registrar la fuente y vigencia de las condiciones; el resumen no aborda el manejo de versiones.
+
+• HI-03, consistente (1/1): relata una venta perdida por una espera de 15 días de la respuesta del analista y clientes que se molestan cuando la cuota final del banco supera la simulada por seguros y tasas de riesgo no contemplados.
+
+• Requisitos de adopción: integración directa con los bancos, PDF formal con el logo de la constructora y cálculos sincronizados con la SBS. La integración bancaria real queda fuera del MVP (adaptadores simulados, 5.3) y el PDF formal se atiende parcialmente con US22.
+
+Estas observaciones orientan la priorización de US19 a US22, pero no validan las hipótesis. La validación requiere las sesiones COM-02, COM-03, INM-02 e INM-03 (esta última con el ejecutivo hipotecario); los casos contradictorios se registrarán al completarlas.
+
+Cada hallazgo posterior incluirá identificador, evidencia, rol, interpretación, necesidad, prioridad y vínculo con las historias de usuario del capítulo III. Las hipótesis podrán confirmarse, modificarse o descartarse.
 
 ## 2.3. Needfinding
 
 Los siguientes artefactos sintetizan el capítulo I como modelos preliminares. Los perfiles son ficticios y sus comportamientos, emociones y frecuencias deberán contrastarse mediante entrevistas.
 
-Las fichas y mapas gráficos disponibles en `Resources` se incorporan como borradores. Las frases en primera persona, rasgos y cifras que contienen son ilustraciones o supuestos de diseño; solo las hipótesis explícitas del capítulo I constituyen afirmaciones del equipo.
+Las fichas y mapas gráficos disponibles en Resources se incorporan como borradores. Las frases en primera persona, rasgos y cifras que contienen son ilustraciones o supuestos de diseño; no constituyen testimonios ni mediciones. Falta validar su contenido y confirmar su elaboración en las herramientas exigidas: UXPressia para personas y empatía, Lucidchart/Miro para escenarios. La numeración actual conserva User Journey Mapping como sección adicional; Empathy Mapping y As-Is corresponden a los puntos 2.3.3 y 2.3.4 del cronograma.
 
 ### 2.3.1. User Personas
 
 Las fichas relacionan las necesidades candidatas HC-01 a HC-03 con el Comprador y HI-01 a HI-03 con el asesor inmobiliario. El análisis competitivo orienta la exploración de comparación y continuidad de cotizaciones. La relación con resultados de entrevistas se incorporará cuando existan evidencias; actualmente son proto-personas.
 
-#### Persona 1: Lucía Torres — Comprador
+**Persona 1: Lucía Torres — Comprador**
 
-**Resumen:** Ingeniera de 32 años con trabajo dependiente e ingresos fijos en Lima. Busca su primera vivienda, reúne ahorros para la inicial y evalúa cuotas mensuales con apoyo de familiares.
+![*Persona 2: Daniel Rojas — Inmobiliaria/Banca*](Resources/tf1/word-b790e9d375ab.png)
 
-**Objetivos:** Encontrar una cuota predecible, comprender qué incluye el pago mensual, comparar bancos sin recorrer agencias y conservar alternativas para consultar con su entorno.
+**Persona 2: Daniel Rojas — Inmobiliaria/Banca**
 
-**Frustraciones:** Simuladores que no explican seguros ni gastos; ofertas que parecen iguales pero tienen costos distintos; dificultad para saber si cumple los requisitos antes de solicitar evaluación.
-
-<div align="center">
-  <img src="Resources/userpseg_1.png" alt="User Persona 1: Lucía Torres" width="700">
-</div>
-
-#### Persona 2: Daniel Rojas — Inmobiliaria/Banca
-
-**Resumen:** Asesor de sala de ventas de 38 años en una promotora inmobiliaria de Lima. Atiende a compradores interesados, cotiza financiamientos con pautas de bancos aliados y deriva operaciones a ejecutivos hipotecarios.
-
-**Objetivos:** Responder cotizaciones rápidamente, explicar el pago sin discrepancias con el banco, reutilizar datos del inmueble y dar seguimiento a los prospectos interesados.
-
-**Frustraciones:** Reingresar los mismos datos en varias herramientas; parámetros desactualizados de tasas y seguros; compradores que desisten por no entender la cuota calculada.
-
-<div align="center">
-  <img src="Resources/userpseg_2.png" alt="User Persona 2: Daniel Rojas" width="700">
-</div>
+![Ilustración de CrediCasa](Resources/tf1/word-708afbefc73c.png)
 
 ### 2.3.2. User Task Matrix
 
-La matriz compara a Lucía (Comprador) y Daniel (asesor inmobiliario del segmento Inmobiliaria/Banca). Las tareas describen objetivos que pueden realizarse con herramientas actuales, antes de CrediCasa. La frecuencia es una estimación durante la búsqueda activa de Lucía y la jornada habitual de Daniel: alta, varias veces en ese contexto; media, en determinados momentos; baja, de manera puntual. La importancia refleja el impacto de resolver la tarea adecuadamente: alta, condiciona continuar; media, aporta valor pero admite alternativas; baja, complementaria.
+La matriz compara a Lucía (Comprador) y Daniel (asesor inmobiliario del segmento Inmobiliaria/Banca). Las tareas describen objetivos que pueden realizarse con herramientas actuales, antes de CrediCasa. La frecuencia es una estimación durante la búsqueda activa de Lucía y la jornada habitual de Daniel: **alta**, varias veces en ese contexto; **media**, en determinados momentos; **baja**, ocasional. La importancia es **alta** cuando la tarea condiciona la comparación o preparación de la propuesta y **media** cuando apoya una decisión específica. Ambas escalas están pendientes de validación.
 
-| Tarea | Lucía: frecuencia | Lucía: importancia | Daniel: frecuencia | Daniel: importancia |
-|---|---|---|---|---|
+| **Tarea** | **Lucía: frecuencia** | **Lucía: importancia** | **Daniel: frecuencia** | **Daniel: importancia** |
+| --- | --- | --- | --- | --- |
 | Registrar datos de inmueble y financiamiento | Media | Alta | Alta | Alta |
 | Modificar inicial, moneda o plazo | Alta | Alta | Alta | Alta |
-| Seleccionar tipo de tasa y período | Media | Media | Alta | Alta |
-| Incluir cuotas dobles o gracia | Baja | Media | Media | Alta |
-| Consultar desglose de la cuota y seguros | Alta | Alta | Alta | Alta |
-| Revisar cronograma de pagos periódico | Media | Alta | Media | Alta |
-| Consultar TCEA y costo total | Alta | Alta | Media | Alta |
-| Evaluar indicadores de rentabilidad (VAN, TIR) | Media | Media | Baja | Media |
-| Guardar escenarios para consultar después | Alta | Alta | Alta | Alta |
-| Comparar dos o más alternativas | Alta | Alta | Media | Alta |
-| Emitir o imprimir propuesta identificable | Baja | Media | Alta | Alta |
-| Derivar información a la entidad financiera | Baja | Alta | Alta | Alta |
+| Consultar condiciones financieras | Media | Alta | Alta | Alta |
+| Comparar escenarios | Alta | Alta | Alta | Alta |
+| Interpretar cuota, seguros, gastos y TCEA | Alta | Alta | Alta | Alta |
+| Revisar cronograma y saldo | Media | Alta | Alta | Alta |
+| Explorar gracia, cuotas dobles o balón | Baja | Media | Media | Alta |
+| Consultar VAN y TIR | Baja | Media | Media | Media |
+| Guardar y recuperar propuestas | Media | Alta | Alta | Alta |
+| Preparar y compartir una copia de la cotización | Baja | Media | Alta | Alta |
+| Derivar una propuesta para evaluación | Baja | Alta | Alta | Alta |
+| Revisar versiones y responsables | Baja | Media | Alta | Alta |
 
-**Lectura preliminar:** comparar alternativas, ajustar el financiamiento e interpretar los pagos reúnen alta importancia en ambos segmentos. Daniel ejecuta tareas de preparación y emisión con mayor frecuencia; Lucía concentra su esfuerzo en simulación, comparación y revisión del costo total.
+La aprobación crediticia pertenece al proceso de la banca y no se considera una tarea automática de CrediCasa. La relevancia de VAN y TIR se comprobará: su inclusión en el alcance del capítulo I no demuestra que sean los indicadores principales del usuario.
+
+**Lectura preliminar:** comparar alternativas, ajustar el financiamiento e interpretar los pagos reúnen frecuencia e importancia altas para ambas personas. Daniel necesitaría registrar datos, recuperar propuestas y revisar responsables con mayor frecuencia por la atención a varios compradores. Lucía realizaría esas tareas de forma ocasional durante su búsqueda. La coincidencia orienta la comparación y explicación del costo; las diferencias orientan la continuidad del trabajo comercial. Esta interpretación se revisará con las entrevistas.
 
 ### 2.3.3. User Journey Mapping
 
 Los recorridos describen la experiencia actual supuesta, previa a CrediCasa. Las oportunidades servirán de entrada al To-Be Scenario Mapping del capítulo III.
 
-#### Recorrido del Comprador (Lucía Torres)
+**Recorrido del Comprador**
 
-| Etapa | Acción y contacto | Emoción o pregunta prevista | Dolor supuesto | Oportunidad |
-|---|---|---|---|---|
-| Explorar vivienda | Consulta anuncios y visita proyectos. | Ilusión: ¿qué vivienda puedo financiar? | Precio desconectado de su presupuesto de cuota. | Relacionar precio, inicial y financiamiento estimado. |
-| Buscar crédito | Consulta páginas y bancos. | Incertidumbre sobre requisitos. | Información dispersa. | Reunir condiciones y fuentes en un solo lugar. |
-| Simular cuotas | Usa simuladores web. | Confusión ante la cuota informada. | Omisión de seguros y gastos adicionales. | Desglosar capital, intereses y seguros obligatorios. |
-| Comparar ofertas | Anota en hojas o capturas. | Duda: ¿cuál alternativa conviene realmente? | Supuestos distintos entre simulaciones. | Comparar escenarios equivalentes lado a lado. |
-| Solicitar crédito | Acude al banco o asesor. | Tensión ante la evaluación formal. | Esperas y discrepancias con la simulación. | Generar resumen claro de la alternativa elegida. |
+| **Etapa** | **Acción y contacto** | **Emoción o pregunta prevista** | **Dolor supuesto** | **Oportunidad** |
+| --- | --- | --- | --- | --- |
+| Explorar vivienda | Consulta anuncios y visita proyectos. | Ilusión: ¿qué vivienda puedo financiar? | Precio desconectado de su presupuesto de pagos. | Relacionar precio, inicial y financiamiento. |
+| Buscar crédito | Consulta páginas y bancos. | Incertidumbre sobre requisitos. | Información dispersa. | Reunir condiciones y fuentes. |
+| Simular | Introduce datos en varias herramientas. | Duda sobre lo que incluye la cuota. | Repetición y dificultad de interpretación. | Desglosar componentes del pago. |
+| Comparar | Revisa capturas y cotizaciones. | Inseguridad al elegir. | Diferentes supuestos entre propuestas. | Mostrar diferencias y guardar alternativas. |
+| Solicitar evaluación | Entrega información y aclara condiciones. | Expectativa por la respuesta. | Confusión entre estimación y oferta confirmada. | Identificar estado y supuestos. |
 
-#### Recorrido de Inmobiliaria/Banca (Daniel Rojas)
+**Recorrido de Inmobiliaria/Banca**
 
-| Etapa | Acción y contacto | Emoción o pregunta prevista | Dolor supuesto | Oportunidad |
-|---|---|---|---|---|
-| Atender | Inmobiliaria recoge datos del comprador en sala. | Interés por orientar la venta. | Información incompleta o repartida. | Estructurar datos iniciales del prospecto. |
-| Preparar | Asesor consulta condiciones y calcula en plantillas. | Presión por responder pronto. | Cambios manuales y fuentes difíciles de comprobar. | Reutilizar datos y registrar parámetros vigentes. |
-| Explicar | Presenta la cuota y responde dudas del comprador. | Cautela al explicar los costos. | El comprador duda de los cargos adicionales. | Exponer desglose explicable y transparente. |
-| Derivar | Envía datos a ejecutivos bancarios por correo o chat. | Deseo de que la solicitud avance. | Reprocesos por datos faltantes en el expediente. | Estandarizar información mínima de derivación. |
-| Seguimiento | Consulta el estado de la evaluación bancaria. | Impaciencia por el cierre. | Falta de visibilidad del estado de la solicitud. | Mantener referencia del escenario acordado. |
+| **Etapa** | **Acción y contacto** | **Emoción o pregunta prevista** | **Dolor supuesto** | **Oportunidad** |
+| --- | --- | --- | --- | --- |
+| Atender | Inmobiliaria recoge datos del comprador y del inmueble. | Interés por orientar la venta. | Información incompleta o repartida. | Estructurar datos iniciales. |
+| Preparar | Asesor consulta condiciones y calcula. | Presión por responder pronto. | Cambios manuales y fuentes difíciles de rastrear. | Reutilizar datos y registrar parámetros. |
+| Explicar | Presenta cuota y cronograma. | Necesidad de transmitir confianza. | Dudas que exigen repetir cálculos. | Facilitar revisión y explicación. |
+| Derivar | Comparte la propuesta con la banca. | Incertidumbre sobre datos faltantes. | Pérdida de contexto. | Conservar propuesta, versión y responsable. |
+| Revisar y continuar | Banca evalúa y pide aclaraciones; inmobiliaria da seguimiento. | Necesidad de conocer el avance. | Retrabajo y estados poco visibles. | Diferenciar revisión comercial de evaluación bancaria. |
 
 ### 2.3.4. Empathy Mapping
 
-Los mapas organizan hipótesis sobre qué dice, hace, piensa y siente cada segmento en su contexto actual. Se contrastarán durante las entrevistas para incorporar citas textuales y conductas reales.
+**Mapa de empatía preliminar — Comprador**
 
-#### Mapa de empatía — Comprador (Lucía Torres)
-- **¿Qué piensa y siente?:** Quiere seguridad para su patrimonio familiar; le preocupa comprometerse con una deuda a 20 años sin conocer los costos imprevistos; desea sentir control de sus finanzas.
-- **¿Qué ve?:** Publicidad inmobiliaria atractiva, cuotas anunciadas "desde", simuladores bancarios con cifras divergentes y opiniones variadas de amigos y familiares.
-- **¿Qué dice y hace?:** Compara capturas en hojas de cálculo personales, pide opiniones familiares, visita salas de venta y pregunta reiteradamente qué incluye cada monto.
-- **Esfuerzos:** Inseguridad ante la letra pequeña bancaria, temor al sobreendeudamiento, frustración por trámites repetitivos.
-- **Resultados:** Adquirir su departamento propio con un plan financiero predecible y una TCEA justa y transparente.
+![*Mapa de empatía preliminar — Inmobiliaria/Banca*](Resources/tf1/word-eafb776d5e4b.png)
 
-<div align="center">
-  <img src="Resources/empa_m1.png" alt="Mapa de empatía de Lucía" width="700">
-</div>
+**Mapa de empatía preliminar — Inmobiliaria/Banca**
 
-#### Mapa de empatía — Inmobiliaria/Banca (Daniel Rojas)
-- **¿Qué piensa y siente?:** Siente la presión por cumplir metas mensuales de venta; teme que un prospecto se caiga por lentitud en la cotización; desea que la relación con los bancos sea transparente.
-- **¿Qué ve?:** Prospectos que dudan en sala, plantillas de Excel no oficiales, folletos bancarios con tasas desactualizadas y alta competencia de otros proyectos.
-- **¿Qué dice y hace?:** Promete cotizaciones rápidas, ingresa datos manualmente en múltiples formatos, contacta por WhatsApp a ejecutivos bancarios para validar tasas.
-- **Esfuerzos:** Pérdida de tiempo reingresando información, desacuerdos con clientes cuando la aprobación difiere de la cotización, falta de respaldo técnico en sus cálculos.
-- **Resultados:** Cerrar reservas de venta en menor tiempo, brindar asesoría financiera respaldada y acelerar la derivación bancaria.
-
-<div align="center">
-  <img src="Resources/empa_m2.png" alt="Mapa de empatía de Daniel" width="700">
-</div>
+![Ilustración de CrediCasa](Resources/tf1/word-e2ced56c2dd4.png)
 
 ### 2.3.5. As-Is Scenario Mapping
 
-Los escenarios organizan las fases en columnas bajo las dimensiones *Phases, Doing, Thinking y Feeling*. Lucía cubre explorar vivienda, buscar crédito, simular escenarios y comparar/decidir. Daniel cubre atender, preparar cotización, explicar y derivar al banco.
+**Los gráficos existentes organizan las fases en columnas y las filas Phases, Doing, Thinking y Feeling. El de Lucía cubre explorar vivienda, buscar crédito, simular escenarios y comparar/decidir. El de Daniel cubre atender, preparar cotización, explicar y derivar al banco. Las frases representan pensamientos supuestos.**
 
-#### Segmento 1 — Comprador (Lucía Torres)
+**Segmento 1 — Comprador**
 
-<div align="center">
-  <img src="Resources/asis_m1.png" alt="As-Is Scenario Mapping de Lucía" width="750">
-</div>
+![*Segmento 2 — Inmobiliaria/Banca*](Resources/tf1/word-ac21a12a2c4b.png)
 
-#### Segmento 2 — Inmobiliaria/Banco (Daniel Rojas)
+**Segmento 2 — Inmobiliaria/Banca**
 
-<div align="center">
-  <img src="Resources/asis_m2.png" alt="As-Is Scenario Mapping de Daniel" width="750">
-</div>
+![Ilustración de CrediCasa](Resources/tf1/word-1a9b5dfb9f45.png)
 
 ## 2.4. Big Picture EventStorming
 
 Se propone un primer mapa de eventos para revisar en un taller con representantes de ambos segmentos. Es un modelo elaborado a partir del capítulo I y las necesidades candidatas, no el resultado de un taller realizado. Los eventos se nombran en pasado y los comandos expresan acciones que los provocan.
 
-<div align="center">
-  <img src="Resources/avance-1/eventstorming_bigpicture.png" alt="Big Picture EventStorming" width="750">
-</div>
+![Ilustración de CrediCasa](Resources/tf1/word-9e2f39c71176.png)
 
-```mermaid
-flowchart LR
-    A[Datos del escenario registrados] --> B[Condiciones seleccionadas]
-    B --> C[Simulación calculada]
-    C --> D[Cronograma generado]
-    D --> E[Indicadores calculados]
-    E --> F[Escenario guardado]
-    F --> G[Escenarios comparados]
-    F --> H[Cotización emitida]
-    G --> H
-    H --> I[Derivación solicitada]
-    I --> J[Solicitud recibida por la banca]
-    J --> K[Evaluación bancaria externa]
-```
-
-| Actor | Comando | Evento | Regla o información propuesta |
-|---|---|---|---|
+| **Actor** | **Comando** | **Evento** | **Regla o información propuesta** |
+| --- | --- | --- | --- |
 | Comprador o asesor | Registrar escenario | Datos del escenario registrados | Precio, inicial, monto, moneda y plazo coherentes. |
 | Usuario autorizado | Seleccionar condiciones | Condiciones seleccionadas | Tasa, capitalización, seguros, gastos y pagos; conservar fuente y fecha. |
 | Comprador o asesor | Solicitar simulación | Simulación calculada | Entradas válidas y versión del motor identificable. |
@@ -742,12 +797,18 @@ flowchart LR
 | Comprador con apoyo del asesor | Solicitar derivación | Derivación solicitada | Destinatario y autorización sobre datos compartidos. |
 | Ejecutivo o canal acordado | Confirmar recepción | Solicitud recibida por la banca | Registrar solo con evidencia de recepción; no asumir una integración disponible. |
 
-**Excepciones y puntos por resolver en el taller:**
+**Excepciones y puntos por resolver en el taller**
+
 - Si existen datos inconsistentes, informar qué corregir antes de calcular.
+
 - Al cambiar condiciones, crear una nueva versión conservando la propuesta anterior.
+
 - Definir quién incorpora y valida parámetros y cómo comunica su vigencia.
+
 - Acordar reglas de gracia, cuotas dobles, balón, redondeo y ajuste final del saldo.
+
 - Determinar qué intercambio con la banca será manual y cuál requerirá integración futura.
+
 - Tratar aprobación y rechazo como resultados del proceso bancario externo, registrables solo mediante comunicación verificable.
 
 Se plantean como agrupaciones preliminares la configuración financiera, la simulación, la gestión de escenarios y la cotización/derivación. Estas agrupaciones orientan el análisis del dominio sin fijar todavía una arquitectura de microservicios.
@@ -756,8 +817,8 @@ Se plantean como agrupaciones preliminares la configuración financiera, la simu
 
 El siguiente vocabulario se utilizará en entrevistas, modelos e historias de usuario. Las definiciones operativas se basan en el alcance del capítulo I y deberán ajustarse al validar reglas con especialistas.
 
-| Término | Significado dentro de CrediCasa |
-|---|---|
+| **Término** | **Significado dentro de CrediCasa** |
+| --- | --- |
 | Comprador | Persona que explora o solicita financiamiento para adquirir vivienda. |
 | Inmobiliaria/Banca | Segmento profesional que agrupa preparación comercial y evaluación bancaria con responsabilidades distintas. |
 | Asesor inmobiliario | Usuario que prepara y explica propuestas de un inmueble y acompaña su derivación. |
@@ -788,10 +849,17 @@ El siguiente vocabulario se utilizará en entrevistas, modelos e historias de us
 | Precalificación comercial | Orientación preliminar distinta de la decisión crediticia de la entidad. |
 | Derivación | Traspaso autorizado de información para iniciar o continuar la atención bancaria. |
 | Aprobación crediticia | Decisión de la entidad financiera, externa al motor de simulación. |
+| Partida registral SUNARP y huella SHA-256 | Número de partida (PE-XXXXXXXX) que solo el propietario del inmueble puede verificar. El resultado (VERIFIED\_GENUINE o FLAGGED\_ANOMALY) se sella con una huella SHA-256 que permite comprobar que el certificado no fue alterado. |
+| Ratio DTI 35 % (SBS) | Umbral prudencial de endeudamiento usado por el asistente: la cuota estimada no debe superar el 35 % del ingreso mensual neto. Se calcula con BigDecimal y por moneda, sin mezclar PEN y USD. |
+| Pasarela sandbox y referencia HMAC | Procesador de pagos de prueba (Culqi, Izipay o Stripe en modo sandbox) que valida la tarifa exacta del plan, permite rechazos (402) y reintentos, y emite una referencia firmada con HMAC que el backend verifica. |
+| Conversación privada con UUID | Hilo de mensajes identificado por un UUID con dos participantes fijos. Un tercero no puede leer ni escribir en él (403) y un bloqueo activo impide nuevos mensajes (409). |
+| TNA capitalizable (US19) | Tasa nominal anual que se capitaliza m veces al año (1 ≤ m ≤ 365; por ejemplo, 12 mensual, 360 diaria comercial o 365 diaria calendario). El simulador la convierte a TEA con TEA = (1 + TNA/m)^m − 1 antes de calcular el cronograma; esa conversión es independiente de la convención 30/360 que el motor aplica después para obtener la TEM y los períodos del cronograma. |
+| Versión de cotización y snapshot hash (US21) | Versión numerada (v1, v2, …) e inmutable de una oferta. Su contenido canónico se sella con SHA-256; emitir una nueva versión nunca modifica las anteriores y la exportación PDF/XLSX parte siempre de ese snapshot. |
+| Outbox / Inbox con RabbitMQ | Mensajería confiable: quotation-deal-service guarda la oferta y su evento en la misma transacción y luego lo publica en RabbitMQ; communication-notification-service descarta duplicados por identificador de evento y envía los mensajes inválidos a una cola de errores (DLQ). |
+| Circuit Breaker (Resilience4j) | Mecanismo que corta las llamadas al proveedor bancario externo cuando falla de forma repetida (CLOSED → OPEN → HALF\_OPEN → CLOSED) y responde con la referencia SBS en caché, indicada con X-Data-Source: FALLBACK\_CACHED. |
+| Quotation (homónimo entre contextos) | En mortgage-pricing-service, la entidad persistida Quotation (tabla quotations de pricing\_db) representa una simulación guardada con su cronograma. En quotation-deal-service, la cotización comercial es CreditOffer más sus QuotationVersion inmutables. Ambos términos se traducen en el contrato interno entre servicios y no deben confundirse. |
 
-La distinción entre tasa de interés y TCEA se apoya en la [orientación de la SBS sobre créditos](https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/aprende-sobre-creditos). El carácter referencial y la separación de la evaluación crediticia se explicitan también en el [simulador BCP](https://www.viabcp.com/creditos/bmo-credito-hipotecario/simulador-credito-hipotecario). Las demás convenciones describen el modelo del proyecto y no presuponen condiciones idénticas en todas las entidades.
-
-<div style="page-break-after: always;"></div>
+La distinción entre tasa de interés y TCEA se apoya en la [<u>orientación de la SBS sobre créditos</u>](https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/aprende-sobre-creditos) (SBS, s.f.). El carácter referencial y la separación de la evaluación crediticia se explicitan también en el [<u>simulador BCP</u>](https://www.viabcp.com/creditos/bmo-credito-hipotecario/simulador-credito-hipotecario). Las demás convenciones describen el modelo del proyecto y no presuponen condiciones idénticas en todas las entidades.
 
 # Capítulo III: Requirements Specification
 
@@ -799,223 +867,271 @@ La distinción entre tasa de interés y TCEA se apoya en la [orientación de la 
 
 Los escenarios proponen cómo Lucía y Daniel realizarían sus tareas con CrediCasa. Se elaboran a partir de los As-Is preliminares de 2.3.5 y las necesidades candidatas HC-01 a HC-03 e HI-01 a HI-03. Las acciones, pensamientos y emociones describen una experiencia deseada; todavía no son resultados de pruebas con usuarios.
 
-**Preparación y revisión:** se conservan las cuatro fases de cada As-Is para comparar el proceso actual supuesto con el propuesto. Para cada fase se especifica qué haría la persona, qué necesitaría comprender y cómo se espera que se sienta. La lluvia de ideas individual, el acuerdo de fases por el equipo y la revisión con participantes quedan pendientes. Los gráficos locales permiten revisar el contenido antes de elaborarlo en Lucidchart/Miro y adjuntar las capturas exigidas por la guía.
+**Preparación y revisión:** se conservan las cuatro fases de cada As-Is para comparar el proceso actual supuesto con el propuesto. Para cada fase se especifica qué haría la persona, qué necesitaría comprender y cómo se espera que se sienta. La lluvia de ideas individual, el acuerdo de fases por el equipo y la revisión con participantes quedan pendientes. Los gráficos locales permiten revisar el contenido antes de elaborarlo en Lucidchart/Miro y adjuntar las capturas exigidas por la guía.
 
-### Escenario propuesto de Lucía — Comprador
+**Escenario propuesto de Lucía — Comprador**
 
-**Situación:** Lucía ha encontrado una vivienda y quiere comparar alternativas de financiamiento antes de solicitar una evaluación. El escenario termina con una alternativa guardada y las condiciones pendientes de confirmar identificadas.
+**Situación:** Lucía ha encontrado una vivienda y quiere comparar alternativas de financiamiento antes de solicitar una evaluación. El escenario termina con una alternativa guardada y las condiciones pendientes de confirmar identificadas.
 
-| Phases | Explorar vivienda | Buscar crédito | Simular escenarios | Comparar y decidir |
-|---|---|---|---|---|
+| **Phases** | **Explorar vivienda** | **Buscar crédito** | **Simular escenarios** | **Comparar y decidir** |
+| --- | --- | --- | --- | --- |
 | Doing | Registra precio, moneda e inicial de la vivienda que está evaluando. | Revisa condiciones disponibles, fuente y fecha; identifica datos que debe confirmar con la entidad. | Ajusta plazo y condiciones; consulta cuota, seguros, gastos y cronograma. | Compara escenarios con sus diferencias visibles, guarda la alternativa y prepara sus consultas al asesor. |
 | Thinking | ¿Qué monto necesitaría financiar con mis ahorros? | ¿Estas condiciones corresponden a mi caso y siguen vigentes? | ¿Qué incluye el pago y cómo cambia si modifico el plazo o la gracia? | ¿Qué cambia entre las alternativas y qué falta confirmar antes de solicitar evaluación? |
 | Feeling | Orientación inicial al relacionar vivienda y presupuesto. | Cautela informada sobre el origen de las condiciones. | Mayor comprensión al revisar el detalle de los pagos. | Mayor claridad para decidir el siguiente paso. |
 
-![To-Be preliminar de Lucía Torres](Resources/avance-1/tobe-lucia.svg)
+**Escenario propuesto de Daniel — Asesor inmobiliario**
 
-### Escenario propuesto de Daniel — Asesor inmobiliario
+**Situación:** Daniel atiende a un comprador interesado en un inmueble y prepara una propuesta para explicarla y, si el comprador lo solicita, compartirla con el canal bancario acordado. La evaluación crediticia ocurre fuera del simulador.
 
-**Situación:** Daniel atiende a un comprador interesado en un inmueble y prepara una propuesta para explicarla y, si el comprador lo solicita, compartirla con el canal bancario acordado. La evaluación crediticia ocurre fuera del simulador.
-
-| Phases | Atender al cliente | Preparar cotización | Explicar propuesta | Derivar al banco |
-|---|---|---|---|---|
+| **Phases** | **Atender al cliente** | **Preparar cotización** | **Explicar propuesta** | **Derivar al banco** |
+| --- | --- | --- | --- | --- |
 | Doing | Reúne los datos necesarios del inmueble y del financiamiento; identifica información faltante. | Reutiliza los datos, verifica fuente y fecha de parámetros y genera un escenario con versión identificable. | Revisa con el comprador el desglose y las alternativas; conserva la versión elegida. | Obtiene autorización para compartir, entrega la cotización identificada y registra el envío; confirma recepción solo con evidencia. |
 | Thinking | ¿Tengo los datos suficientes para una propuesta referencial? | ¿Puedo explicar de dónde salen estas condiciones y reconstruir el cálculo? | ¿El comprador comprende los pagos y el carácter referencial de la propuesta? | ¿Qué envié, a quién y qué falta para que la entidad lo evalúe? |
 | Feeling | Mayor orden al iniciar la atención. | Confianza condicionada a parámetros verificables. | Claridad para explicar y responder preguntas. | Mayor control del seguimiento, sin anticipar la decisión bancaria. |
 
-![To-Be preliminar de Daniel Rojas](Resources/avance-1/tobe-daniel.svg)
+![*Cambios propuestos frente al As-Is*](Resources/tf1/word-5e3383d6748f.png)
 
-### Cambios propuestos frente al As-Is
+**Cambios propuestos frente al As-Is**
 
-| Persona y fase | Dificultad supuesta en el As-Is | Cambio propuesto en el To-Be | Comprobación futura |
-|---|---|---|---|
+| **Persona y fase** | **Dificultad supuesta en el As-Is** | **Cambio propuesto en el To-Be** | **Comprobación futura** |
+| --- | --- | --- | --- |
 | Lucía: explorar y buscar | Consulta precio y condiciones por separado. | Relaciona precio, inicial y monto; revisa procedencia y vigencia de condiciones. | Observar si identifica monto y datos pendientes de confirmar. |
 | Lucía: simular | Desconoce qué costos incluye el resultado. | Accede al desglose y al efecto de modificar condiciones. | Pedir que explique los componentes de un pago con sus propias palabras. |
 | Lucía: comparar | Reconstruye diferencias desde capturas. | Compara escenarios guardados y reconoce supuestos distintos. | Observar si identifica diferencias de monto, plazo y gastos. |
 | Daniel: atender y preparar | Reingresa información y pierde referencia de parámetros. | Reutiliza datos y conserva fuente, fecha y versión. | Medir preparación y comprobar si recupera el contexto de la cotización. |
 | Daniel: explicar y derivar | Comunica un resultado aislado y comparte documentos dispersos. | Explica el detalle y comparte una versión identificada con autorización. | Revisar comprensión del comprador e integridad de la información compartida. |
 
-**Excepciones que deben contemplarse:** datos incompletos o incompatibles requieren corrección antes del cálculo; condiciones sin fecha o fuente se señalan como pendientes de confirmación; modificar un escenario guardado genera una nueva versión; un envío sin acuse no se presenta como recibido; ninguna simulación representa una aprobación bancaria. El canal de derivación y los parámetros financieros concretos requieren definición posterior con los responsables correspondientes.
+![*Excepciones que deben contemplarse:*](Resources/tf1/word-d76cba7a1a27.png)
+
+**Excepciones que deben contemplarse:** datos incompletos o incompatibles requieren corrección antes del cálculo; condiciones sin fecha o fuente se señalan como pendientes de confirmación; modificar un escenario guardado genera una nueva versión; un envío sin acuse no se presenta como recibido; ninguna simulación representa una aprobación bancaria. El canal de derivación y los parámetros financieros concretos requieren definición posterior con los responsables correspondientes.
 
 ## 3.2. User Stories
 
-### E01 - Gestión de cuentas y autentificación
+**E01 - Gestión de cuentas y autenticación**
 
-**Descripción:** Como usuario, requiero de un sistema de autentificación que me permita registrarme, iniciar sesión, modificar y cerrar sesión, para acceder de manera segura a la plataforma.<br>
-<br> **Objetivo:** Proveer al usuario con un sistema sencillo, capaz y seguro para ingresar.<br>
-<br> **Criterios de aceptación:** <br>
-- Ingresar a la plataforma mediante correo y contraseña.
-- Actualización de la información del perfil.
-- Autentificación de dos pasos.
+**Descripción: Como usuario, requiero de un sistema de autenticación que me permita registrarme, iniciar sesión, modificar y cerrar sesión, para acceder de manera segura a la plataforma.\
+\
+Objetivo: Proveer al usuario con un sistema sencillo, capaz y seguro para ingresar.\
+\
+Criterios de aceptación:**
 
-### E02 - Pago de la suscripción
+- **Ingresar a la plataforma mediante correo y contraseña.**
 
-**Descripción:** Como usuario, requiero de un sistema de pagos simple que me permita ingresar mis datos bancarios de manera segura, para pagar mi suscripción.<br>
-<br> **Objetivo:** Proveer al usuario una página fácil de utilizar para realizar un pago.<br>
-<br> **Criterios de aceptación:** <br>
-- Pago por medio de diversos procesadores de pago.
-- Verificación del estado del pago.
+- **Actualización de la información del perfil.**
 
-### E03 - Gestión de los bienes inmobiliarios
+- **Autenticación de dos pasos.**
 
-**Descripción:** Como usuario, deseo un sistema que me permita registrar mis bienes inmobiliarios de manera fácil y rápida, además de verificar la legitimidad de este.<br>
-<br> **Objetivo:** Proveer al usuario con un sistema intuitivo que permita registrar y autentificar los bienes.<br>
-<br> **Criterios de aceptación:** <br>
-- Registrar un bien inmobiliario.
-- Eliminar un bien inmobiliario ya registrado.
-- Verificar que se trate de un bien genuino.
+**E02 - Pago de la suscripción**
 
-### E04 - Revisión del crédito ofrecido
+**Descripción: Como usuario, requiero de un sistema de pagos simple que me permita ingresar mis datos bancarios de manera segura, para pagar mi suscripción.\
+\
+Objetivo: Proveer al usuario una página fácil de utilizar para realizar un pago.\
+\
+Criterios de aceptación:**
 
-**Descripción:** Como usuario, deseo que el sistema me avise una vez el banco me haya ofrecido el crédito, junto a su tasa, frecuencia de pago, etc.<br>
-<br> **Objetivo:** Crear un sistema que ayude al cliente cuando ya se le haya ofrecido un crédito por la inmobiliaria.<br>
-<br> **Criterios de aceptación:** <br>
-- Notificación cuando se haya ofrecido un bien.
-- Creación de un cronograma de pagos.
-- Botón para descargar el cronograma como un archivo .xlsx.
+- **Pago por medio de diversos procesadores de pago.**
 
-### E05 - Sistema de búsqueda
+- **Verificación del estado del pago.**
 
-**Descripción:** Como usuario, deseo que el aplicativo me permita revisar también otros inmuebles, el crédito que podría recibir por estos e información al respecto.<br>
-<br> **Objetivo:** Crear un sistema que permita al usuario buscar inmuebles según diversos "Tags".<br>
-<br> **Criterios de aceptación:** <br>
-- Implementar una barra de búsqueda.
-- Búsqueda de inmuebles por tags.
-- Implementar una IA para apoyar al usuario en su búsqueda.
+**E03 - Gestión de los bienes inmobiliarios**
 
-### E06 - Mensajería
+**Descripción: Como usuario, deseo un sistema que me permita registrar mis bienes inmobiliarios de manera fácil y rápida, además de verificar la legitimidad de este.\
+\
+Objetivo: Proveer al usuario con un sistema intuitivo que permita registrar y autenticar los bienes.\
+\
+Criterios de aceptación:**
 
-**Descripción:** Como usuario, deseo poseer un sistema de mensajería para comunicarme con los bancos o propietarios del inmueble.<br>
-<br> **Objetivo:** Implementar un sistema de mensajería que apoye al usuario.<br>
-<br> **Criterios de aceptación:** <br>
-- Implementar un sistema de mensajería.
-- Implementar una opción para bloquear a otros usuarios.
-- Implementar un botón para descargar la conversación.
+- **Registrar un bien inmobiliario.**
 
-#### Catálogo Detallado de Historias de Usuario
+- **Eliminar un bien inmobiliario ya registrado.**
 
-| ID | Epic | User Story | Criterios de aceptación |
-|---|---|---|---|
-| US01 | E01 | Como usuario, quiero utilizar mi correo y contraseña, para ingresar a mi cuenta. | **Scenario 1: el usuario posee los datos correctos** <br> *Given* que el usuario tenga el correo y contraseña correctos <br> *When* ingresa sus datos para ingresar a la plataforma <br> *Then* Ingresa de manera exitosa <br> **Scenario 2: el usuario no posee los datos correctos** <br> *Given* que el usuario no tenga el correo y contraseña correctos <br> *When* ingresa sus datos para ingresar a la plataforma <br> *Then* Bota el error de "correo o contraseña incorrectos" |
-| US02 | E01 | Como usuario, quiero modificar los datos de mi perfil, para mantener mi información actualizada. | **Scenario 1: actualización exitosa de datos** <br> *Given* que el usuario está autenticado en su perfil <br> *When* modifica sus datos personales y guarda los cambios <br> *Then* el sistema guarda la nueva información y muestra un mensaje de éxito <br> **Scenario 2: intento de guardar campos obligatorios vacíos** <br> *Given* que el usuario está editando su perfil <br> *When* deja un campo obligatorio vacío e intenta guardar <br> *Then* el sistema no guarda los cambios y muestra un mensaje de error |
-| US03 | E01 | Como usuario, quiero habilitar la autenticación de dos pasos, para añadir una capa extra de seguridad a mi cuenta. | **Scenario 1: configuración exitosa del segundo factor** <br> *Given* que el usuario solicita activar la autenticación de dos pasos <br> *When* vincula su método preferido e ingresa el código de verificación correcto <br> *Then* el sistema activa la función y confirma la seguridad adicional <br> **Scenario 2: código de verificación incorrecto** <br> *Given* que el usuario está configurando la autenticación de dos pasos <br> *When* ingresa un código de verificación incorrecto o expirado <br> *Then* el sistema deniega la activación y solicita un nuevo código |
-| US04 | E01 | Como usuario, quiero cerrar mi sesión activa, para proteger mi cuenta al dejar de usar la plataforma. | **Scenario 1: cierre de sesión exitoso** <br> *Given* que el usuario tiene una sesión activa en el sistema <br> *When* selecciona la opción de cerrar sesión <br> *Then* el sistema destruye la sesión y redirige al usuario a la pantalla de inicio |
-| US05 | E02 | Como usuario, quiero seleccionar entre diversos procesadores de pago, para realizar la transacción con mi método preferido. | **Scenario 1: pago procesado con éxito** <br> *Given* que el usuario selecciona un procesador de pago disponible <br> *When* ingresa los datos requeridos y confirma la transacción <br> *Then* el procesador autoriza el movimiento y se completa la compra <br> **Scenario 2: fondos insuficientes o rechazo de pasarela** <br> *Given* que el usuario intenta pagar con un método seleccionado <br> *When* el procesador de pagos rechaza la transacción por falta de fondos o datos inválidos <br> *Then* el sistema notifica el fallo y permite reintentar el pago |
-| US06 | E02 | Como usuario, quiero verificar el estado de mi pago, para confirmar que mi suscripción está activa. | **Scenario 1: visualización de pago exitoso** <br> *Given* que el sistema recibe la confirmación de la pasarela de pago <br> *When* el usuario consulta el estado de su suscripción <br> *Then* el sistema muestra el estado como "Pagado" o "Activo" <br> **Scenario 2: visualización de pago pendiente o fallido** <br> *Given* que la transacción quedó retenida o fue rechazada <br> *When* el usuario revisa el módulo de pagos <br> *Then* el sistema detalla el error o el estado "Pendiente" junto con opciones de soporte |
-| US07 | E03 | Como usuario, quiero registrar un bien inmobiliario, para guardarlo en mi cuenta y gestionar sus detalles. | **Scenario 1: registro exitoso del inmueble** <br> *Given* que el usuario completa todos los datos obligatorios del inmueble <br> *When* presiona el botón de registrar <br> *Then* el sistema guarda la propiedad y la muestra en su lista de bienes <br> **Scenario 2: campos obligatorios incompletos** <br> *Given* que el usuario deja campos requeridos vacíos <br> *When* intenta registrar el inmueble <br> *Then* el sistema muestra alertas en los campos faltantes y no procesa el registro |
-| US08 | E03 | Como usuario, quiero eliminar un bien inmobiliario ya registrado, para quitar de mi lista las propiedades que ya no poseo. | **Scenario 1: eliminación confirmada del inmueble** <br> *Given* que el usuario selecciona un inmueble de su lista <br> *When* presiona eliminar y confirma la acción en la ventana emergente <br> *Then* el sistema borra el inmueble de la base de datos y actualiza la vista <br> **Scenario 2: cancelación de la eliminación** <br> *Given* que el usuario presiona eliminar por error <br> *When* cancela la acción en la ventana de confirmación <br> *Then* el sistema mantiene el inmueble intacto en la lista |
-| US09 | E03 | Como usuario, quiero verificar la legitimidad de mi bien inmobiliario, para demostrar que es un inmueble genuino y legal. | **Scenario 1: verificación aprobada por el sistema** <br> *Given* que el usuario adjunta los documentos legales solicitados <br> *When* el sistema procesa la validación registral <br> *Then* el inmueble recibe una etiqueta o estado de "Verificado/Genuino" <br> **Scenario 2: rechazo por documentos inválidos** <br> *Given* que los documentos cargados están corruptos, incompletos o son rechazados <br> *When* finaliza la revisión automática o manual <br> *Then* el sistema cambia el estado a "Rechazado" e indica el motivo del fallo |
-| US10 | E04 | Como usuario, quiero recibir una notificación inmediata cuando un banco me ofrezca un crédito, para enterarme al instante de las oportunidades disponibles. | **Scenario 1: recepción de notificación push/in-app** <br> *Given* que un banco aprueba y emite una oferta crediticia para el usuario <br> *When* la oferta se procesa en el sistema <br> *Then* el usuario recibe una notificación en tiempo real con los detalles clave (tasa, frecuencia, etc.) |
-| US11 | E04 | Como usuario, quiero visualizar el cronograma de pagos detallado del crédito ofrecido, para planificar mis finanzas con precisión. | **Scenario 1: generación correcta del cronograma** <br> *Given* que el usuario abre los detalles de la oferta de crédito recibida <br> *When* navega a la sección de pagos <br> *Then* el sistema despliega una tabla con las fechas de vencimiento, amortización, interés y saldo restante |
-| US12 | E04 | Como usuario, quiero descargar el cronograma de pagos en un archivo .xlsx, para revisarlo sin conexión o compartirlo fácilmente. | **Scenario 1: descarga exitosa del archivo Excel** <br> *Given* que el usuario está visualizando el cronograma de pagos <br> *When* hace clic en el botón de descargar archivo .xlsx <br> *Then* el sistema genera y descarga automáticamente el documento de Excel formateado correctamente |
-| US13 | E05 | Como usuario, quiero utilizar una barra de búsqueda en el aplicativo, para localizar inmuebles específicos de manera rápida. | **Scenario 1: búsqueda con resultados coincidentes** <br> *Given* que el usuario ingresa un término o palabra clave en la barra de búsqueda <br> *When* presiona buscar o escribe <br> *Then* el sistema muestra un listado con todos los inmuebles que coinciden con la búsqueda <br> **Scenario 2: búsqueda sin resultados** <br> *Given* que el usuario busca un término que no existe en la plataforma <br> *When* ejecuta la búsqueda <br> *Then* el sistema muestra un mensaje indicando que no se encontraron coincidencias |
-| US14 | E05 | Como usuario, quiero buscar inmuebles utilizando filtros por tags, para encontrar propiedades que se adapten a mis preferencias específicas. | **Scenario 1: filtrado exitoso por tags** <br> *Given* que el usuario selecciona uno o varios tags (ej. "con terraza", "estacionamiento") <br> *When* aplica los filtros en la búsqueda <br> *Then* el sistema reduce la lista y muestra solo los inmuebles que cumplen con todas las etiquetas seleccionadas |
-| US15 | E05 | Como usuario, quiero interactuar con una IA de apoyo en la búsqueda, para recibir recomendaciones personalizadas y resolver dudas sobre los inmuebles. | **Scenario 1: consulta exitosa a la IA** <br> *Given* que el usuario abre el chat de asistencia de la IA <br> *When* redacta una consulta sobre qué inmuebles le convienen según su crédito <br> *Then* la IA analiza los datos y le responde con sugerencias precisas y enlaces a las propiedades |
-| US16 | E06 | Como usuario, quiero utilizar un sistema de mensajería integrado, para comunicarme directamente con los bancos o propietarios de los inmuebles. | **Scenario 1: envío y recepción de mensajes en tiempo real** <br> *Given* que el usuario inicia un chat desde la ficha de un inmueble <br> *When* escribe y envía un mensaje al propietario o banco <br> *Then* el mensaje se entrega instantáneamente y se visualiza correctamente en la ventana de chat |
-| US17 | E06 | Como usuario, quiero tener la opción de bloquear a otros usuarios en la mensajería, para evitar comunicaciones no deseadas o molestas. | **Scenario 1: bloqueo exitoso de un contacto** <br> *Given* que el usuario está dentro de una conversación activa <br> *When* selecciona la opción de bloquear a ese usuario y confirma la acción <br> *Then* el sistema restringe el envío de nuevos mensajes por parte de ese contacto y oculta el chat |
-| US18 | E06 | Como usuario, quiero descargar el historial de una conversación en un botón dedicado, para mantener un respaldo de los acuerdos o charlas sostenidas. | **Scenario 1: descarga completa del historial de chat** <br> *Given* que el usuario está revisando una conversación <br> *When* hace clic en el botón de descargar conversación <br> *Then* el sistema procesa el chat y genera un archivo descargable con todo el texto cronológico |
+- **Verificar que se trate de un bien genuino.**
+
+**E04 - Revisión del crédito ofrecido**
+
+**Descripción: Como usuario, deseo que el sistema me avise una vez el banco me haya ofrecido el crédito, junto a su tasa, frecuencia de pago, etc.\
+\
+Objetivo: Crear un sistema que ayude al cliente cuando ya se le haya ofrecido un crédito por el inmueble.\
+\
+Criterios de aceptación:**
+
+- **Notificación cuando se haya ofrecido un crédito por un bien.**
+
+- **Creación de un cronograma de pagos.**
+
+- **Botón para descargar el cronograma como un archivo .xlsx.**
+
+**E05 - Sistema de búsqueda**
+
+**Descripción: Como usuario, deseo que el aplicativo me permita revisar también otros inmuebles, el crédito que podría recibir por estos e información al respecto.\
+\
+Objetivo: Crear un sistema que permita al usuario buscar inmuebles según diversos «tags».\
+\
+Criterios de aceptación:**
+
+- **Implementar una barra de búsqueda.**
+
+- **Búsqueda de inmuebles por tags.**
+
+- **Implementar una IA para apoyar al usuario en su búsqueda.**
+
+**E06 - Mensajería**
+
+**Descripción: Como usuario, deseo poseer un sistema de mensajería para comunicarme con los bancos o propietarios del inmueble.\
+\
+Objetivo: Implementar un sistema de mensajería que apoye al usuario.\
+\
+Criterios de aceptación:**
+
+- **Implementar un sistema de mensajería.**
+
+- **Implementar una opción para bloquear a otros usuarios.**
+
+- **Implementar un botón para descargar la conversación.**
+
+**Ampliación propuesta del catálogo**
+
+US01–US18 conservan su alcance original. US19–US22 representan las cuatro capacidades financieras descritas en el capítulo IV; se implementaron y verificaron en el Sprint 4 (sección 5.3.4).
+
+**E07 — Simulación y comparación financiera**
+
+Objetivo: simular el crédito con tasas y moneda identificadas y comparar escenarios mediante indicadores financieros. Incluye US19 y US20.
+
+**E08 — Cotizaciones versionadas y exportación**
+
+Objetivo: conservar las condiciones de una propuesta por versión y compartir documentos equivalentes con acceso autorizado. Incluye US21 y US22. US12 conserva su descarga de cronograma XLSX; US22 comprende la cotización versionada en dos formatos y su seguimiento.
+
+| **ID** | **Título** | **Descripción (User Story)** | **Criterios de Aceptación** | **Epic ID** |
+| --- | --- | --- | --- | --- |
+| US01 | Inicio de sesión | Como usuario, quiero utilizar mi correo y contraseña, para ingresar a mi cuenta. | **Escenario 1: credenciales correctas.** Dado que el usuario posee correo y contraseña correctos, cuando ingresa sus datos para acceder a la plataforma, entonces ingresa de manera exitosa.<br>**Escenario 2: credenciales incorrectas.** Dado que el usuario ingresa un correo o contraseña incorrectos, cuando intenta acceder a la plataforma, entonces el sistema muestra el mensaje de error «correo o contraseña incorrectos». | E01 |
+| US02 | Actualizar perfil | Como usuario, quiero modificar los datos de mi perfil, para mantener mi información actualizada. | **Escenario 1: actualización exitosa de datos.** Dado que el usuario está autenticado en su perfil, cuando modifica sus datos personales y guarda los cambios, entonces el sistema persiste la nueva información y muestra un mensaje de éxito.<br>**Escenario 2: campos obligatorios vacíos.** Dado que el usuario está editando su perfil, cuando deja un campo obligatorio vacío e intenta guardar, entonces el sistema no guarda los cambios y muestra un mensaje de error. | E01 |
+| US03 | Autenticación en dos pasos | Como usuario, quiero habilitar la autenticación de dos pasos, para añadir una capa extra de seguridad a mi cuenta. | **Escenario 1: configuración exitosa del segundo factor.** Dado que el usuario solicita activar la autenticación de dos pasos, cuando vincula su método TOTP e ingresa el código de verificación correcto, entonces el sistema activa la función y exige OTP en futuros ingresos.<br>**Escenario 2: código incorrecto o expirado.** Dado que el usuario está configurando o validando el segundo factor, cuando ingresa un código incorrecto o expirado, entonces el sistema deniega la operación y solicita un nuevo código. | E01 |
+| US04 | Cerrar sesión | Como usuario, quiero cerrar mi sesión activa, para proteger mi cuenta al dejar de usar la plataforma. | **Escenario 1: cierre de sesión exitoso.** Dado que el usuario tiene una sesión activa en el sistema, cuando selecciona la opción de cerrar sesión, entonces el sistema revoca el token de esa sesión y redirige al usuario a la pantalla de inicio. | E01 |
+| US05 | Elegir procesador de pago | Como usuario, quiero seleccionar entre diversos procesadores de pago, para realizar la transacción con mi método preferido. | **Escenario 1: pago procesado con éxito.** Dado que el usuario selecciona un procesador de pago disponible, cuando ingresa los datos requeridos y confirma la transacción, entonces el procesador autoriza el movimiento y se completa el pago.<br>**Escenario 2: rechazo de pasarela.** Dado que el usuario intenta pagar con un método seleccionado, cuando el procesador rechaza la transacción por falta de fondos o datos inválidos, entonces el sistema notifica el fallo (HTTP 402) y permite reintentar con otro procesador. | E02 |
+| US06 | Consultar estado de pago | Como usuario, quiero verificar el estado de mi pago, para confirmar que mi suscripción está activa. | **Escenario 1: visualización de pago exitoso.** Dado que el sistema verifica la confirmación de la pasarela de pago para la tarifa del plan, cuando el usuario consulta el estado de su suscripción, entonces el sistema muestra el estado como «Activo».<br>**Escenario 2: pago pendiente o fallido.** Dado que la transacción fue rechazada o no coincide con la tarifa del plan, cuando el usuario revisa el módulo de pagos, entonces el sistema mantiene la suscripción inactiva y detalla el error correspondiente. | E02 |
+| US07 | Registrar inmueble | Como usuario, quiero registrar un bien inmobiliario, para guardarlo en mi cuenta y gestionar sus detalles. | **Escenario 1: registro exitoso del inmueble.** Dado que el usuario completa todos los datos obligatorios del inmueble, cuando presiona el botón de registrar, entonces el sistema guarda la propiedad y la muestra en el catálogo.<br>**Escenario 2: campos obligatorios incompletos.** Dado que el usuario deja campos requeridos vacíos o inválidos, cuando intenta registrar el inmueble, entonces el sistema muestra alertas de validación y no procesa el registro. | E03 |
+| US08 | Eliminar inmueble | Como usuario, quiero eliminar un bien inmobiliario ya registrado, para quitar de mi lista las propiedades que ya no poseo. | **Escenario 1: eliminación confirmada por propietario.** Dado que el usuario selecciona un inmueble propio de su lista, cuando presiona eliminar y confirma la acción, entonces el sistema realiza el borrado lógico y actualiza la vista.<br>**Escenario 2: cancelación de la eliminación.** Dado que el usuario presiona eliminar por error, cuando cancela la acción en la ventana de confirmación, entonces el sistema mantiene el inmueble intacto en la lista. | E03 |
+| US09 | Verificar legitimidad | Como usuario, quiero verificar la legitimidad de mi bien inmobiliario, para demostrar que es un inmueble genuino y legal. | **Escenario 1: verificación aprobada.** Dado que el propietario ingresa el número de partida registral solicitado, cuando el sistema procesa la validación SUNARP, entonces el inmueble recibe el estado verificado junto con su huella SHA-256.<br>**Escenario 2: rechazo por acceso ajeno o datos inválidos.** Dado que un tercero intenta verificar un inmueble ajeno o la partida resulta inválida, cuando se procesa la solicitud, entonces el sistema deniega la operación (403/404) o marca la anomalía indicando el motivo. | E03 |
+| US10 | Notificar oferta de crédito | Como usuario, quiero recibir una notificación inmediata cuando un banco o asesor me ofrezca un crédito, para enterarme al instante de las oportunidades disponibles. | **Escenario 1: recepción de notificación in-app.** Dado que se emite una oferta crediticia DEMO para el comprador, cuando la oferta se procesa en el sistema, entonces el destinatario recibe una notificación privada con los detalles clave (banco, monto, tasa y plazo). | E04 |
+| US11 | Visualizar cronograma | Como usuario, quiero visualizar el cronograma de pagos detallado del crédito ofrecido, para planificar mis finanzas con precisión. | **Escenario 1: generación correcta del cronograma.** Dado que el usuario abre los detalles de la oferta de crédito recibida, cuando navega a la sección de pagos, entonces el sistema despliega una tabla completa con fechas de vencimiento, amortización, interés, seguros y saldo final conciliado en 0.00. | E04 |
+| US12 | Descargar cronograma XLSX | Como usuario, quiero descargar el cronograma de pagos en un archivo .xlsx, para revisarlo sin conexión o compartirlo fácilmente. | **Escenario 1: descarga exitosa del archivo Excel.** Dado que el usuario está visualizando el cronograma de pagos propio, cuando hace clic en el botón de descargar archivo .xlsx, entonces el sistema genera y descarga automáticamente el libro de Excel formateado. | E04 |
+| US13 | Buscar inmuebles | Como usuario, quiero utilizar una barra de búsqueda en el aplicativo, para localizar inmuebles específicos de manera rápida. | **Escenario 1: búsqueda con resultados coincidentes.** Dado que el usuario ingresa un término o palabra clave en la barra de búsqueda, cuando ejecuta la consulta, entonces el sistema muestra el listado con todos los inmuebles coincidentes.<br>**Escenario 2: búsqueda sin resultados.** Dado que el usuario busca un término que no existe en el catálogo, cuando ejecuta la búsqueda, entonces el sistema muestra un mensaje indicando que no se encontraron coincidencias. | E05 |
+| US14 | Filtrar por tags | Como usuario, quiero buscar inmuebles utilizando filtros por tags, para encontrar propiedades que se adapten a mis preferencias específicas. | **Escenario 1: filtrado exitoso por tags.** Dado que el usuario selecciona uno o varios tags (ej. «terraza», «estacionamiento»), cuando aplica los filtros en la búsqueda, entonces el sistema reduce la lista y muestra únicamente los inmuebles que cumplen con todas las etiquetas seleccionadas (lógica AND). | E05 |
+| US15 | Asistencia mediante IA | Como usuario, quiero interactuar con una IA de apoyo en la búsqueda, para recibir recomendaciones personalizadas y resolver dudas sobre los inmuebles. | **Escenario 1: consulta exitosa al asistente.** Dado que el usuario abre el módulo de asistencia hipotecaria, cuando ingresa su ingreso mensual, cuota inicial, moneda y preferencias, entonces el asistente evalúa el límite prudencial DTI del 35 % (SBS) sin mezclar monedas y responde con sugerencias compatibles ordenadas por puntaje. | E05 |
+| US16 | Mensajería integrada | Como usuario, quiero utilizar un sistema de mensajería integrado, para comunicarme directamente con los bancos o propietarios de los inmuebles. | **Escenario 1: envío y recepción de mensajes.** Dado que el usuario inicia una conversación privada (UUID) desde la ficha de un inmueble, cuando escribe y envía un mensaje al propietario o asesor, entonces el mensaje se persiste y se visualiza correctamente en el hilo exclusivo de ambos participantes. | E06 |
+| US17 | Bloquear contactos | Como usuario, quiero tener la opción de bloquear a otros usuarios en la mensajería, para evitar comunicaciones no deseadas o molestas. | **Escenario 1: bloqueo exitoso de un contacto.** Dado que el usuario está dentro de una conversación activa, cuando selecciona la opción de bloquear al otro participante y confirma, entonces el sistema impide el envío de nuevos mensajes (HTTP 409) hasta que el bloqueo sea revertido. | E06 |
+| US18 | Descargar conversación | Como usuario, quiero descargar el historial de una conversación en un botón dedicado, para mantener un respaldo de los acuerdos o charlas sostenidas. | **Escenario 1: descarga completa del historial.** Dado que el usuario es participante de una conversación, cuando hace clic en exportar conversación (.txt o .json), entonces el sistema genera y descarga el archivo con los mensajes en orden cronológico. | E06 |
+| US19 | Simular crédito | Como comprador, deseo simular un crédito en PEN o USD con tasa nominal o efectiva, para conocer su cronograma y pago total. | **Escenario 1: cálculo válido.** Dado un crédito en PEN o USD, tasa nominal (TNA con capitalización) o efectiva (TEA) y seguros identificados, cuando se solicita la simulación, entonces se explicitan las conversiones y se genera el cronograma francés con desglose y saldo final conciliado en 0.00.<br>**Escenario 2: entrada incompatible.** Dadas unidades, montos o períodos inválidos, cuando se calcula, entonces se rechaza la solicitud (HTTP 400) con un mensaje claro y no se guarda una cotización inválida. | E07 |
+| US20 | Comparar escenarios | Como comprador, deseo comparar escenarios con gracia y pagos extraordinarios utilizando TCEA, VAN y TIR, para evaluar su costo desde mi perspectiva. | **Escenario 1: comparación consistente.** Dados entre 2 y 3 escenarios con gracia o pagos extraordinarios, cuando se comparan, entonces se muestran TCEA, VAN y TIR con moneda, bases temporales, flujos y escenario ganador por criterio.<br>**Escenario 2: indicador no calculable.** Dados flujos que no permiten obtener un indicador, cuando se procesa el escenario, entonces se explica la causa y no se presenta un valor engañoso. | E07 |
+| US21 | Versionar cotización | Como asesor inmobiliario, deseo emitir y versionar una cotización vinculada a una propiedad, para conservar las condiciones propuestas a cada cliente. | **Escenario 1: emisión y nueva versión.** Dada una propiedad y condiciones completas, cuando el asesor emite y luego modifica la propuesta, entonces se conservan snapshots inmutables con huella SHA-256, autor, fecha y vigencia, generando otra versión sin sobrescribir la anterior.<br>**Escenario 2: aislamiento.** Dado un usuario sin permiso sobre la oferta (tercero no participante, ADR-006), cuando intenta consultar o modificar la cotización, entonces se deniega el acceso sin exponer su contenido. | E08 |
+| US22 | Exportar y compartir cotización | Como asesor inmobiliario, deseo exportar y compartir una versión de cotización en PDF y XLSX, para explicar la propuesta y dar seguimiento a su entrega. | **Escenario 1: exportación equivalente.** Dada una versión autorizada de cotización, cuando se exporta a PDF y XLSX, entonces ambos formatos representan exactamente el mismo snapshot inmutable y cada generación se registra en el historial de exportaciones.<br>**Escenario 2: fallo y control de acceso.** Ante un fallo o reintento de exportación, se conserva la versión sin duplicarla y se informa el estado real; toda descarga o consulta sin autorización se deniega. | E08 |
 
 ## 3.3. Impact Map
 
-El mapa conecta objetivos de negocio, cambios deseados en el comportamiento de las proto-personas y entregables propuestos. Se basa en las hipótesis del capítulo I y los escenarios de 3.1. Las metas son propuestas para medir después del lanzamiento o piloto; no son resultados obtenidos ni compromisos cuya viabilidad ya esté demostrada.
+**El mapa conecta objetivos de negocio, cambios deseados en el comportamiento de las proto-personas y entregables propuestos. Se basa en las hipótesis del capítulo I y los escenarios de 3.1. Las metas son propuestas para medir después del lanzamiento o piloto; no son resultados obtenidos ni compromisos cuya viabilidad ya esté demostrada.**
 
-### Objetivos de negocio propuestos
+**Objetivos de negocio propuestos**
 
-| ID | Objetivo medible y plazo | Medición propuesta | Relación con el capítulo I |
-|---|---|---|---|
-| BG-01 | Lograr que al menos el 25% de compradores que completen una simulación soliciten continuar con una evaluación durante el cuarto mes desde el lanzamiento. | Compradores únicos con simulación completa y solicitud de continuación / compradores únicos con simulación completa en ese mes × 100. Si no hay casos, informar «sin datos». | H1: conversión de simulación a solicitud. Solicitar evaluación no equivale a obtener crédito. |
-| BG-02 | Conseguir que al menos el 70% de compradores recurrentes compare dos o más escenarios durante el cuarto mes desde el lanzamiento. | Compradores recurrentes que comparan escenarios / compradores recurrentes del mes × 100. Se define recurrente como quien utiliza la plataforma en dos o más días distintos del mes. | H3: uso de comparación antes de decidir. El plazo y la definición operativa se proponen para esta medición. |
-| BG-03 | Alcanzar un tiempo mediano inferior a cinco minutos para preparar y emitir una cotización referencial completa al finalizar el tercer mes del piloto con asesores. | Medir desde que están disponibles los datos requeridos hasta emitir la cotización; reportar mediana, número de tareas, errores e intentos incompletos. La rapidez solo se considera junto con la revisión de integridad de la propuesta. | H2: agilizar cotizaciones. El plazo y la mediana son propuestas; la referencia de 45 minutos necesita una medición inicial real. |
+| **ID** | **Objetivo medible y plazo** | **Medición propuesta** | **Relación con el capítulo I** |
+| --- | --- | --- | --- |
+| **BG-01** | **Lograr que al menos el 25% de compradores que completen una simulación soliciten continuar con una evaluación durante el cuarto mes desde el lanzamiento.** | **Compradores únicos con simulación completa y solicitud de continuación / compradores únicos con simulación completa en ese mes × 100. Si no hay casos, informar «sin datos».** | **H1: conversión de simulación a solicitud. Solicitar evaluación no equivale a obtener crédito.** |
+| **BG-02** | **Conseguir que al menos el 70% de compradores recurrentes compare dos o más escenarios durante el cuarto mes desde el lanzamiento.** | **Compradores recurrentes que comparan escenarios / compradores recurrentes del mes × 100. Se define recurrente como quien utiliza la plataforma en dos o más días distintos del mes.** | **H3: uso de comparación antes de decidir. El plazo y la definición operativa se proponen para esta medición.** |
+| **BG-03** | **Alcanzar un tiempo mediano inferior a cinco minutos para preparar y emitir una cotización referencial completa al finalizar el tercer mes del piloto con asesores.** | **Medir desde que están disponibles los datos requeridos hasta emitir la cotización; reportar mediana, número de tareas, errores e intentos incompletos. La rapidez solo se considera junto con la revisión de integridad de la propuesta.** | **H2: agilizar cotizaciones. El plazo y la mediana son propuestas; la referencia de 45 minutos necesita una medición inicial real.** |
 
-Las metas tienen actor, comportamiento, umbral y plazo definidos. Su factibilidad y los tamaños de muestra se revisarán con el equipo y el piloto. Los indicadores solo se calcularán a partir de observaciones o eventos reales.
+**Las metas tienen actor, comportamiento, umbral y plazo definidos. Su factibilidad y los tamaños de muestra se revisarán con el equipo y el piloto. Los indicadores solo se calcularán a partir de observaciones o eventos reales.**
 
-### Actores, impactos y entregables
+**Actores, impactos y entregables**
 
-| Business Goal | Actor / Persona | Impacto: cambio esperado de comportamiento | Entregable propuesto | User Stories |
-|---|---|---|---|---|
-| BG-01 | Lucía — Comprador | Comprende los pagos y distingue simulación de evaluación antes de solicitar el siguiente paso. | D-01: resumen explicable de cuota, seguros, gastos y cronograma; D-02: solicitud de continuación asociada al escenario elegido. | Vinculación pendiente con las historias definitivas de 3.2. |
-| BG-02 | Lucía — Comprador | Contrasta alternativas con supuestos visibles y recupera sus opciones antes de decidir. | D-03: comparación de monto, moneda, plazo y costos; D-04: conservación y recuperación de escenarios. | Vinculación pendiente con las historias definitivas de 3.2. |
-| BG-03 | Daniel — Asesor inmobiliario | Reutiliza información y revisa parámetros antes de emitir la cotización. | D-05: preparación de cotizaciones con reutilización de datos y procedencia de parámetros. | Vinculación pendiente con las historias definitivas de 3.2. |
-| BG-03 | Daniel — Asesor inmobiliario | Explica y comparte una versión reconocible para evitar reconstruir la propuesta. | D-06: cotización exportable con versión, autor, fecha y condiciones. | Vinculación pendiente con las historias definitivas de 3.2. |
+| **Business Goal** | **Actor / Persona** | **Impacto: cambio esperado de comportamiento** | **Entregable propuesto** | **User Stories** |
+| --- | --- | --- | --- | --- |
+| **BG-01** | **Lucía — Comprador** | **Comprende los pagos y distingue simulación de evaluación antes de solicitar el siguiente paso.** | **D-01: resumen explicable de cuota, seguros, gastos y cronograma; D-02: solicitud de continuación asociada al escenario elegido.** | **US19: simulación financiera; US11: visualización del cronograma; US12: descarga XLSX; US21: cotización versionada; US16: contacto por mensajería.** |
+| **BG-02** | **Lucía — Comprador** | **Contrasta alternativas con supuestos visibles y recupera sus opciones antes de decidir.** | **D-03: comparación de monto, moneda, plazo y costos; D-04: conservación y recuperación de escenarios.** | **US20: comparación de escenarios; US19: cálculo; US13: búsqueda de inmuebles; US14: filtros por tags; US07: registro de propiedades.** |
+| **BG-03** | **Daniel — Asesor inmobiliario** | **Reutiliza información y revisa parámetros antes de emitir la cotización.** | **D-05: preparación de cotizaciones con reutilización de datos y procedencia de parámetros.** | **US07: registro de propiedades; US19: cálculo de escenarios; US21: emisión y conservación de cotizaciones.** |
+| **BG-03** | **Daniel — Asesor inmobiliario** | **Explica y comparte una versión reconocible para evitar reconstruir la propuesta.** | **D-06: cotización exportable con versión, autor, fecha y condiciones.** | **US21: versiones de cotización; US22: exportación y envío PDF/XLSX; US12: descarga de cronograma; US18: respaldo de conversaciones.** |
 
-<div align="center">
-  <img src="Resources/avance-1/impact_map.png" alt="Impact Map" width="750">
-</div>
+![*Estado del entregable:*](Resources/tf1/word-0bc60e9ee4aa.png)
 
-```mermaid
-flowchart LR
-    G1["BG-01: 25% solicita continuar en el mes 4"] --> A1["Lucía · Comprador"]
-    A1 --> I1["Comprende pagos y solicita el siguiente paso"]
-    I1 --> D1["D-01: resumen y cronograma explicables"]
-    I1 --> D2["D-02: solicitud ligada al escenario"]
-    G2["BG-02: 70% compara en el mes 4"] --> A2["Lucía · Comprador"]
-    A2 --> I2["Contrasta y recupera alternativas"]
-    I2 --> D3["D-03: comparación con supuestos visibles"]
-    I2 --> D4["D-04: escenarios guardados"]
-    G3["BG-03: mediana menor de 5 min al mes 3 del piloto"] --> A3["Daniel · Asesor inmobiliario"]
-    A3 --> I3["Reutiliza datos y verifica parámetros"]
-    A3 --> I4["Explica y comparte una versión identificada"]
-    I3 --> D5["D-05: preparación de cotizaciones"]
-    I4 --> D6["D-06: exportación identificada"]
-```
-
-**Estado del entregable:** la estructura anterior es un borrador local. Falta trasladar el mapa a UXPressia utilizando las fichas de personas, incorporar la captura y añadir los IDs y descripciones de User Stories en formato «Como… deseo… para…» cuando el trabajo de 3.2 esté disponible. Los identificadores D-01 a D-06 representan entregables del mapa y no sustituyen los IDs de historias.
+**Estado del entregable:** el mapa dispone de relaciones con las historias del catálogo 3.2, incluidas las cuatro capacidades financieras incorporadas como propuesta. Falta trasladarlo a UXPressia, incorporar la captura y validar las relaciones con el equipo. D-01 a D-06 identifican entregables del mapa y no sustituyen IDs de historias.
 
 ## 3.4. Product Backlog
 
-**Estado:** se prepara el método y la estructura del backlog. Las historias se están desarrollando en 3.2; la lista priorizada y sus estimaciones se incorporarán después de acordar ese catálogo.
+**Estado:** el Product Backlog consolida las 22 historias del catálogo 3.2 (105 Story Points en total), ordenadas por valor de negocio. Las historias US19–US22 formalizan las cuatro capacidades financieras conductoras del capítulo IV, ejecutadas en el Sprint 4.
 
-**Priorización propuesta:** ordenar las historias por el valor que aportan a BG-01, BG-02 y BG-03, considerando la tarea que resuelven, el alcance de su beneficio y sus dependencias. Primero se evaluará el flujo que permite obtener y comprender una simulación; luego su comparación, recuperación y uso en cotizaciones. Este orden de capacidades es preliminar y no asigna prioridad definitiva a historias aún no disponibles. Seguridad y autenticación se tratarán como requisitos transversales y dependencias técnicas; no se colocarán automáticamente al inicio solo por ser infraestructura, conforme a la guía.
+**Priorización por valor de negocio:** primero se consideran la simulación del crédito y la comprensión del cronograma (US19 y US11, BG-01), seguidas por comparación de escenarios (US20, BG-02), cotizaciones versionadas y exportación (US21 y US22, BG-03), y descarga del cronograma (US12). Después se ubican catálogo, búsqueda, contacto y soporte comercial; las capacidades de suscripción, cuenta y asistencia complementan ese flujo. La autenticación y autorización son dependencias transversales obligatorias para las operaciones protegidas y no determinan el primer lugar del backlog.
 
-**Estimación propuesta:** el equipo estimará esfuerzo relativo con Story Points de la escala `1, 2, 3, 5, 8`, considerando complejidad, incertidumbre e integración. Se elegirá una historia entendida por todos como referencia, se compararán las demás y se dividirán las que excedan ocho puntos. Los puntos no equivalen a horas ni se asignarán hasta revisar los criterios de aceptación.
+**Estimación:** se utiliza la escala 1, 2, 3, 5, 8 Story Points para comparar complejidad, incertidumbre e integración. US01=3, US05=5, US07=5, US13=3 y US16=5 suman los 21 puntos de Sprint 1. Las estimaciones del resto de historias sirven de referencia para los Sprint Backlogs de la sección 5.3; una historia que exceda ocho puntos debe descomponerse. Los puntos no equivalen a horas trabajadas ni a velocidad.
 
-**Estructura de la tabla exigida por la guía:**
+La ejecución debe resolver las dependencias antes de entregar el recorrido completo: US11 requiere un cronograma vinculado al crédito ofrecido; US20 requiere resultados comparables de US19; US21 necesita datos de propiedad y reglas de versión; US22 requiere la versión emitida por US21. Autenticación y permisos deben integrarse antes de exponer recursos privados. Estas dependencias condicionan tareas y entregas, aunque su posición en el backlog responda al valor para el usuario.
 
-| # Orden | User Story ID | Título | Descripción | Story Points (1 / 2 / 3 / 5 / 8) |
-|---|---|---|---|---|
+**Product Backlog: catálogo y estimaciones iniciales propuestas**
 
-La tabla se completará con IDs y descripciones de 3.2, evitando duplicar o renombrar las historias de forma independiente. Para cada historia se comprobará su relación con un entregable del Impact Map, sus criterios de aceptación y las dependencias que condicionan su ejecución. El estado y el Sprint se podrán registrar como campos adicionales en la herramienta de gestión.
+| **N.º** | **ID** | **Título** | **Descripción** | **SP** |
+| --- | --- | --- | --- | --- |
+| 1 | US19 | Simular crédito | Como comprador, deseo simular un crédito en PEN o USD con tasa nominal o efectiva, para conocer su cronograma y pago total. | 5 |
+| 2 | US11 | Visualizar cronograma | Como usuario, quiero visualizar el cronograma de pagos detallado del crédito ofrecido, para planificar mis finanzas con precisión. | 5 |
+| 3 | US20 | Comparar escenarios | Como comprador, deseo comparar escenarios con gracia y pagos extraordinarios utilizando TCEA, VAN y TIR, para evaluar su costo desde mi perspectiva. | 8 |
+| 4 | US21 | Versionar cotización | Como asesor inmobiliario, deseo emitir y versionar una cotización vinculada a una propiedad, para conservar las condiciones propuestas a cada cliente. | 8 |
+| 5 | US22 | Exportar y compartir cotización | Como asesor inmobiliario, deseo exportar y compartir una versión de cotización en PDF y XLSX, para explicar la propuesta y dar seguimiento a su entrega. | 8 |
+| 6 | US12 | Descargar cronograma XLSX | Como usuario, quiero descargar el cronograma de pagos en un archivo .xlsx, para revisarlo sin conexión o compartirlo fácilmente. | 3 |
+| 7 | US07 | Registrar inmueble | Como usuario, quiero registrar un bien inmobiliario, para guardarlo en mi cuenta y gestionar sus detalles. | 5 |
+| 8 | US13 | Buscar inmuebles | Como usuario, quiero utilizar una barra de búsqueda en el aplicativo, para localizar inmuebles específicos de manera rápida. | 3 |
+| 9 | US14 | Filtrar por tags | Como usuario, quiero buscar inmuebles utilizando filtros por tags, para encontrar propiedades que se adapten a mis preferencias específicas. | 3 |
+| 10 | US16 | Mensajería integrada | Como usuario, quiero utilizar un sistema de mensajería integrado, para comunicarme directamente con los bancos o propietarios de los inmuebles. | 5 |
+| 11 | US10 | Notificar oferta de crédito | Como usuario, quiero recibir una notificación inmediata cuando un banco me ofrezca un crédito, para enterarme al instante de las oportunidades disponibles. | 5 |
+| 12 | US18 | Descargar conversación | Como usuario, quiero descargar el historial de una conversación en un botón dedicado, para mantener un respaldo de los acuerdos o charlas sostenidas. | 3 |
+| 13 | US09 | Verificar legitimidad | Como usuario, quiero verificar la legitimidad de mi bien inmobiliario, para demostrar que es un inmueble genuino y legal. | 8 |
+| 14 | US08 | Eliminar inmueble | Como usuario, quiero eliminar un bien inmobiliario ya registrado, para quitar de mi lista las propiedades que ya no poseo. | 2 |
+| 15 | US05 | Elegir procesador de pago | Como usuario, quiero seleccionar entre diversos procesadores de pago, para realizar la transacción con mi método preferido. | 5 |
+| 16 | US06 | Consultar estado de pago | Como usuario, quiero verificar el estado de mi pago, para confirmar que mi suscripción está activa. | 3 |
+| 17 | US02 | Actualizar perfil | Como usuario, quiero modificar los datos de mi perfil, para mantener mi información actualizada. | 3 |
+| 18 | US04 | Cerrar sesión | Como usuario, quiero cerrar mi sesión activa, para proteger mi cuenta al dejar de usar la plataforma. | 1 |
+| 19 | US01 | Inicio de sesión | Como usuario, quiero utilizar mi correo y contraseña, para ingresar a mi cuenta. | 3 |
+| 20 | US03 | Autenticación en dos pasos | Como usuario, quiero habilitar la autenticación de dos pasos, para añadir una capa extra de seguridad a mi cuenta. | 8 |
+| 21 | US17 | Bloquear contactos | Como usuario, quiero tener la opción de bloquear a otros usuarios en la mensajería, para evitar comunicaciones no deseadas o molestas. | 3 |
+| 22 | US15 | Asistencia mediante IA | Como usuario, quiero interactuar con una IA de apoyo en la búsqueda, para recibir recomendaciones personalizadas y resolver dudas sobre los inmuebles. | 8 |
 
-### Product Backlog Priorizado
+**Prioridad y sprint son campos distintos.** El número de orden representa el valor esperado para el producto, mientras que la clasificación MoSCoW indica necesidad funcional. La matriz siguiente documenta el sprint planificado y, cuando difiere, el sprint en que la historia se cerró: US01, US07 y US13 se cerraron en el Sprint 2, y US05 y US16 en el Sprint 3 (5.3.1 a 5.3.3). US19–US22 se planificaron y cerraron en el Sprint 4.
 
-| Orden | ID | User Story | Prioridad MoSCoW | Sprint |
-|---|---|---|---|---|
-| 1 | US01 | Como usuario, quiero utilizar mi correo y contraseña, para ingresar a mi cuenta. | Must | Sprint 1 |
-| 2 | US05 | Como usuario, quiero seleccionar entre diversos procesadores de pago, para realizar la transacción con mi método preferido. | Must | Sprint 1 |
-| 3 | US07 | Como usuario, quiero registrar un bien inmobiliario, para guardarlo en mi cuenta y gestionar sus detalles. | Must | Sprint 1 |
-| 4 | US13 | Como usuario, quiero utilizar una barra de búsqueda en el aplicativo, para localizar inmuebles específicos de manera rápida. | Must | Sprint 1 |
-| 5 | US16 | Como usuario, quiero utilizar un sistema de mensajería integrado, para comunicarme directamente con los bancos o propietarios de los inmuebles. | Must | Sprint 1 |
-| 6 | US02 | Como usuario, quiero modificar los datos de mi perfil, para mantener mi información actualizada. | Should | Sprint 2 |
-| 7 | US03 | Como usuario, quiero habilitar la autenticación de dos pasos, para añadir una capa extra de seguridad a mi cuenta. | Should | Sprint 2 |
-| 8 | US04 | Como usuario, quiero cerrar mi sesión activa, para proteger mi cuenta al dejar de usar la plataforma. | Must | Sprint 2 |
-| 9 | US08 | Como usuario, quiero eliminar un bien inmobiliario ya registrado, para quitar de mi lista las propiedades que ya no poseo. | Should | Sprint 2 |
-| 10 | US10 | Como usuario, quiero recibir una notificación inmediata cuando un banco me ofrezca un crédito, para enterarme al instante de las oportunidades disponibles. | Should | Sprint 2 |
-| 11 | US11 | Como usuario, quiero visualizar el cronograma de pagos detallado del crédito ofrecido, para planificar mis finanzas con precisión. | Should | Sprint 2 |
-| 12 | US14 | Como usuario, quiero buscar inmuebles utilizando filtros por tags, para encontrar propiedades que se adapten a mis preferencias específicas. | Should | Sprint 2 |
-| 13 | US06 | Como usuario, quiero verificar el estado de mi pago, para confirmar que mi suscripción está activa. | Should | Sprint 3 |
-| 14 | US09 | Como usuario, quiero verificar la legitimidad de mi bien inmobiliario, para demostrar que es un inmueble genuino y legal. | Should | Sprint 3 |
-| 15 | US12 | Como usuario, quiero descargar el cronograma de pagos en un archivo .xlsx, para revisarlo sin conexión o compartirlo fácilmente. | Could | Sprint 3 |
-| 16 | US15 | Como usuario, quiero interactuar con una IA de apoyo en la búsqueda, para recibir recomendaciones personalizadas y resolver dudas sobre los inmuebles. | Could | Sprint 3 |
-| 17 | US17 | Como usuario, quiero tener la opción de bloquear a otros usuarios en la mensajería, para evitar comunicaciones no deseadas o molestas. | Could | Sprint 3 |
-| 18 | US18 | Como usuario, quiero descargar el historial de una conversación en un botón dedicado, para mantener un respaldo de los acuerdos o charlas sostenidas. | Could | Sprint 3 |
+| **ID** | **Prioridad MoSCoW** | **Sprint planificado → cierre** |
+| --- | --- | --- |
+| US19 | Must | Sprint 4 |
+| US11 | Should | Sprint 2 |
+| US20 | Must | Sprint 4 |
+| US21 | Must | Sprint 4 |
+| US22 | Must | Sprint 4 |
+| US12 | Could | Sprint 3 |
+| US07 | Must | Sprint 1 → Sprint 2 |
+| US13 | Must | Sprint 1 → Sprint 2 |
+| US14 | Should | Sprint 2 |
+| US16 | Must | Sprint 1 → Sprint 3 |
+| US10 | Should | Sprint 2 |
+| US18 | Could | Sprint 3 |
+| US09 | Should | Sprint 3 |
+| US08 | Should | Sprint 2 |
+| US05 | Must | Sprint 1 → Sprint 3 |
+| US06 | Should | Sprint 3 |
+| US02 | Should | Sprint 2 |
+| US04 | Must | Sprint 2 |
+| US01 | Must | Sprint 1 → Sprint 2 |
+| US03 | Should | Sprint 2 |
+| US17 | Could | Sprint 3 |
+| US15 | Could | Sprint 3 |
 
+**Story Points por sprint:** planificados 21 / 27 / 28 / 29 y cerrados 0 / 38 / 38 / 29 en los Sprints 1 a 4. El Sprint 1 no registró aceptación de historias; sus cinco historias (21 SP) se cerraron en los Sprints 2 y 3. Ambos repartos suman los 105 Story Points del Product Backlog.
 
-
-<div style="page-break-after: always;"></div>
+Estado al cierre del Sprint 4 (25 de noviembre de 2026): las 22 historias del Product Backlog (US01–US22, 105 Story Points según la estimación de la tabla anterior) quedaron implementadas y verificadas con pruebas automatizadas en los cinco microservicios y con recorridos E2E en el navegador. Las secciones 5.3.3 y 5.3.4 detallan la evidencia de los Sprints 3 y 4.
 
 # Capítulo IV: Product Architecture Design
 
-<a id="41-design-concepts-viewpoints--er-diagrams"></a>
-## 4.1. Design Concepts, ViewPoints & ER Diagrams
+## 4.1 Design Concepts, ViewPoints & ER Diagrams
 
-La arquitectura propuesta utiliza microservicios delimitados mediante Domain-Driven Design, Cada servicio posee sus reglas de negocio, contratos de integración y almacenamiento. Dentro de los servicios se aplica Clean Architecture para separar el dominio de los mecanismos de comunicación, persistencia y despliegue.
+La arquitectura propuesta utiliza microservicios delimitados mediante Domain-Driven Design (Newman, 2021; Richardson, 2018). Cada servicio posee sus reglas de negocio, contratos de integración y almacenamiento. Dentro de los servicios se aplica Clean Architecture para separar el dominio de los mecanismos de comunicación, persistencia y despliegue.
 
 El dominio financiero constituye el núcleo del producto. La autenticación, el catálogo inmobiliario, las cotizaciones y las notificaciones colaboran con ese núcleo mediante interfaces explícitas, sin incorporar las fórmulas de amortización en componentes de presentación o infraestructura.
 
 ### 4.1.1. Principles Statements
 
 Se establecen cinco principios arquitectónicos que orientan la descomposición del sistema y la evaluación de sus decisiones.
-
 
 | **ID** | **Principio** | **Declaración arquitectónica** | **Aplicación en CrediCasa** | **Evidencia de cumplimiento** |
 | --- | --- | --- | --- | --- |
@@ -1025,11 +1141,12 @@ Se establecen cinco principios arquitectónicos que orientan la descomposición 
 | PA-04 | Security by Design | La autorización, la minimización de datos y la protección de información forman parte del diseño inicial. | Autenticación centralizada; autorización por objeto y tenant en cada servicio; cifrado y auditoría de operaciones sensibles. | Matriz de permisos y pruebas negativas de acceso entre usuarios e inmobiliarias. |
 | PA-05 | Autonomía de Datos | Cada bounded context administra sus datos y sus invariantes mediante su propio servicio. | Ningún microservicio consulta directamente tablas de otro; las referencias externas se resuelven mediante APIs, eventos o snapshots. | Credenciales separadas, restricciones locales y ausencia de joins entre bases de servicios. |
 
+**Nota de alcance:** En la implementación del MVP, el aislamiento de acceso (PA-04) se aplica por propietario y participante mediante JWT HS256 propio en lugar de entidades Tenant y OIDC/PKCE (ver ADR-006 y ADR-007).
+
 **Aplicación del determinismo.** La reproducibilidad financiera comprende importes, tasas, cronogramas e indicadores. Los identificadores técnicos y las fechas de registro pueden variar entre ejecuciones. Por ello, el hash financiero excluye metadatos operativos y se calcula sobre una representación canónica de entradas, reglas y resultados.
 
 **Aplicación de la autonomía.** La independencia de datos no elimina la necesidad de consistencia. Las invariantes internas se protegen mediante transacciones ACID; los procesos entre servicios utilizan estados explícitos, idempotencia y consistencia eventual.
 
-<a id="412-approaches-statements-architectural-styles--patterns"></a>
 ### 4.1.2. Approaches Statements Architectural Styles & Patterns
 
 #### Estilo arquitectónico de microservicios
@@ -1044,17 +1161,17 @@ El estilo introduce costos operativos: comunicación de red, observabilidad dist
 
 DDD permite organizar el sistema alrededor de conceptos del negocio y de un lenguaje ubicuo. Se distinguen los siguientes términos:
 
-**Escenario de simulación:** conjunto de entradas financieras que define una alternativa hipotecaria.
+- **Escenario de simulación:** conjunto de entradas financieras que define una alternativa hipotecaria.
 
-**Cronograma:** secuencia de obligaciones, intereses, amortizaciones, seguros y saldos.
+- **Cronograma:** secuencia de obligaciones, intereses, amortizaciones, seguros y saldos.
 
-**Condición financiera:** tasa, plazo, seguro, cargo y regla comercial de un producto identificado.
+- **Condición financiera:** tasa, plazo, seguro, cargo y regla comercial de un producto identificado.
 
-**Cotización:** propuesta comercial construida a partir de una simulación y una propiedad.
+- **Cotización:** propuesta comercial construida a partir de una simulación y una propiedad.
 
-**Versión de cotización:** representación histórica inmutable de una propuesta.
+- **Versión de cotización:** representación histórica inmutable de una propuesta.
 
-**Tenant:** ámbito de una inmobiliaria o espacio personal de un comprador.
+- **Tenant:** ámbito de una inmobiliaria o espacio personal de un comprador.
 
 El lenguaje diferencia la **cuota financiera**, compuesta por capital e intereses, del **pago total**, que incorpora seguros y cargos aplicables. Asimismo, distingue una propuesta referencial de una aprobación bancaria.
 
@@ -1062,13 +1179,13 @@ El lenguaje diferencia la **cuota financiera**, compuesta por capital e interese
 
 Cada servicio se organiza en cuatro capas:
 
-**Dominio:** entidades, value objects, invariantes y políticas de negocio.
+1.  **Dominio:** entidades, value objects, invariantes y políticas de negocio.
 
-**Aplicación:** casos de uso, coordinación transaccional y puertos.
+2.  **Aplicación:** casos de uso, coordinación transaccional y puertos.
 
-**Adaptadores:** controladores REST, consumidores de eventos y repositorios.
+3.  **Adaptadores:** controladores REST, consumidores de eventos y repositorios.
 
-**Infraestructura:** bases de datos, RabbitMQ, almacenamiento de archivos y clientes externos.
+4.  **Infraestructura:** bases de datos, RabbitMQ, almacenamiento de archivos y clientes externos.
 
 Las dependencias del código apuntan hacia el dominio. En particular, el núcleo financiero no depende de Spring MVC, de una base de datos ni de RabbitMQ para ejecutar sus fórmulas.
 
@@ -1078,48 +1195,46 @@ REST se utiliza cuando el solicitante necesita una respuesta inmediata: consulta
 
 La comunicación Event-Driven con RabbitMQ se utiliza para acciones desacopladas: notificar la emisión de una propuesta, generar documentos y propagar cambios de estado.
 
-
 | **Operación** | **Mecanismo** | **Justificación** |
 | --- | --- | --- |
 | Ejecutar una simulación | REST síncrono | El usuario necesita resultados para ajustar y comparar parámetros. |
 | Obtener una propiedad para cotizar | REST síncrono | Debe comprobarse su existencia, acceso y versión antes de emitir la propuesta. |
 | Crear una versión de cotización | REST síncrono | El asesor necesita confirmación de la persistencia de la propuesta. |
-| Generar PDF/​XLSX | Evento asíncrono | La generación puede tardar y no debe prolongar la transacción comercial. |
+| Generar PDF/XLSX | Evento asíncrono | La generación puede tardar y no debe prolongar la transacción comercial. |
 | Enviar una notificación | Evento asíncrono | Un fallo del proveedor no debe invalidar una cotización persistida. |
 | Informar una actualización de reglas | Evento asíncrono | Permite actualizar consumidores sin depender de una llamada simultánea. |
 
-Se adopta entrega **al menos una vez**. Los consumidores deben tolerar duplicados. RabbitMQ distingue las confirmaciones del productor de los acknowledgements del consumidor; ambas participan en la confiabilidad, pero no sustituyen la idempotencia de negocio.
+**Nota de reconciliación (TF1):** en el MVP la exportación PDF/XLSX es síncrona y cada ejecución se registra en export_jobs (ADR-003). Los eventos asíncronos implementados son credit.offer.issued.v1 y quotation.version.issued.v1, que quotation-deal-service publica mediante Transactional Outbox y communication-notification-service consume con Idempotent Inbox y DLQ; el evento de actualización de reglas queda en el Roadmap junto con los RuleSets (ADR-002).
 
-Para publicar eventos relacionados con cambios de negocio se utiliza **Transactional Outbox**: la actualización del agregado y el registro del evento se confirman en la misma transacción local. Un publicador posterior remite el evento al broker.
+Se adopta entrega **al menos una vez**. Los consumidores deben tolerar duplicados. RabbitMQ distingue las confirmaciones del productor de los acknowledgements del consumidor (RabbitMQ, s.f.); ambas participan en la confiabilidad, pero no sustituyen la idempotencia de negocio.
+
+Para publicar eventos relacionados con cambios de negocio se utiliza **Transactional Outbox**: la actualización del agregado y el registro del evento se confirman en la misma transacción local (Richardson, 2018). Un publicador posterior remite el evento al broker.
 
 #### API Gateway
 
 El API Gateway constituye el punto de entrada para Web y Android. Sus responsabilidades son:
 
-Enrutar solicitudes.
+- Enrutar solicitudes.
 
-Validar tokens y aplicar controles generales de acceso.
+- Validar tokens y aplicar controles generales de acceso.
 
-Limitar consumo y tamaño de solicitudes.
+- Limitar consumo y tamaño de solicitudes.
 
-Propagar identificadores de correlación.
+- Propagar identificadores de correlación.
 
-Estandarizar respuestas de infraestructura.
+- Estandarizar respuestas de infraestructura.
 
-Aplicar políticas CORS para el cliente Web.
+- Aplicar políticas CORS para el cliente Web.
 
 El Gateway no ejecuta fórmulas, no modifica cotizaciones y no reemplaza la autorización dentro de los servicios. Cada microservicio comprueba los permisos sobre los objetos que administra.
 
 ### 4.1.3. Context Diagram
 
-La vista C4 de nivel 1 delimita CrediCasa, sus usuarios y las dependencias externas relevantes. El contexto evita detalles de implementación y presenta las relaciones necesarias para comprender el alcance del producto.
+La vista C4 de nivel 1 (C4 Model, s.f.) delimita CrediCasa, sus usuarios y las dependencias externas relevantes. El contexto evita detalles de implementación y presenta las relaciones necesarias para comprender el alcance del producto.
 
+![Ilustración de CrediCasa](Resources/capitulo-4/figura1_c4_context.png)
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura1_c4_context.png" alt="Figura 1 — Vista arquitectónica C4 Nivel 1" width="850">
-</p>
-
-<p align="center"><em>Figura 1 — Vista arquitectónica. Código Mermaid en el Anexo A.</em></p>
+Figura 1 — Diagrama de contexto C4, nivel 1 (diseño v1.0). Código Mermaid en el Anexo A.
 
 **Comprador.** Configura escenarios, revisa costos, compara alternativas y consulta propuestas compartidas con su cuenta.
 
@@ -1127,31 +1242,33 @@ La vista C4 de nivel 1 delimita CrediCasa, sus usuarios y las dependencias exter
 
 **SBS.** Proporciona el marco normativo y fuentes públicas pertinentes. La actualización de reglas se realiza mediante revisión e incorporación controlada de documentos; no se presupone una API que apruebe simulaciones.
 
-**RENIEC.** Representa una integración de validación de identidad condicionada a acceso autorizado. En AV2 puede utilizarse un adaptador simulado identificado como tal. Esta integración no acredita propiedad ni situación registral de un inmueble.
+**RENIEC.** Representa una integración de validación de identidad condicionada a acceso autorizado. En TB2 puede utilizarse un adaptador simulado identificado como tal. Esta integración no acredita propiedad ni situación registral de un inmueble.
 
 **Pasarela de Pagos.** Procesa suscripciones de CrediCasa. No participa en el desembolso ni en el cobro del crédito hipotecario.
 
 **Notificaciones.** Provee canales transaccionales. Deben distinguirse los estados de solicitud, aceptación del proveedor y entrega confirmada.
 
+**Vista de contexto actualizada (v2.0)**
+
+Al cierre del TF1 el contexto incorpora los sistemas externos que se integraron en los Sprints 3 y 4: el registro SUNARP para la verificación de partidas y las pasarelas de pago en modo sandbox. Las tasas bancarias se consultan mediante una capa anticorrupción protegida por Resilience4j.
+
+![Figura 1b — Contexto del sistema v2.0 con SUNARP, pasarelas sandbox y proveedores bancarios.](Resources/tf1/word-46b572c25669.png)
+
+*Figura 1b — Contexto del sistema v2.0 con SUNARP, pasarelas sandbox y proveedores bancarios.*
+
 ### 4.1.4. Approach Driven ViewPoints Diagrams
 
-**Vista C4 de nivel 2: contenedores**
+#### Vista C4 de nivel 2: contenedores
 
 La vista de contenedores identifica aplicaciones, servicios, broker y almacenes. El término “contenedor C4” representa una unidad ejecutable o almacén de datos; no implica que cada elemento sea necesariamente un contenedor Docker.
 
+![Ilustración de CrediCasa](Resources/capitulo-4/figura2a_c4_containers_core.png)
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura2a_c4_containers_core.png" alt="Figura 2a — Contenedores: canales, servicios y bases propietarias" width="850">
-</p>
+Figura 2a — Contenedores: canales, servicios y bases propietarias.
 
-<p align="center"><em>Figura 2a — Contenedores: canales, servicios y bases propietarias.</em></p>
+![Ilustración de CrediCasa](Resources/capitulo-4/figura2b_c4_containers_integrations.png)
 
-
-<p align="center">
-  <img src="Resources/capitulo-4/figura2b_c4_containers_integrations.png" alt="Figura 2b — Contenedores: integraciones, eventos y notificaciones" width="850">
-</p>
-
-<p align="center"><em>Figura 2b — Contenedores: integraciones, eventos y notificaciones. Modelo completo en el Anexo A.</em></p>
+Figura 2b — Contenedores: integraciones, eventos y notificaciones. Modelo completo en el Anexo A. Nota TF1: vista de diseño v1.0; en la implementación, Notification es communication-notification-service en Java 21/Spring Boot 3.3 (ADR-004).
 
 El procesamiento de exportaciones se realiza mediante un worker perteneciente al bounded context de cotizaciones. Puede desplegarse en un proceso independiente del API para aislar consumo de CPU y memoria, conservando la misma propiedad funcional.
 
@@ -1159,14 +1276,25 @@ La interacción con pagos se encapsula inicialmente en un módulo de suscripcion
 
 #### Mapeo de bounded contexts
 
-
 | **Bounded context** | **Responsabilidades** | **Agregados o conceptos principales** | **Interfaces** |
 | --- | --- | --- | --- |
-| Identity & Access | Identidad, autenticación, MFA, membresías, roles y acceso a la plataforma. | User, Tenant, Membership, Session. | OIDC/​OAuth 2.0; consulta de membresías; eventos de cambios de acceso. |
+| Identity & Access | Identidad, autenticación, MFA, membresías, roles y acceso a la plataforma. | User, Tenant, Membership, Session. | OIDC/OAuth 2.0; consulta de membresías; eventos de cambios de acceso. |
 | Mortgage Pricing & Simulator | Condiciones financieras, conversión de tasas, cronogramas y evaluación de costos. | SimulationScenario, FinancialProductVersion, RuleSet, AmortizationSchedule. | API de simulaciones; lectura autorizada de snapshots; eventos de publicación de reglas. |
 | Property & Project | Proyectos, propiedades, precios publicados y disponibilidad comercial. | Project, Property. | API de catálogo; consulta de versión de propiedad. |
 | Quotation & Deal | Propuestas comerciales, versiones, snapshots, estados y exportación. | Quotation, QuotationVersion, Deal, ExportJob. | API de cotizaciones; eventos de emisión y exportación. |
 | Notification | Preferencias de canal, solicitudes de envío, reintentos y confirmaciones. | NotificationRequest, DeliveryAttempt. | Consumo de eventos; adaptadores de proveedores; callbacks verificados. |
+
+**La tabla anterior es el diseño v1.0. En la versión 2.0 cada bounded context es un microservicio con su propia base; Identity & Access no gestiona tenants ni membresías (ADR-006, ADR-007) y Property & Project se implementó sin la entidad Project.**
+
+#### Mapeo de bounded contexts implementado (v2.0)
+
+| **Microservicio (v2.0)** | **Responsabilidades** | **Agregados implementados** | **Interfaces implementadas** |
+| --- | --- | --- | --- |
+| identity-subscription-service (:8081, identity\_db) | Registro, perfil, inicio y cierre de sesión con JWT, segundo factor TOTP, suscripciones y pasarelas sandbox; API interna de cuentas. | Account, Subscription, SubscriptionPlan, PaymentRecord. | /api/v1/auth, /api/v1/users/me, /api/v1/users/me/two-factor, /api/v1/payments, /api/v1/subscriptions/status; /api/v1/internal/accounts y /api/v1/internal/tokens/status. |
+| property-catalog-service (:8082, property\_db) | Catálogo de propiedades del asesor, filtros, legitimidad registral SUNARP y asistente de recomendación. | Property, PropertyLegitimacyReport, AiPropertyRecommendation. | /api/v1/properties, /api/v1/ai; /api/v1/internal/properties. |
+| mortgage-pricing-service (:8083, pricing\_db) | Simulación con método francés, TEA/TNA, gracia, balón, prepagos, métricas, historial, comparador y referencias bancarias con circuit breaker. | Quotation, Installment, FinancialMetrics, RateTerms, ScenarioComparison, BankRateBenchmark. | /api/v1/simulations, /api/v1/banking/benchmarks. |
+| quotation-deal-service (:8084, quotation\_db) | Ofertas del asesor al comprador, versiones inmutables con SHA-256, exportación PDF/XLSX y publicación de eventos por Transactional Outbox. | CreditOffer, QuotationVersion, ExportJob, OutboxEvent. | /api/v1/offers y subrecursos; publica credit.offer.issued.v1 y quotation.version.issued.v1. |
+| communication-notification-service (:8085, communication\_db) | Avisos de ofertas, conversaciones entre participantes, bloqueo de usuarios y exportación de transcripciones. | OfferNotification, Conversation, ChatMessage, UserBlock, InboxEntry. | /api/v1/notifications, /api/v1/messages; consume los eventos con Idempotent Inbox y DLQ. |
 
 #### Relaciones estratégicas de DDD
 
@@ -1186,6 +1314,40 @@ Toda información privada pertenece a un ámbito de acceso. En B2B, el tenant re
 
 El tenantId enviado por el cliente nunca se acepta sin validación. El servicio lo obtiene o contrasta con el contexto autenticado y verifica la membresía. Las consultas incluyen filtros de tenant y, cuando corresponda, propietario o permiso de compartición.
 
+**Nota de implementación (TF1):** el MVP no implementa la entidad Tenant. El aislamiento se aplica por propietario y por participante (owner_id, issuer_id/recipient_id, participant_a_id/participant_b_id), tomando el identificador del JWT validado. La decisión y su alcance se registran en ADR-006; esta vista describe el diseño objetivo para la fase B2B multi-inmobiliaria.
+
+**Vistas implementadas en la versión 2.0**
+
+Las vistas siguientes corresponden a la implementación del Sprint 4: cinco microservicios Spring Boot detrás de api-gateway, una librería compartida (credicasa-shared-kernel), PostgreSQL con una base por servicio y RabbitMQ para los eventos entre cotizaciones y notificaciones. Las vistas de proceso y de desarrollo siguen el modelo 4+1.
+
+![Figura 2c — Contenedores v2.0: SPA, API Gateway, cinco microservicios, PostgreSQL y RabbitMQ.](Resources/tf1/word-3ad0afe9a605.png)
+
+*Figura 2c — Contenedores v2.0: SPA, API Gateway, cinco microservicios, PostgreSQL y RabbitMQ.*
+
+![Figura 2d — Componentes de los cinco bounded contexts implementados.](Resources/tf1/word-aa2443dc214a.png)
+
+*Figura 2d — Componentes de los cinco bounded contexts implementados.*
+
+![Figura 2e — Vista de proceso (4+1): emisión de oferta, evento y notificación.](Resources/tf1/word-1449758434b6.png)
+
+*Figura 2e — Vista de proceso (4+1): emisión de oferta, evento y notificación.*
+
+![Figura 2f — Vista de desarrollo (4+1): módulos Maven y dependencias permitidas.](Resources/tf1/word-10241543d72a.png)
+
+*Figura 2f — Vista de desarrollo (4+1): módulos Maven y dependencias permitidas.*
+
+**Mapa de vistas 4+1**
+
+La tabla relaciona cada vista del modelo 4+1 con las figuras del informe que la representan.
+
+| **Vista 4+1** | **Artefactos del informe** |
+| --- | --- |
+| Lógica | Fig. 6 (Strategy y Factory Method, diseño v1.0), Fig. 6b (clases consolidadas v2.0) y diagramas entidad-relación de 4.1.5 (Fig. 3a a 3f). |
+| Proceso | Fig. 2e (emisión de oferta, evento y notificación), Fig. 4 (acceso autorizado a una cotización) y Fig. 8a/8b (emisión y exportación). |
+| Desarrollo | Fig. 2f (módulos Maven y dependencias permitidas), verificada por las reglas ArchUnit (35/35). |
+| Física | Fig. 5.11 (despliegue contenerizado de diez contenedores) y Fig. 5.40 (arquitectura en Microsoft Azure, 5.4.1). |
+| Escenarios (+1) | QA-01 a QA-04 (4.2) y US19 a US22 (3.2), contrastados en los experimentos de 5.3.4.4. |
+
 ### 4.1.5. Relational/Non Relational Database Diagram
 
 #### Estrategia de persistencia
@@ -1202,45 +1364,29 @@ El diagrama representa el modelo integrado del dominio. Las relaciones entre con
 
 El modelo integrado se presenta por bases propietarias para facilitar su lectura. Las referencias a otros contextos son lógicas; el código completo se conserva en el Anexo A.
 
+![Ilustración de CrediCasa](Resources/capitulo-4/figura3_er_identity.png)
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura3_er_identity.png" alt="Figura 3 — Identidad y membresías (Modelo de Datos)" width="850">
-</p>
+Figura 3a — Diagrama entidad-relación (diseño v1.0): identidad y membresías.
 
-<p align="center"><em>Figura 3 — Identidad y membresías.</em></p>
+![Ilustración de CrediCasa](Resources/capitulo-4/figura3_er_property.png)
 
+Figura 3b — Diagrama entidad-relación (diseño v1.0): proyectos y propiedades.
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura3_er_property.png" alt="Figura 3 — Proyectos y propiedades (Modelo de Datos)" width="850">
-</p>
+![Ilustración de CrediCasa](Resources/capitulo-4/figura3_er_pricing_products.png)
 
-<p align="center"><em>Figura 3 — Proyectos y propiedades.</em></p>
+Figura 3c — Diagrama entidad-relación (diseño v1.0): pricing, productos.
 
+![Ilustración de CrediCasa](Resources/capitulo-4/figura3_er_pricing_schedule.png)
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura3_er_pricing_products.png" alt="Figura 3 — Pricing: products (Modelo de Datos)" width="850">
-</p>
+Figura 3d — Diagrama entidad-relación (diseño v1.0): pricing, cronograma.
 
-<p align="center"><em>Figura 3 — Pricing: products.</em></p>
+![Ilustración de CrediCasa](Resources/capitulo-4/figura3_er_quotations.png)
 
-
-<p align="center">
-  <img src="Resources/capitulo-4/figura3_er_pricing_schedule.png" alt="Figura 3 — Pricing: schedule (Modelo de Datos)" width="850">
-</p>
-
-<p align="center"><em>Figura 3 — Pricing: schedule.</em></p>
-
-
-<p align="center">
-  <img src="Resources/capitulo-4/figura3_er_quotations.png" alt="Figura 3 — Cotizaciones y exportaciones (Modelo de Datos)" width="850">
-</p>
-
-<p align="center"><em>Figura 3 — Cotizaciones y exportaciones.</em></p>
+Figura 3e — Diagrama entidad-relación (diseño v1.0): cotizaciones y exportaciones.
 
 **Interpretación de relaciones.** Las líneas continuas representan relaciones locales. Las líneas discontinuas representan asociaciones lógicas entre servicios. Una simulación puede ejecutarse sin una propiedad seleccionada; una cotización comercial requiere identificar la propiedad propuesta.
 
 #### Tipos y restricciones físicas
-
 
 | **Elemento** | **Especificación propuesta** |
 | --- | --- |
@@ -1251,11 +1397,11 @@ El modelo integrado se presenta por bases propietarias para facilitar su lectura
 | Fechas de vencimiento | DATE. |
 | Instantes operativos | TIMESTAMPTZ, almacenados en UTC. |
 | Moneda | Restricción CHECK para PEN o USD. |
-| Secuencia del cronograma | UNIQUE(simulation_​id, installment_​number). |
-| Versiones de cotización | UNIQUE(quotation_​id, version_​number). |
-| Membresías | UNIQUE(tenant_​id, user_​id). |
+| Secuencia del cronograma | UNIQUE(simulation\_id, installment\_number). |
+| Versiones de cotización | UNIQUE(quotation\_id, version\_number). |
+| Membresías | UNIQUE(tenant\_id, user\_id). |
 | Principal y plazo | Principal mayor que cero y plazo dentro del rango admitido por el producto. |
-| Control de concurrencia | row_​version para optimistic locking. |
+| Control de concurrencia | row\_version para optimistic locking. |
 
 La información ampliada de versiones y políticas se conserva en snapshots JSONB. Los campos utilizados en búsquedas y restricciones se mantienen también en columnas tipadas.
 
@@ -1266,6 +1412,14 @@ El escenario y sus filas de cronograma se persisten en una transacción local. L
 No se emplean transacciones distribuidas entre Pricing y Quotation. Antes de confirmar la propuesta, Quotation obtiene un resultado autorizado, comprueba su integridad y copia el snapshot.
 
 Las versiones emitidas no se actualizan. Una modificación origina una nueva versión. La conservación histórica debe coexistir con políticas de retención, minimización y tratamiento de datos personales; no justifica almacenar información identificatoria indefinidamente.
+
+**Modelo implementado: una base de datos por microservicio**
+
+En la versión 2.0 cada microservicio administra su propia base PostgreSQL 16 con un usuario y migraciones Flyway independientes. Las referencias entre contextos se guardan como UUID lógicos y se validan por la API interna; no existen claves foráneas entre bases (PA-05, ADR-001).
+
+![Ilustración de CrediCasa](Resources/tf1/word-d92c77ed6652.png)
+
+<span id="_Toc246866071" class="anchor"></span>*Figura 3f — Modelo relacional Database-per-Service: cinco bases aisladas sin claves foráneas cruzadas.*
 
 ### 4.1.6. Design Patterns
 
@@ -1293,14 +1447,13 @@ Las interfaces SimulationRepository y QuotationRepository pertenecen al límite 
 
 Los repositorios trabajan con agregados: no obligan a los casos de uso a conocer tablas ni sentencias SQL. La unidad de trabajo confirma el escenario completo o la versión de cotización junto con su outbox.
 
-**Justificación:** desacopla persistencia, facilita pruebas y concentra el acceso autorizado a los agregados. Los métodos incluyen el ámbito de tenant para reducir consultas incompletas.
+**Justificación:** desacopla persistencia, facilita pruebas y concentra el acceso autorizado a los agregados. Los métodos filtran por el ámbito de propietario o participante obtenido del JWT validado en el MVP (ADR-006) y están preparados para incorporar el ámbito de tenant en la fase B2B multi-inmobiliaria.
 
 #### Circuit Breaker con Resilience4j
 
-Los adaptadores Java de APIs externas utilizan Resilience4j. El circuito transita por los estados CLOSED, OPEN y HALF_OPEN según los resultados y umbrales configurados.
+Los adaptadores Java de APIs externas utilizan Resilience4j (Resilience4j, s.f.). El circuito transita por los estados CLOSED, OPEN y HALF_OPEN según los resultados y umbrales configurados.
 
 Configuración inicial propuesta para una consulta externa:
-
 
 | **Parámetro** | **Valor inicial** |
 | --- | --- |
@@ -1308,33 +1461,38 @@ Configuración inicial propuesta para una consulta externa:
 | Mínimo de llamadas para evaluar | 10 |
 | Umbral de fallos | 50 % |
 | Tiempo en OPEN | 30 segundos |
-| Llamadas de prueba en HALF_​OPEN | 3 |
+| Llamadas de prueba en HALF\_OPEN | 3 |
 | Timeout por consulta | 1 segundo |
 
 Estos valores deben ajustarse mediante pruebas y contratos del proveedor. El Circuit Breaker se complementa con timeout y bulkhead; por sí solo no limita duración ni concurrencia.
 
-#### Fallback por operación:
+**Fallback por operación:**
 
-- Condiciones referenciales: utilizar una versión previamente validada y permitida por la política de vigencia, identificando su fecha y fuente.
-- RENIEC: registrar PENDING_VERIFICATION; no afirmar identidad validada.
-- Pagos: registrar estado pendiente de conciliación; no conceder una suscripción pagada por un timeout.
-- Notificaciones: conservar el envío para reintento.
+• Condiciones referenciales: utilizar una versión previamente validada y permitida por la política de vigencia, identificando su fecha y fuente.
+
+• RENIEC: registrar PENDING_VERIFICATION; no afirmar identidad validada.
+
+• Pagos: registrar estado pendiente de conciliación; no conceder una suscripción pagada por un timeout.
+
+• Notificaciones: conservar el envío para reintento.
+
 Los fallback no crean resultados positivos ficticios ni modifican el costo financiero para ocultar un fallo.
 
 ### 4.1.7. Tactics
 
+Las tácticas se seleccionan del catálogo de tácticas por atributo de calidad (Bass et al., 2021) y se vinculan con los escenarios QA-01 a QA-04 de 4.2; las notas de reconciliación indican cómo se implementó cada una en el MVP.
 
 | **Atributo** | **Táctica** | **Aplicación concreta** | **Compromiso o costo** | **Verificación** |
 | --- | --- | --- | --- | --- |
 | Rendimiento | Reducir dependencias del camino crítico | Calcular con reglas locales versionadas, sin consultas externas durante el motor. | Requiere gestión explícita de vigencia. | Medición de latencia e inspección de trazas. |
 | Rendimiento | Limitar demanda | Rate limiting y límite de períodos y tamaño del escenario. | Solicitudes excesivas reciben rechazo controlado. | Pruebas de saturación y respuestas 429. |
-| Rendimiento | Procesamiento asíncrono | Generar PDF/​XLSX mediante jobs. | El archivo no está disponible inmediatamente. | Tiempo de finalización y estados del job. |
+| Rendimiento | Procesamiento asíncrono | Generar PDF/XLSX mediante jobs. | El archivo no está disponible inmediatamente. | Tiempo de finalización y estados del job. |
 | Rendimiento | Caché selectiva | Cachear condiciones públicas por versión. | Riesgo de datos desactualizados si la clave es incompleta. | Pruebas de invalidación y versionado. |
 | Disponibilidad | Detección y contención de fallos | Timeout, Circuit Breaker y bulkhead en adaptadores. | Mayor configuración operativa. | Inyección de fallos externos. |
 | Disponibilidad | Persistencia de mensajes | Outbox, colas durables y confirmaciones. | Almacenamiento y procesamiento adicional. | Reinicios y recuperación de eventos. |
 | Disponibilidad | Recuperación idempotente | Deduplicación por eventId y clave de negocio. | Requiere tabla inbox o registro equivalente. | Reentrega deliberada de mensajes. |
 | Disponibilidad | Redundancia | Réplicas de servicios sin estado y respaldo de datos. | Costo de infraestructura. | Failover y restauración documentada. |
-| Seguridad | Autorización por objeto | Validar tenant, rol y permiso sobre cotización y archivo. | Evaluación adicional por operación. | Pruebas de IDOR/​BOLA. |
+| Seguridad | Autorización por objeto | Validar tenant, rol y permiso sobre cotización y archivo. | Evaluación adicional por operación. | Pruebas de IDOR/BOLA. |
 | Seguridad | Mínimo privilegio | Usuarios de base y permisos de broker por servicio. | Administración de credenciales. | Revisión de permisos. |
 | Seguridad | Protección de información | TLS, cifrado en reposo y almacenamiento privado. | Gestión de claves. | Inspección de configuración y acceso. |
 | Seguridad | Auditoría | Registrar actor, operación, versión y correlación. | Retención y protección de logs. | Reconstrucción de una operación. |
@@ -1345,14 +1503,15 @@ Los fallback no crean resultados positivos ficticios ni modifican el costo finan
 | Verificabilidad | Observar decisiones | Versiones, hash y diagnósticos del solver. | Datos técnicos adicionales. | Reejecución y comparación. |
 | Verificabilidad | Comprobar invariantes | Balance, pagos, monotonicidad esperada y saldo final. | Desarrollo de un oráculo independiente. | Pruebas de propiedades y casos de referencia. |
 
+**Nota de reconciliación (TF1):** La táctica «Autorización por objeto» se describe aquí según el diseño v1.0. En el MVP se implementó validando el propietario o participante del recurso y el rol obtenidos del JWT HS256 propio, sin entidades Tenant ni permisos por inmobiliaria (ADR-006 y ADR-007). Las operaciones publicadas y sus contratos se detallan en 5.3.4.5. Del mismo modo, la táctica «Procesamiento asíncrono» de exportaciones se implementó de forma síncrona con registro en export_jobs (ADR-003).
+
 ## 4.2. Architectural Drivers
 
 Los architectural drivers son los requisitos que tienen una influencia significativa sobre la estructura del sistema. Para CrediCasa se consideran el propósito del diseño, las funciones principales, los escenarios de calidad, las restricciones y las inquietudes arquitectónicas.
 
-
 | **Categoría** | **Identificadores** |
 | --- | --- |
-| Funcionalidad principal | HU-ARQ-01 a HU-ARQ-04 |
+| Funcionalidad principal | US19 a US22 |
 | Escenarios de calidad | QA-01 a QA-04 |
 | Restricciones | CON-01 a CON-06 |
 | Inquietudes arquitectónicas | AC-01 a AC-05 |
@@ -1363,40 +1522,43 @@ El propósito del diseño es establecer una arquitectura implementable que permi
 
 El diseño debe proporcionar:
 
-1. Un núcleo financiero independiente de presentación y persistencia.
+1\. Un núcleo financiero independiente de presentación y persistencia.
 
-2. Contratos explícitos entre capacidades de negocio.
+2\. Contratos explícitos entre capacidades de negocio.
 
-3. Protección de información personal y comercial.
+3\. Protección de información personal y comercial.
 
-4. Conservación de la evidencia utilizada en cada propuesta.
+4\. Conservación de la evidencia utilizada en cada propuesta.
 
-5. Adaptación controlada a cambios de reglas y condiciones.
+5\. Adaptación controlada a cambios de reglas y condiciones.
 
-6. Criterios medibles para evaluar rendimiento, seguridad y recuperación.
+6\. Criterios medibles para evaluar rendimiento, seguridad y recuperación.
 
-Para AV2, el resultado arquitectónico comprende límites de servicios, modelos de datos, interfaces, decisiones ADR y criterios de validación. La arquitectura no demuestra por sí misma que las métricas se hayan alcanzado; estas se comprueban con la implementación.
+Para TB2, el resultado arquitectónico comprende límites de servicios, modelos de datos, interfaces, decisiones ADR y criterios de validación. La arquitectura no demuestra por sí misma que las métricas se hayan alcanzado; estas se comprueban con la implementación.
 
 ### 4.2.2. Primary Functionality
 
-Se seleccionan cuatro historias que ejercitan el núcleo financiero y su uso comercial. Los IDs siguientes son provisionales y deberán reconciliarse con el catálogo del capítulo III, conservando su trazabilidad.
+Las cuatro historias conductoras corresponden a US19–US22 del catálogo 3.2 y del Product Backlog 3.4. Estas capacidades financieras guiaron las tres iteraciones de ADD y fueron implementadas y verificadas en el Sprint 4 (sección 5.3.4). La tabla de equivalencias conserva los antiguos alias (HU-ARQ-01 a HU-ARQ-04) para trazabilidad con entregas previas.
 
-
-| **ID** | **Historia conductora** | **Criterios de aceptación esenciales** | **Relación con AV1** |
+| **ID** | **Historia conductora** | **Criterios de aceptación esenciales** | **Relación con el catálogo 3.2** |
 | --- | --- | --- | --- |
-| HU-ARQ-01 | Como comprador, deseo simular un crédito en PEN o USD con tasa nominal o efectiva, para conocer su cronograma y pago total. | Conversión de tasas explícita; método francés; desglose de seguros; rechazo de entradas incompatibles; saldo final conciliado. | E04 y escenario de simulación del comprador. |
-| HU-ARQ-02 | Como comprador, deseo comparar escenarios con gracia y pagos extraordinarios utilizando TCEA, VAN y TIR, para evaluar su costo desde mi perspectiva. | Mismas bases temporales; moneda identificada; flujos completos; diagnóstico de indicadores no calculables; reglas visibles. | Comparación financiera de los capítulos I y III. |
-| HU-ARQ-03 | Como asesor inmobiliario, deseo emitir y versionar una cotización vinculada a una propiedad, para conservar las condiciones propuestas a cada cliente. | Snapshot inmutable; autor y fecha; vigencia; cambio mediante nueva versión; aislamiento de tenant. | Escenario del asesor y E03/​E04. |
-| HU-ARQ-04 | Como asesor inmobiliario, deseo exportar y compartir una versión de cotización en PDF y XLSX, para explicar la propuesta y dar seguimiento a su entrega. | Ambos formatos usan el mismo snapshot; estados de exportación y envío; reintentos sin duplicar versiones; acceso autorizado. | Exportación de cronograma en E04. |
+| **Alias anterior** | **ID del catálogo** | **Capacidad financiera propuesta** |  |
+| US19 | Como comprador, deseo simular un crédito en PEN o USD con tasa nominal o efectiva, para conocer su cronograma y pago total. | Conversión de tasas explícita; método francés; desglose de seguros; rechazo de entradas incompatibles; saldo final conciliado. | E07 / US19: cálculo financiero; US11 mantiene la visualización del crédito ofrecido. |
+| US20 | Como comprador, deseo comparar escenarios con gracia y pagos extraordinarios utilizando TCEA, VAN y TIR, para evaluar su costo desde mi perspectiva. | Mismas bases temporales; moneda identificada; flujos completos; diagnóstico de indicadores no calculables; reglas visibles. | E07 / US20: comparación financiera; US13 y US14 mantienen búsqueda y filtros de inmuebles. |
+| US21 | Como asesor inmobiliario, deseo emitir y versionar una cotización vinculada a una propiedad, para conservar las condiciones propuestas a cada cliente. | Snapshot inmutable; autor y fecha; vigencia; cambio mediante nueva versión; aislamiento de tenant. | E08 / US21: propuesta versionada; US07 mantiene el registro del inmueble. |
+| US22 | Como asesor inmobiliario, deseo exportar y compartir una versión de cotización en PDF y XLSX, para explicar la propuesta y dar seguimiento a su entrega. | Ambos formatos usan el mismo snapshot; estados de exportación y envío; reintentos sin duplicar versiones; acceso autorizado. | E08 / US22: cotización en PDF y XLSX y seguimiento; US12 mantiene descarga del cronograma XLSX. |
+| HU-ARQ-01 | US19 | Simular crédito |  |
+| HU-ARQ-02 | US20 | Comparar escenarios |  |
+| HU-ARQ-03 | US21 | Versionar cotización |  |
+| HU-ARQ-04 | US22 | Exportar y compartir cotización |  |
 
-La identidad y la autorización son dependencias transversales de estas historias. Otras capacidades del AV1 pueden conservarse en el product backlog sin convertirse en drivers de las tres iteraciones desarrolladas.
+La identidad y la autorización son dependencias transversales de estas historias. Otras capacidades del TB1 pueden conservarse en el product backlog sin convertirse en drivers de las tres iteraciones desarrolladas.
 
 ### 4.2.3. Quality Attribute Scenarios
 
 Los escenarios siguientes incluyen las seis partes estándar y definen medidas verificables.
 
 #### QA-01. Rendimiento del cálculo financiero
-
 
 | **Parte** | **Especificación** |
 | --- | --- |
@@ -1407,10 +1569,11 @@ Los escenarios siguientes incluyen las seis partes estándar y definen medidas v
 | Respuesta | Normaliza entradas, calcula cronograma e indicadores y devuelve el resultado sin consultar proveedores externos. |
 | Medida de respuesta | Latencia p95 menor de 400 ms y p99 menor de 800 ms en una prueba de 15 minutos; errores técnicos menores de 0,5 %. |
 
+**Nota de verificación (TF1):** el escenario de diseño se mantiene (p95 \< 400 ms y p99 \< 800 ms durante 15 minutos). El experimento k6 de 5.3.4 aplicó un umbral más estricto para p95 (\< 350 ms; p99 \< 800 ms) en una fase sostenida de 60 s, precedida por una fase inicial de 15 s, en un equipo local de laboratorio (Intel Core i5-14400 de 16 hilos lógicos, 31.8 GiB de RAM y Windows 10 Pro), con medición extremo a extremo a través de api-gateway. La corrida de 15 minutos sobre la instancia de referencia se ejecutará en el entorno Azure.
+
 La latencia se mide desde la recepción HTTP en Pricing hasta completar su respuesta. Excluye Internet, el cliente, exportaciones y persistencia opcional del escenario. El tiempo extremo a extremo se registra como una métrica adicional.
 
 #### QA-02. Disponibilidad mediante degradación controlada
-
 
 | **Parte** | **Especificación** |
 | --- | --- |
@@ -1421,24 +1584,26 @@ La latencia se mide desde la recepción HTTP en Pricing hasta completar su respu
 | Respuesta | Abre el circuito, utiliza la versión local y comunica fuente, fecha y condición de fallback. Si no existe una versión permitida, devuelve indisponibilidad controlada. |
 | Medida de respuesta | Timeout máximo de 1 segundo en CLOSED; en OPEN, selección del fallback en menos de 100 ms p95; ninguna respuesta etiqueta datos desactualizados como actuales. |
 
+**Nota de verificación (TF1):** el experimento de caos de 5.3.4.4 detuvo external-bank-mock y verificó la transición CLOSED → OPEN (60 % de fallos), el fallback FALLBACK_CACHED con P95 de 5.3 ms (umbral 100 ms), el TimeLimiter de 1 s, el etiquetado de la fuente en X-Data-Source y la recuperación OPEN → HALF_OPEN → CLOSED; también emitió una oferta con communication-notification-service detenido y comprobó la entrega de exactamente una notificación al reiniciarlo (8/8 comprobaciones). La caída se mantuvo solo lo necesario para esas comprobaciones; la caída sostenida de diez minutos queda para el entorno Azure.
+
 La prueba debe incluir una caída de al menos diez minutos y comprobar que las simulaciones con parámetros locales continúan disponibles. La verificación de identidad y el pago no utilizan un fallback de aprobación.
 
 #### QA-03. Seguridad contra IDOR/BOLA
 
-
 | **Parte** | **Especificación** |
 | --- | --- |
 | Fuente del estímulo | Usuario autenticado sin permiso sobre el recurso solicitado. |
-| Estímulo | Sustituye IDs de cotizaciones, simulaciones, versiones o archivos por IDs de otro usuario o tenant. |
+| Estímulo | Sustituye IDs de cotizaciones, simulaciones, versiones o archivos por IDs de otro usuario. |
 | Artefacto | APIs y mecanismos de descarga de Pricing y Quotation. |
-| Entorno | Operación normal con al menos dos inmobiliarias y varios usuarios por ámbito. |
+| Entorno | Operación normal con varias cuentas de comprador y de asesor, cada una con recursos propios (aislamiento por propietario y participante, ADR-006). |
 | Respuesta | Comprueba permisos sobre cada objeto; rechaza lectura y modificación; registra el intento sin revelar datos sensibles. |
 | Medida de respuesta | El 100 % de casos negativos de la matriz de pruebas se rechaza; cero lecturas, modificaciones o descargas no autorizadas; evento de auditoría correlacionado para cada rechazo. |
+
+**Nota de verificación (TF1):** el aislamiento se aplica por propietario y participante (ADR-006), no por inmobiliaria. Newman ejecutó 20 vectores BOLA/IDOR (Open Worldwide Application Security Project \[OWASP\], 2023), BFLA, JWT inválido o revocado, API interna y path traversal (20/20 solicitudes y 21/21 aserciones aprobadas, sin fugas de datos ni trazas de pila), y las suites \*AdversarialIT de cada servicio repiten esos casos en cada build. El registro \[SECURITY-AUDIT\] cubre los rechazos de suscripciones, legitimidad registral y mensajería; los demás rechazos se registran con su correlationId en el formato RFC 7807, sin un evento de auditoría propio.
 
 La autenticación no acredita acceso a cualquier objeto. OWASP exige controles de autorización en las operaciones que reciben identificadores; utilizar UUID tampoco sustituye esos controles.
 
 #### QA-04. Modificabilidad frente a cambios regulatorios
-
 
 | **Parte** | **Especificación** |
 | --- | --- |
@@ -1449,17 +1614,18 @@ La autenticación no acredita acceso a cualquier objeto. OWASP exige controles d
 | Respuesta | Crea una nueva versión, valida casos de referencia y activa su vigencia sin sobrescribir resultados históricos. |
 | Medida de respuesta | Para un cambio compatible con las extensiones previstas: implementación y validación técnica en un máximo de dos días hábiles desde la recepción de una especificación aprobada; cambios limitados a Pricing y sus pruebas; cero modificaciones de snapshots emitidos. |
 
+**Nota de verificación (TF1):** el experimento de 5.3.4.4 verificó la parte estructural del escenario: una dependencia ilegal del dominio de mortgage-pricing-service hacia application.dto hizo fallar la regla en 2.34 s (2 violaciones) y el build terminó en FAILURE (11.45 s) y, al revertirla, las siete reglas volvieron a aprobarse. Los RuleSets versionados de ADR-002 aún no existen (fase 2 del Roadmap), por lo que el plazo de dos días hábiles para un cambio regulatorio no se ha medido con un caso real.
+
 El umbral excluye interpretación legal y aprobación de la especificación. Un cambio que exija nuevas capacidades o un contrato incompatible requiere una estimación y revisión arquitectónica propias.
 
 ### 4.2.4. Constraints
 
-
 | **ID** | **Restricción** | **Implicación arquitectónica** |
 | --- | --- | --- |
-| CON-01 | Transparencia conforme al marco financiero peruano aplicable. | Registrar condiciones, fuentes, vigencias y componentes del costo; gestionar reglas versionadas. |
+| CON-01 | Transparencia conforme al marco financiero peruano aplicable (SBS, 2017). | Registrar condiciones, fuentes, vigencias y componentes del costo; gestionar reglas versionadas. |
 | CON-02 | Protección de datos personales. | Minimización, control de acceso, retención y tratamiento conforme a base jurídica identificada. |
-| CON-03 | Plataforma Docker/​Spring Boot/​Node.js. | Servicios Java para dominio y transacciones; Node.js/​TypeScript para notificaciones; despliegue reproducible. |
-| CON-04 | Precisión decimal y convención 30/​360 del proyecto. | BigDecimal, políticas de redondeo y períodos normalizados explícitos. |
+| CON-03 | Plataforma Docker/Spring Boot (Java 21). | Servicios Java 21/Spring Boot 3.3 para todos los bounded contexts, incluido communication-notification-service (enmienda ADR-004); despliegue reproducible con Docker Compose y, en la nube, con Azure Container Apps. |
+| CON-04 | Precisión decimal y convención 30/360 del proyecto. | BigDecimal, políticas de redondeo y períodos normalizados explícitos. |
 | CON-05 | Integridad ACID local. | Persistencia atómica de agregados y outbox; consistencia eventual entre servicios. |
 | CON-06 | Integraciones sujetas a acceso real y autorizado. | Adaptadores y mocks diferenciados; ninguna capacidad depende de una API pública no confirmada. |
 
@@ -1471,19 +1637,26 @@ La TCEA representa el costo del crédito considerando los componentes aplicables
 
 La Resolución SBS N.º 00890-2025 modificó disposiciones sobre el seguro de desgravamen. Esta evolución confirma la necesidad de versionar políticas y evitar reglas generales aplicadas a todos los créditos sin distinguir el producto.
 
-El tratamiento de datos considera la Ley N.º 29733 y su reglamento aprobado mediante Decreto Supremo N.º 016-2024-JUS. La arquitectura debe facilitar el ejercicio de derechos, la seguridad y la administración de retención según las obligaciones aplicables.
+El tratamiento de datos considera la Ley N.º 29733 y su reglamento aprobado mediante Decreto Supremo N.º 016-2024-JUS (Congreso de la República del Perú, 2011; Ministerio de Justicia y Derechos Humanos, 2024). La arquitectura debe facilitar el ejercicio de derechos, la seguridad y la administración de retención según las obligaciones aplicables.
 
 El método francés y la convención 30/360 son restricciones financieras del proyecto. No se presentan como la única modalidad legalmente admitida para cualquier crédito hipotecario peruano.
 
 #### Restricciones técnicas
 
-- Los servicios financieros y transaccionales se desarrollan en Spring Boot.
-- Notification Service utiliza Node.js/TypeScript y no recalcula importes.
-- Docker encapsula la ejecución y la configuración por ambiente.
-- PostgreSQL conserva los datos transaccionales.
-- RabbitMQ administra los eventos y trabajos asíncronos.
-- Los importes y tasas se transmiten como cadenas decimales, junto con moneda y semántica.
-- Los clientes presentan los resultados del servidor y no generan cronogramas oficiales mediante aritmética binaria.
+• Los servicios financieros y transaccionales se desarrollan en Spring Boot.
+
+• communication-notification-service se implementó en Java 21/Spring Boot 3.3 (enmienda ADR-004) y no recalcula importes.
+
+• Docker encapsula la ejecución y la configuración por ambiente.
+
+• PostgreSQL conserva los datos transaccionales.
+
+• RabbitMQ administra los eventos y trabajos asíncronos.
+
+• Los importes y tasas se transmiten como cadenas decimales, junto con moneda y semántica.
+
+• Los clientes presentan los resultados del servidor y no generan cronogramas oficiales mediante aritmética binaria.
+
 #### Restricciones ACID
 
 La atomicidad se aplica al límite de cada servicio. Una caída del broker no debe revertir una cotización confirmada: el evento queda pendiente en outbox.
@@ -1496,13 +1669,20 @@ Una consulta fallida a Pricing antes de obtener el snapshot impide emitir la cot
 
 Cada escenario debe identificar:
 
-- Entradas originales y normalizadas.
-- Tipo de tasa y período de capitalización.
-- Convención temporal.
-- Versión del motor y RuleSet.
-- Políticas de seguros, cargos y redondeo.
-- Resultado y hash financiero.
-- Estado, tolerancias y método del solver.
+• Entradas originales y normalizadas.
+
+• Tipo de tasa y período de capitalización.
+
+• Convención temporal.
+
+• Versión del motor y RuleSet.
+
+• Políticas de seguros, cargos y redondeo.
+
+• Resultado y hash financiero.
+
+• Estado, tolerancias y método del solver.
+
 La auditoría debe reconstruir el cálculo sin depender de condiciones bancarias actuales.
 
 #### AC-02. Ajuste del saldo final
@@ -1513,11 +1693,16 @@ El último pago de deuda se determina a partir del saldo anterior y del interés
 
 Se verifican:
 
-- Balance de cada período.
-- Relación entre deuda, pagos y capitalización.
-- Saldo final igual a 0.00.
-- Correspondencia entre cronograma mostrado y flujos de TCEA/TIR.
-- Ajuste dentro del límite previsto por la política de redondeo.
+• Balance de cada período.
+
+• Relación entre deuda, pagos y capitalización.
+
+• Saldo final igual a 0.00.
+
+• Correspondencia entre cronograma mostrado y flujos de TCEA/TIR.
+
+• Ajuste dentro del límite previsto por la política de redondeo.
+
 Si el ajuste supera ese límite, el escenario se rechaza para revisión.
 
 #### AC-03. Aislamiento multi-tenancy
@@ -1527,6 +1712,8 @@ El tenant se verifica en APIs, repositorios, eventos y exportaciones. Los consum
 Los índices y claves de unicidad incluyen el tenant cuando corresponda. Las pruebas deben cubrir lectura, escritura, listado, búsqueda y descarga entre inmobiliarias.
 
 Para documentos sensibles se prefiere una descarga autenticada. Los enlaces temporales de acceso requieren una política explícita porque pueden actuar como credenciales de portador.
+
+**Nota de implementación:** Conforme al ADR-006, el MVP resuelve el aislamiento a nivel de cuenta propietaria y participante (owner_id, issuer_id/recipient_id, participant_a_id/participant_b_id) verificado contra el JWT en cada microservicio y comprobado por los 20 vectores de QA-03. La jerarquía multi-inmobiliaria (Tenants/Projects) se planifica para la fase 2 del Roadmap.
 
 #### AC-04. Riesgo numérico de TCEA/TIR
 
@@ -1540,10 +1727,9 @@ Una cotización debe describir lo que se ofreció en una fecha determinada. Camb
 
 La vigencia comercial se almacena por separado de la integridad histórica. Una propuesta íntegra puede estar vencida y debe mostrarse con ese estado.
 
-<a id="43-add-iterations--attribute-driven-design"></a>
 ## 4.3. ADD Iterations — Attribute-Driven Design
 
-Se emplea ADD 3.0 como marco de diseño guiado por drivers, manteniendo la trazabilidad y la descomposición presentes en ADD 2.0. El método permite seleccionar elementos y conceptos arquitectónicos de acuerdo con funciones, calidad y restricciones.
+Se emplea ADD 3.0 (Software Engineering Institute, 2016) como marco de diseño guiado por drivers, manteniendo la trazabilidad y la descomposición presentes en ADD 2.0 (Software Engineering Institute, 2006). El método permite seleccionar elementos y conceptos arquitectónicos de acuerdo con funciones, calidad y restricciones.
 
 La estructura solicitada por el curso incorpora el backlog como primera subsección. La revisión de entradas de ADD se registra en ese backlog; la definición de interfaces se incluye junto con la asignación de responsabilidades. Así se mantienen las actividades del método y los siete apartados exigidos.
 
@@ -1553,17 +1739,16 @@ Las tres iteraciones refinan sucesivamente la estructura global, el núcleo fina
 
 #### 4.3.1.1. Architectural Design Backlog 1
 
-
 | **ID** | **Elemento de diseño** | **Driver** | **Prioridad** | **Criterio de salida** |
 | --- | --- | --- | --- | --- |
-| AD-01 | Delimitar bounded contexts | HU-ARQ-01 a 04; PA-01 | Alta | Cinco contextos con responsabilidades y propietarios de datos. |
+| AD-01 | Delimitar bounded contexts | US19 a US22; PA-01 | Alta | Cinco contextos con responsabilidades y propietarios de datos. |
 | AD-02 | Definir contexto y contenedores | Propósito de diseño | Alta | Vistas C4 de niveles 1 y 2 consistentes. |
 | AD-03 | Diseñar autenticación y acceso | QA-03; CON-02 | Alta | Flujo de identidad y autorización por objeto. |
 | AD-04 | Definir Gateway y contratos | PA-03; CON-03 | Alta | Rutas, errores y contexto de seguridad definidos. |
 | AD-05 | Definir aislamiento de datos | PA-05; AC-03 | Alta | Sin acceso directo entre bases de servicios. |
 | AD-06 | Delimitar integraciones externas | QA-02; CON-06 | Media | Adaptadores, estados pendientes y mocks identificados. |
 
-**Revisión de entradas.** Se consideran los segmentos del AV1, las cuatro historias conductoras, los escenarios de calidad y las restricciones técnicas. Se identifica que la evaluación crediticia bancaria permanece fuera del sistema.
+**Revisión de entradas.** Se consideran los segmentos del TB1, las cuatro historias conductoras, los escenarios de calidad y las restricciones técnicas. Se identifica que la evaluación crediticia bancaria permanece fuera del sistema.
 
 #### 4.3.1.2. Establish Iteration Goal by Selecting Drivers
 
@@ -1571,10 +1756,14 @@ Las tres iteraciones refinan sucesivamente la estructura global, el núcleo fina
 
 Drivers seleccionados:
 
-- HU-ARQ-01 y HU-ARQ-03.
-- QA-03: autorización frente a IDOR/BOLA.
-- CON-02, CON-03 y CON-06.
-- AC-03: multi-tenancy.
+• US19 y US21.
+
+• QA-03: autorización frente a IDOR/BOLA.
+
+• CON-02, CON-03 y CON-06.
+
+• AC-03: multi-tenancy.
+
 La seguridad se selecciona porque condiciona el modelo de datos, los contratos y las consultas. Incorporarla después exigiría modificar transversalmente el sistema.
 
 **Resultado esperado:** toda operación privada debe ejecutarse bajo un principal y un tenant verificados; ningún servicio requiere acceso a las tablas de otro.
@@ -1583,76 +1772,79 @@ La seguridad se selecciona porque condiciona el modelo de datos, los contratos y
 
 Se refina el sistema completo y se identifican:
 
-- Canales Web y Android.
-- API Gateway.
-- Identity & Access.
-- Pricing, Property, Quotation y Notification.
-- Almacenes de datos por contexto.
-- Adaptadores externos.
+• Canales Web y Android.
+
+• API Gateway.
+
+• Identity & Access.
+
+• Pricing, Property, Quotation y Notification.
+
+• Almacenes de datos por contexto.
+
+• Adaptadores externos.
+
 Identity se refina con mayor detalle. Los algoritmos del simulador y las exportaciones se mantienen como interfaces que serán desarrolladas en las siguientes iteraciones.
 
 #### 4.3.1.4. Choose One or More Design Concepts That Satisfy the Selected Drivers
-
 
 | **Concepto** | **Driver atendido** | **Aplicación** |
 | --- | --- | --- |
 | Microservicios y DDD | PA-01, PA-05 | Separación por capacidades de negocio. |
 | API Gateway | PA-03, CON-03 | Entrada y políticas generales. |
-| OIDC/​OAuth 2.0 con PKCE | QA-03 | Autenticación segura de Web y Android. |
+| OIDC/OAuth 2.0 con PKCE | QA-03 | Autenticación segura de Web y Android. |
 | RBAC y políticas por objeto | QA-03, AC-03 | Rol, membresía, propiedad y compartición. |
 | Database per Service | PA-05 | Autonomía y credenciales independientes. |
 | Clean Architecture | Modificabilidad | Dominio separado de adaptadores. |
 | Anti-Corruption Layer | CON-06, QA-02 | Encapsulamiento de integraciones. |
 
-En Web se recomienda mantener el access token en memoria y proteger el mecanismo de renovación. Android utiliza almacenamiento protegido del sistema. No se implementa criptografía propia ni un protocolo de identidad ad hoc.
+En Web se recomienda mantener el access token en memoria y proteger el mecanismo de renovación. Android utiliza almacenamiento protegido del sistema. No se implementa criptografía propia; se utilizan librerías estándar. Enmienda (TF1, ADR-007): la versión implementada no usa OIDC/OAuth 2.0 con PKCE ni JWKS; identity-subscription-service emite un JWT HS256 y un segundo factor TOTP propios, construidos sobre esas librerías, que validan el gateway y cada servicio, el segundo factor es TOTP y la SPA guarda el token en sessionStorage.
 
 #### 4.3.1.5. Instantiate Architectural Elements, Allocate Responsibilities, and Define Interfaces
 
-
 | **Elemento** | **Responsabilidad** | **Interfaz** |
 | --- | --- | --- |
-| Identity Provider y su adaptador | Autenticar, emitir tokens y publicar claves. | Endpoints OIDC/​OAuth 2.0 y JWKS. |
-| Membership Application Service | Resolver membresías y roles. | GET
-/​api/​v1/​me/​memberships. |
-| API Gateway | Validar contexto general y enrutar. | Rutas /​api/​v1/​*. |
+| Identity Provider y su adaptador | Autenticar, emitir tokens y publicar claves. | Endpoints OIDC/OAuth 2.0 y JWKS. |
+| Membership Application Service | Resolver membresías y roles. | GET<br>/api/v1/me/memberships. |
+| API Gateway | Validar contexto general y enrutar. | Rutas /api/v1/\*. |
 | Resource Authorization Policy | Decidir acceso sobre objetos. | Puerto authorize(principal, action, resource). |
-| Pricing API | Ejecutar y guardar simulaciones. | POST
-/​api/​v1/​simulations/​calculate; POST
-/​api/​v1/​simulations. |
-| Property API | Consultar propiedades autorizadas. | GET
-/​api/​v1/​properties/​{id}. |
-| Quotation API | Administrar propuestas. | POST
-/​api/​v1/​quotations; GET
-/​api/​v1/​quotations/​{id}. |
+| Pricing API | Ejecutar y guardar simulaciones. | POST<br>/api/v1/simulations/calculate; POST<br>/api/v1/simulations. |
+| Property API | Consultar propiedades autorizadas. | GET<br>/api/v1/properties/{id}. |
+| Quotation API | Administrar propuestas. | POST<br>/api/v1/quotations; GET<br>/api/v1/quotations/{id}. |
 
-El contexto interno incluye subject, tenant validado, roles, permisos y correlationId. Los servicios verifican firma, emisor, audiencia y vencimiento del token.
+**Nota de reconciliación (TF1):** La tabla conserva la instanciación del diseño v1.0. El MVP no incorpora un Identity Provider OIDC/OAuth 2.0 con JWKS ni la operación GET /api/v1/me/memberships: la autenticación emite y valida JWT HS256 propios con segundo factor TOTP (ADR-007) y el acceso se decide por propietario y participante (ADR-006). Las operaciones efectivamente publicadas se listan en 5.3.4.5.
+
+El contexto interno incluye subject (UUID de la cuenta), roles, jti y correlationId. Los servicios verifican la firma HS256 y el vencimiento del token; no validan emisor ni audiencia (ADR-007).
 
 **Política de errores:**
 
-- 400: solicitud mal formada.
-- 401: autenticación ausente o inválida.
-- 404: recurso inexistente o no visible, según política.
-- 409: conflicto de versión o de idempotencia.
-- 422: escenario financiero incompatible.
-- 429: límite de consumo.
-- 503: dependencia necesaria indisponible.
+• 400: solicitud mal formada.
+
+• 401: autenticación ausente o inválida.
+
+• 404: recurso inexistente o no visible, según política.
+
+• 409: conflicto de versión o de idempotencia.
+
+• 422: escenario financiero incompatible.
+
+• 429: límite de consumo.
+
+• 503: dependencia necesaria indisponible.
+
 #### 4.3.1.6. Sketch Views — C4 & UML — and Record Design Decisions
 
 Las vistas C4 globales corresponden a 4.1.3 y 4.1.4. La siguiente secuencia UML refina el acceso a una cotización.
 
+![Ilustración de CrediCasa](Resources/capitulo-4/figura4_sequence_access_quotation.png)
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura4_sequence_access_quotation.png" alt="Figura 4 — Secuencia de acceso a cotización" width="850">
-</p>
+Figura 4 — Secuencia UML de acceso autorizado a una cotización (diseño v1.0). Código Mermaid en el Anexo A.
 
-<p align="center"><em>Figura 4 — Vista arquitectónica. Código Mermaid en el Anexo A.</em></p>
-
-#### ADR-001: Separación por bounded contexts y autorización distribuida
-
+**ADR-001: Separación por bounded contexts y autorización distribuida**
 
 | **Campo** | **Registro** |
 | --- | --- |
-| Estado | Propuesta para adopción en AV2. |
+| Estado | Aceptada e implementada (TF1), con enmiendas: ADR-004 (cinco microservicios Maven y Notification en Java/Spring Boot) y ADR-006 (aislamiento por propietario y participante en lugar de tenant). |
 | Contexto | CrediCasa combina datos personales, cálculos y propuestas privadas de varias inmobiliarias. |
 | Decisión | Implementar cinco servicios delimitados por DDD, con Gateway y autorización por objeto dentro de cada servicio. |
 | Alternativas | Monolito modular; autorización exclusivamente en Gateway; microservicios por entidad CRUD. |
@@ -1668,8 +1860,7 @@ El monolito modular es una alternativa válida para un equipo pequeño. La elecc
 
 Persisten riesgos relacionados con la configuración del proveedor de identidad, revocación de membresías y operación de múltiples servicios. Estos requieren pruebas; no se consideran resueltos por la existencia del diagrama.
 
-#### Kanban de cierre de diseño:
-
+**Kanban de cierre de diseño:**
 
 | **Por hacer** | **En curso** | **En revisión** | **Hecho de diseño** |
 | --- | --- | --- | --- |
@@ -1681,13 +1872,12 @@ Persisten riesgos relacionados con la configuración del proveedor de identidad,
 
 #### 4.3.2.1. Architectural Design Backlog 2
 
-
 | **ID** | **Elemento de diseño** | **Driver** | **Prioridad** | **Criterio de salida** |
 | --- | --- | --- | --- | --- |
-| AD-07 | Normalizar tasas y períodos | HU-ARQ-01; CON-04 | Alta | Fórmulas y unidades sin ambigüedad. |
-| AD-08 | Diseñar método francés y gracia | HU-ARQ-01/​02 | Alta | Recurrencias y reglas definidas. |
-| AD-09 | Incorporar cuotas extraordinarias | HU-ARQ-02 | Alta | Calendario, pesos y balón explícitos. |
-| AD-10 | Diseñar TCEA, VAN y TIR | HU-ARQ-02; AC-04 | Alta | Flujos y solver definidos. |
+| AD-07 | Normalizar tasas y períodos | US19; CON-04 | Alta | Fórmulas y unidades sin ambigüedad. |
+| AD-08 | Diseñar método francés y gracia | US19 / US20 | Alta | Recurrencias y reglas definidas. |
+| AD-09 | Incorporar cuotas extraordinarias | US20 | Alta | Calendario, pesos y balón explícitos. |
+| AD-10 | Diseñar TCEA, VAN y TIR | US20; AC-04 | Alta | Flujos y solver definidos. |
 | AD-11 | Definir precisión y conciliación | PA-02; AC-02 | Alta | Política decimal y saldo final. |
 | AD-12 | Diseñar versionado y auditoría | QA-04; AC-01 | Alta | Snapshot y reproducción histórica. |
 | AD-13 | Definir presupuesto de latencia | QA-01 | Alta | Camino crítico y prueba reproducible. |
@@ -1698,26 +1888,40 @@ Persisten riesgos relacionados con la configuración del proveedor de identidad,
 
 Drivers seleccionados:
 
-- HU-ARQ-01 y HU-ARQ-02.
-- QA-01 y QA-04.
-- CON-04 y CON-05.
-- AC-01, AC-02 y AC-04.
+• US19 y US20.
+
+• QA-01 y QA-04.
+
+• CON-01, CON-04 y CON-05.
+
+• AC-01, AC-02 y AC-04.
+
 La exactitud tiene prioridad sobre la entrega de un indicador aparente. Si el escenario no permite construir un cronograma válido o una raíz financiera admisible, el servicio debe explicar el problema y detener la emisión del resultado correspondiente.
 
 #### 4.3.2.3. Choose One or More Elements of the System to Refine
 
 Se refina Mortgage Pricing & Simulator Service en:
 
-- Normalizador y validador.
-- Conversor de tasas.
-- Resolución de condiciones y RuleSet.
-- Estrategia de amortización.
-- Políticas de gracia y pagos extraordinarios.
-- Políticas de seguros y cargos.
-- Constructor de flujos.
-- Solver de TIR/TCEA.
-- Política de redondeo.
-- Repositorio y snapshot financiero.
+• Normalizador y validador.
+
+• Conversor de tasas.
+
+• Resolución de condiciones y RuleSet.
+
+• Estrategia de amortización.
+
+• Políticas de gracia y pagos extraordinarios.
+
+• Políticas de seguros y cargos.
+
+• Constructor de flujos.
+
+• Solver de TIR/TCEA.
+
+• Política de redondeo.
+
+• Repositorio y snapshot financiero.
+
 Quotation y los clientes se mantienen como consumidores del contrato.
 
 #### 4.3.2.4. Choose One or More Design Concepts That Satisfy the Selected Drivers
@@ -1726,75 +1930,161 @@ Se aplican Strategy, Factory Method, value objects, cálculo decimal, núcleo fu
 
 Los value objects principales son:
 
-- Money(amount, currency).
-- InterestRate(value, type, referencePeriod, capitalizationPeriod).
-- LoanTerm(totalPeriods, graceSequence).
-- PaymentPlan(weights, balloonPayments).
-- CalculationPolicy(dayCount, precision, roundingVersion).
-- FinancialResult(schedule, indicators, diagnostics, versions).
-**Precision decimal.** Se propone MathContext.DECIMAL128 para operaciones intermedias y una política monetaria explícita para presentación. BigDecimal permite controlar precisión y redondeo, pero su pow estándar utiliza exponentes enteros; las conversiones con exponentes fraccionarios requieren una implementación decimal validada.
+• Money(amount, currency).
+
+• InterestRate(value, type, referencePeriod, capitalizationPeriod).
+
+• LoanTerm(totalPeriods, graceSequence).
+
+• PaymentPlan(weights, balloonPayments).
+
+• CalculationPolicy(dayCount, precision, roundingVersion).
+
+• FinancialResult(schedule, indicators, diagnostics, versions).
+
+**Precisión decimal.** Se propone MathContext.DECIMAL128 para operaciones intermedias y una política monetaria explícita para presentación. BigDecimal permite controlar precisión y redondeo (Oracle Corporation, s.f.), pero su pow estándar utiliza exponentes enteros; las conversiones con exponentes fraccionarios requieren una implementación decimal validada.
 
 #### Modelo financiero
 
-##### a. Conversión de tasas
+**a. Conversión de tasas**
 
 Para una TEA y un período de d días bajo base 360:
 
+``` math
+i_{d} = (1 + TEA)^{\frac{d}{360}} - 1
+```
+
 Para el mes de 30 días:
 
-Para una tasa nominal anual , capitalizable  veces al año:
+``` math
+i_{m} = (1 + TEA)^{\frac{1}{12}} - 1
+```
+
+Para una tasa nominal anual $`j`$, capitalizable $`m`$ veces al año:
+
+``` math
+TEA = \left( 1 + \frac{j}{m} \right)^{m} - 1
+```
 
 Por tanto:
 
-En capitalización mensual se utiliza ; en capitalización diaria sobre año comercial, . Una tasa nominal referida a otro período se normaliza usando su período declarado.
+``` math
+i_{d} = \left( 1 + \frac{j}{m} \right)^{md/360} - 1
+```
+
+En capitalización mensual se utiliza $`m = 12`$; en capitalización diaria sobre año comercial, $`m = 360`$. Una tasa nominal referida a otro período se normaliza usando su período declarado.
 
 Los contratos no aceptan “12 %” sin indicar tipo de tasa, referencia temporal y capitalización.
 
-##### b. Método francés vencido ordinario
+**b. Método francés vencido ordinario**
 
-Para principal , tasa mensual  y  pagos regulares:
+Para principal $`P`$, tasa mensual $`i`$ y $`n`$ pagos regulares:
 
-Para :
+``` math
+A = P\frac{i}{1 - (1 + i)^{- n}}
+```
+
+Para $`i = 0`$:
+
+``` math
+A = \frac{P}{n}
+```
 
 En un período ordinario:
 
-Donde  es el interés,  la amortización y  el saldo.
+``` math
+I_{t} = B_{t - 1}i
+```
 
-La cuota  no incluye automáticamente seguros ni cargos. El pago total es:
+``` math
+M_{t} = A - I_{t}
+```
 
-Donde  es el servicio de deuda completo del período; , desgravamen; , seguro de inmueble; y , cargos aplicables.
+``` math
+B_{t} = B_{t - 1} - M_{t}
+```
 
-##### c. Gracia total
+Donde $`I_{t}`$ es el interés, $`M_{t}`$ la amortización y $`B_{t}`$ el saldo.
+
+La cuota $`A`$ no incluye automáticamente seguros ni cargos. El pago total es:
+
+``` math
+C_{t} = D_{t} + SD_{t} + SI_{t} + G_{t}
+```
+
+Donde $`D_{t}`$ es el servicio de deuda completo del período; $`SD_{t}`$, desgravamen; $`SI_{t}`$, seguro de inmueble; y $`G_{t}`$, cargos aplicables.
+
+**c. Gracia total**
 
 Durante un período de gracia total:
 
+``` math
+I_{t} = B_{t - 1}i
+```
+
+``` math
+K_{t} = I_{t}
+```
+
+``` math
+D_{t} = 0
+```
+
+``` math
+B_{t} = B_{t - 1} + K_{t}
+```
+
 Los intereses se capitalizan. La ausencia de servicio de deuda no implica que todos los seguros o cargos se difieran: esa condición pertenece al producto.
 
-##### d. Gracia parcial
+**d. Gracia parcial**
 
 Durante un período de gracia parcial:
 
+``` math
+D_{t} = I_{t},M_{t} = 0,K_{t} = 0
+```
+
+``` math
+B_{t} = B_{t - 1}
+```
+
 Al terminar la gracia se determina la cuota de amortización con el saldo resultante y el plazo restante. El plazo de entrada indica expresamente si incluye la gracia; la propuesta adopta por defecto plazo total inclusivo.
 
-##### e. Cuotas dobles y balón
+**e. Cuotas dobles y balón**
 
 Para representar pagos programados se utiliza:
 
-Donde  es el peso de la cuota regular y  un pago extraordinario fijo. Para julio y diciembre puede utilizarse , de acuerdo con el calendario y las condiciones del producto.
+``` math
+D_{t} = w_{t}A + E_{t}
+```
+
+Donde $`w_{t}`$ es el peso de la cuota regular y $`E_{t}`$ un pago extraordinario fijo. Para julio y diciembre puede utilizarse $`w_{t} = 2`$, de acuerdo con el calendario y las condiciones del producto.
 
 En la etapa de amortización, la cuota base satisface:
 
+``` math
+P' = \sum_{t = 1}^{n}\frac{w_{t}A + E_{t}}{(1 + i)^{t}}
+```
+
 De donde:
 
-representa el saldo al inicio de esa etapa. El cronograma se obtiene mediante la recurrencia de saldos y debe comprobar que ningún pago genera un saldo negativo no previsto.
+``` math
+A = \frac{P' - \sum_{t = 1}^{n}\frac{E_{t}}{(1 + i)^{t}}}{\sum_{t = 1}^{n}\frac{w_{t}}{(1 + i)^{t}}}
+```
+
+$`P'`$ representa el saldo al inicio de esa etapa. El cronograma se obtiene mediante la recurrencia de saldos y debe comprobar que ningún pago genera un saldo negativo no previsto.
 
 Una cuota doble no se implementa duplicando una cuota calculada bajo un calendario diferente. La estructura completa debe participar en la determinación de la cuota base.
 
-Para un balón final fijo :
+Para un balón final fijo $`F`$:
+
+``` math
+P' = A\frac{1 - (1 + i)^{- n}}{i} + \frac{F}{(1 + i)^{n}}
+```
 
 El contrato distingue si el balón se añade al pago regular final o lo sustituye. La ecuación anterior corresponde al caso adicional.
 
-##### f. Seguros
+**f. Seguros**
 
 El desgravamen se calcula conforme a la política del producto: puede depender del saldo, de una base asegurada o de condiciones personales declaradas.
 
@@ -1802,48 +2092,73 @@ El seguro de inmueble utiliza el valor asegurable definido por el producto, que 
 
 Cada política especifica:
 
-- Base de cálculo.
-- Tasa y período.
-- Forma de prorrateo.
-- Condiciones de vigencia.
-- Tratamiento durante gracia.
-- Inclusión en los flujos de costo.
-##### g. Flujos del deudor
+• Base de cálculo.
 
-El desembolso neto recibido constituye un flujo positivo . Los pagos posteriores constituyen flujos negativos.
+• Tasa y período.
 
-Para una tasa de descuento mensual :
+• Forma de prorrateo.
 
-La tasa  debe ser explícita y compatible con moneda y período. El VAN financiero del préstamo no representa por sí solo el valor económico integral de adquirir la vivienda.
+• Condiciones de vigencia.
+
+• Tratamiento durante gracia.
+
+• Inclusión en los flujos de costo.
+
+**g. Flujos del deudor**
+
+El desembolso neto recibido constituye un flujo positivo $`CF_{0}`$. Los pagos posteriores constituyen flujos negativos.
+
+Para una tasa de descuento mensual $`k`$:
+
+``` math
+VAN_{\text{deudor}}(k) = CF_{0} + \sum_{t = 1}^{n}\frac{CF_{t}}{(1 + k)^{t}}
+```
+
+La tasa $`k`$ debe ser explícita y compatible con moneda y período. El VAN financiero del préstamo no representa por sí solo el valor económico integral de adquirir la vivienda.
 
 La TIR mensual satisface:
 
+``` math
+f(r) = CF_{0} + \sum_{t = 1}^{n}\frac{CF_{t}}{(1 + r)^{t}} = 0
+```
+
 Su equivalente anual sobre períodos mensuales es:
+
+``` math
+TIR_{\text{anual}} = (1 + r)^{12} - 1
+```
 
 La TCEA utiliza los flujos incluidos por la política de costo aplicable. Si TIR y TCEA emplean exactamente los mismos flujos y convención, sus valores anualizados coinciden; no se inventa una diferencia conceptual para mostrar indicadores distintos.
 
-##### h. Newton-Raphson con respaldo
+**h. Newton-Raphson con respaldo**
 
 Se calcula:
 
+``` math
+f'(r) = - \sum_{t = 1}^{n}\frac{tCF_{t}}{(1 + r)^{t + 1}}
+```
+
+``` math
+r_{q + 1} = r_{q} - \frac{f(r_{q})}{f'(r_{q})}
+```
+
 El solver:
 
-1. Verifica flujos y cambios de signo.
+1\. Verifica flujos y cambios de signo.
 
-2. Busca un intervalo permitido con cambio de signo.
+2\. Busca un intervalo permitido con cambio de signo.
 
-3. Ejecuta Newton-Raphson dentro de límites válidos.
+3\. Ejecuta Newton-Raphson dentro de límites válidos.
 
-4. Sustituye pasos inseguros por bisección.
+4\. Sustituye pasos inseguros por bisección.
 
-5. Evalúa convergencia y residual.
+5\. Evalúa convergencia y residual.
 
-6. Devuelve un estado explícito si no encuentra una solución admisible.
+6\. Devuelve un estado explícito si no encuentra una solución admisible.
 
-Se propone una tolerancia de tasa de , residual monetario máximo de 0.01 y límite de 100 iteraciones, sujetos a verificación con casos de referencia.
+Se propone una tolerancia de tasa de $`10^{- 12}`$, residual monetario máximo de 0.01 y límite de 100 iteraciones, sujetos a verificación con casos de referencia.
 
 #### 4.3.2.5. Instantiate Architectural Elements, Allocate Responsibilities, and Define Interfaces
-
 
 | **Elemento** | **Responsabilidad** | **Interfaz interna** |
 | --- | --- | --- |
@@ -1859,7 +2174,7 @@ Se propone una tolerancia de tasa de , residual monetario máximo de 0.01 y lím
 | SnapshotAssembler | Generar resultado canónico y hash. | assemble(inputs, results, versions) |
 | SimulationRepository | Persistir escenario y cronograma. | save(aggregate, tenantContext) |
 
-#### Contrato de cálculo
+**Contrato de cálculo**
 
 POST /api/v1/simulations/calculate
 
@@ -1867,21 +2182,29 @@ La solicitud contiene principal, moneda, plazo, tasa, fecha inicial, secuencia d
 
 La respuesta contiene:
 
-- Cronograma y componentes por período.
-- TEA normalizada.
-- TCEA/TIR y su periodicidad.
-- VAN y tasa de descuento.
-- Versiones y hash.
-- Diagnósticos y advertencias.
-- Estado de cada indicador.
-#### Contrato de persistencia
+• Cronograma y componentes por período.
+
+• TEA normalizada.
+
+• TCEA/TIR y su periodicidad.
+
+• VAN y tasa de descuento.
+
+• Versiones y hash.
+
+• Diagnósticos y advertencias.
+
+• Estado de cada indicador.
+
+**Contrato de persistencia**
 
 POST /api/v1/simulations
 
 Persiste un escenario y su resultado. El servidor recalcula o verifica un token de resultado emitido por Pricing; no acepta un cronograma arbitrario proporcionado por el cliente.
 
-#### Presupuesto de latencia orientativo
+**Nota de reconciliación (TF1):** el MVP no utiliza tenantContext (ADR-006): SimulationRepository persiste la simulación con el identificador del propietario obtenido del JWT. POST /api/v1/simulations/calculate calcula y persiste la simulación en una sola operación (tabla quotations de pricing_db) y no se implementó un POST /api/v1/simulations separado; el historial se consulta con GET /api/v1/simulations y GET /api/v1/simulations/{id}. Ver 5.3.4.5.
 
+**Presupuesto de latencia orientativo**
 
 | **Etapa** | **Presupuesto** |
 | --- | --- |
@@ -1893,44 +2216,53 @@ Persiste un escenario y su resultado. El servidor recalcula o verifica un token 
 
 El presupuesto guía el perfilado. No representa mediciones ni permite sumar percentiles independientes para demostrar el p95 total.
 
-#### Caso numérico de referencia
+**Caso numérico de referencia**
 
-Para , tasa mensual de 1 %, 12 pagos y ausencia de seguros, cargos o gracia:
+Para $`P = 100000`$, tasa mensual de 1 %, 12 pagos y ausencia de seguros, cargos o gracia:
+
+``` math
+TEA = (1.01)^{12} - 1 = 0.126825030131969720661201
+```
+
+``` math
+A \approx 8884.87886783417
+```
 
 Este caso verifica la fórmula base. El cronograma a centavos debe aplicar la política de conciliación y ajustar el último pago de manera trazable.
 
 #### 4.3.2.6. Sketch Views — C4 & UML — and Record Design Decisions
 
-#### Vista C4 de componentes del simulador
+**Vista C4 de componentes del simulador**
 
+![Ilustración de CrediCasa](Resources/capitulo-4/figura5_c4_component_simulator.png)
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura5_c4_component_simulator.png" alt="Figura 5 — Vista C4 de componentes del simulador" width="850">
-</p>
+Figura 5 — Vista C4 de componentes del simulador (diseño v1.0). Código Mermaid en el Anexo A.
 
-<p align="center"><em>Figura 5 — Vista arquitectónica. Código Mermaid en el Anexo A.</em></p>
+**Vista UML de Strategy y Factory Method**
 
-#### Vista UML de Strategy y Factory Method
+![Ilustración de CrediCasa](Resources/capitulo-4/figura6_uml_strategy_factory.png)
 
+Figura 6 — Clases UML de Strategy y Factory Method en el simulador (diseño v1.0). Código Mermaid en el Anexo A.
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura6_uml_strategy_factory.png" alt="Figura 6 — Vista UML de Strategy y Factory Method" width="850">
-</p>
-
-<p align="center"><em>Figura 6 — Vista arquitectónica. Código Mermaid en el Anexo A.</em></p>
-
-#### ADR-002: Núcleo decimal determinista y reglas versionadas
-
+**ADR-002: Núcleo decimal determinista y reglas versionadas**
 
 | **Campo** | **Registro** |
 | --- | --- |
-| Estado | Propuesta para adopción en AV2. |
+| Estado | Aceptada parcialmente (TF1): el núcleo decimal determinista con BigDecimal está implementado en mortgage-pricing-service; el versionado formal de reglas (RuleSets) no se implementó en el MVP y queda en el Roadmap. Ajuste del solver: la TIR, y con ella la TCEA, se resuelve por bisección acotada en BigDecimal (MathContext.DECIMAL128, tolerancia 10⁻²⁸, hasta 256 iteraciones), y FinancialMetricsCalculator.solveIrr lanza IllegalArgumentException cuando los flujos no cambian de signo o no convergen; Newton se usa solo para la raíz duodécima de la TEM. Se priorizó la robustez sobre la velocidad de convergencia y QA-01 se cumple igualmente. No existe todavía una prueba automatizada del caso «indicador no calculable» (US20, Escenario 2); queda en el Roadmap. |
 | Contexto | Tasas, gracia y redondeo pueden afectar materialmente el costo y el saldo. |
 | Decisión | Implementar un núcleo puro con BigDecimal, estrategias y políticas versionadas; resolver indicadores con Newton-Raphson acotado y respaldo por bisección. |
 | Alternativas | Aritmética double; cálculo en el cliente; fórmulas ligadas al controlador; Newton-Raphson sin protección. |
 | Justificación | Facilita reproducción, auditoría, pruebas y gestión de cambios. |
 | Consecuencias | Requiere funciones decimales validadas y una política consistente de precisión. |
 | Criterio de revisión | Revisar implementación o precisión si falla un caso de referencia o el perfilado demuestra incumplimiento de QA-01. |
+
+**Vista UML de clases consolidada (v2.0)**
+
+El diagrama reúne los agregados, value objects, puertos y estrategias implementados en los cinco contextos y en la librería compartida, incluida la interfaz AmortizationStrategy que implementa FrenchAmortizationEngine.
+
+![Figura 6b — Clases principales de los cinco contextos y del shared kernel.](Resources/tf1/word-cfd5dbdb1211.png)
+
+*Figura 6b — Clases principales de los cinco contextos y del shared kernel.*
 
 #### 4.3.2.7. Analysis of Current Design and Review Iteration Goal
 
@@ -1940,18 +2272,27 @@ La estructura permite cambiar una política sin sobrescribir resultados anterior
 
 **Validación requerida:**
 
-- Tasas nominales y efectivas equivalentes.
-- Tasa cero.
-- Gracia total, parcial y secuencias admitidas.
-- Cuotas dobles según fecha inicial.
-- Balón adicional y sustitutorio.
-- Seguros sobre bases diferentes.
-- Redondeo acumulado.
-- Solver sin convergencia o sin raíz admisible.
-- Reproducción de versiones históricas.
-- Prueba de carga definida en QA-01.
-#### Kanban de cierre de diseño:
+• Tasas nominales y efectivas equivalentes.
 
+• Tasa cero.
+
+• Gracia total, parcial y secuencias admitidas.
+
+• Cuotas dobles según fecha inicial.
+
+• Balón adicional y sustitutorio.
+
+• Seguros sobre bases diferentes.
+
+• Redondeo acumulado.
+
+• Solver sin convergencia o sin raíz admisible.
+
+• Reproducción de versiones históricas.
+
+• Prueba de carga definida en QA-01.
+
+**Kanban de cierre de diseño:**
 
 | **Por hacer** | **En curso** | **En revisión** | **Hecho de diseño** |
 | --- | --- | --- | --- |
@@ -1963,15 +2304,14 @@ La estructura permite cambiar una política sin sobrescribir resultados anterior
 
 #### 4.3.3.1. Architectural Design Backlog 3
 
-
 | **ID** | **Elemento de diseño** | **Driver** | **Prioridad** | **Criterio de salida** |
 | --- | --- | --- | --- | --- |
-| AD-14 | Diseñar snapshots inmutables | HU-ARQ-03; AC-01/​05 | Alta | Versiones independientes de condiciones actuales. |
-| AD-15 | Definir concurrencia y estados | HU-ARQ-03; CON-05 | Alta | Sin sobrescritura ni duplicación de versiones. |
-| AD-16 | Diseñar exportaciones | HU-ARQ-04; QA-01 | Alta | Jobs asíncronos vinculados a una versión. |
-| AD-17 | Diseñar publicación confiable | HU-ARQ-04; QA-02 | Alta | Outbox y consumidores idempotentes. |
+| AD-14 | Diseñar snapshots inmutables | US21; AC-01/05 | Alta | Versiones independientes de condiciones actuales. |
+| AD-15 | Definir concurrencia y estados | US21; CON-05 | Alta | Sin sobrescritura ni duplicación de versiones. |
+| AD-16 | Diseñar exportaciones | US22; QA-01 | Alta | Jobs asíncronos vinculados a una versión. |
+| AD-17 | Diseñar publicación confiable | US22; QA-02 | Alta | Outbox y consumidores idempotentes. |
 | AD-18 | Diseñar acceso a documentos | QA-03; AC-03 | Alta | Descarga autorizada por recurso. |
-| AD-19 | Diseñar auditoría comercial | AC-01/​05 | Alta | Reconstrucción de emisión, exportación y envío. |
+| AD-19 | Diseñar auditoría comercial | AC-01/05 | Alta | Reconstrucción de emisión, exportación y envío. |
 
 #### 4.3.3.2. Establish Iteration Goal by Selecting Drivers
 
@@ -1979,10 +2319,14 @@ La estructura permite cambiar una política sin sobrescribir resultados anterior
 
 Drivers seleccionados:
 
-- HU-ARQ-03 y HU-ARQ-04.
-- QA-02 y QA-03.
-- CON-05.
-- AC-01, AC-03 y AC-05.
+• US21 y US22.
+
+• QA-02 y QA-03.
+
+• CON-05.
+
+• AC-01, AC-03 y AC-05.
+
 La emisión se considera exitosa cuando la versión y su outbox se confirman localmente. La exportación y la entrega tienen estados propios, posteriores a esa confirmación.
 
 **Resultado esperado:** una versión emitida puede reconstruirse y exportarse; los reintentos no crean versiones adicionales; usuarios sin permiso no acceden a sus archivos.
@@ -1991,19 +2335,27 @@ La emisión se considera exitosa cuando la versión y su outbox se confirman loc
 
 Se refinan:
 
-- Agregado Quotation.
-- Entidad inmutable QuotationVersion.
-- Snapshot comercial y financiero.
-- Máquina de estados.
-- Outbox y publicador.
-- Worker de exportación.
-- Registro de deduplicación.
-- Almacenamiento de archivos.
-- Notification Service.
+• Agregado Quotation.
+
+• Entidad inmutable QuotationVersion.
+
+• Snapshot comercial y financiero.
+
+• Máquina de estados.
+
+• Outbox y publicador.
+
+• Worker de exportación.
+
+• Registro de deduplicación.
+
+• Almacenamiento de archivos.
+
+• Notification Service.
+
 La simulación se utiliza mediante su contrato; no se trasladan fórmulas a los generadores de documentos.
 
 #### 4.3.3.4. Choose One or More Design Concepts That Satisfy the Selected Drivers
-
 
 | **Concepto** | **Aplicación** |
 | --- | --- |
@@ -2020,8 +2372,7 @@ La inmutabilidad de versiones no equivale a Event Sourcing. El sistema conserva 
 
 #### 4.3.3.5. Instantiate Architectural Elements, Allocate Responsibilities, and Define Interfaces
 
-#### Contenido mínimo del snapshot
-
+**Contenido mínimo del snapshot**
 
 | **Grupo** | **Contenido** |
 | --- | --- |
@@ -2036,41 +2387,36 @@ La inmutabilidad de versiones no equivale a Event Sourcing. El sistema conserva 
 
 Se conserva solo la información personal necesaria. El snapshot no debe incluir datos de identidad ajenos al propósito de la propuesta.
 
-#### Interfaces REST
-
+**Interfaces REST**
 
 | **Operación** | **Endpoint** | **Comportamiento** |
 | --- | --- | --- |
-| Crear borrador | POST
-/​api/​v1/​quotations | Crea el agregado dentro del tenant. |
-| Emitir versión | POST
-/​api/​v1/​quotations/​{id}/​versions | Obtiene snapshots autorizados y confirma la versión. |
-| Consultar versión | GET
-/​api/​v1/​quotations/​{id}/​versions/​{number} | Devuelve el snapshot histórico permitido. |
-| Solicitar exportación | POST
-/​api/​v1/​quotation-versions/​{id}/​exports | Registra un job y devuelve 202 Accepted. |
-| Consultar job | GET
-/​api/​v1/​exports/​{jobId} | Informa progreso y resultado. |
-| Descargar archivo | GET
-/​api/​v1/​exports/​{jobId}/​file | Reevalúa permisos y transmite el archivo. |
-| Compartir propuesta | POST
-/​api/​v1/​quotation-versions/​{id}/​shares | Registra destinatario y permiso explícito. |
+| Crear borrador | POST<br>/api/v1/quotations | Crea el agregado dentro del tenant. |
+| Emitir versión | POST<br>/api/v1/quotations/{id}/versions | Obtiene snapshots autorizados y confirma la versión. |
+| Consultar versión | GET<br>/api/v1/quotations/{id}/versions/{number} | Devuelve el snapshot histórico permitido. |
+| Solicitar exportación | POST<br>/api/v1/quotation-versions/{id}/exports | Registra un job y devuelve 202 Accepted. |
+| Consultar job | GET<br>/api/v1/exports/{jobId} | Informa progreso y resultado. |
+| Descargar archivo | GET<br>/api/v1/exports/{jobId}/file | Reevalúa permisos y transmite el archivo. |
+| Compartir propuesta | POST<br>/api/v1/quotation-versions/{id}/shares | Registra destinatario y permiso explícito. |
 
 Las operaciones de creación aceptan Idempotency-Key. Si una clave se reutiliza con otro contenido, el servicio devuelve conflicto. La emisión incluye la versión esperada del agregado para detectar concurrencia.
 
-#### Contratos de eventos
+**Nota de reconciliación (TF1):** la tabla y el párrafo anterior describen el diseño v1.0. El MVP publica POST y GET /api/v1/offers/{offerId}/versions, GET /api/v1/offers/{offerId}/versions/{versionNumber}, GET /api/v1/quotations/versions/{versionId}/verify, GET /api/v1/offers/{offerId}/schedule/export/pdf y /xlsx, y GET /api/v1/offers/{offerId}/exports. La exportación es síncrona con registro en export_jobs, no existe el recurso /shares y no se implementó el encabezado Idempotency-Key; la concurrencia de versiones se controla con UNIQUE(offer_id, version_number) (ADR-003). Ver 5.3.4.5.
 
+**Contratos de eventos**
 
 | **Evento** | **Productor** | **Consumidor** | **Contenido mínimo** |
 | --- | --- | --- | --- |
-| QuotationVersionIssued.​v1 | Quotation | Notification | Evento, tenant, versión, destinatario autorizado y correlación. |
-| QuotationExportRequested.​v1 | Quotation | Export Worker | Job, versión, formato y hash esperado. |
-| QuotationExportCompleted.​v1 | Quotation | Notification | Job, versión y referencia de descarga autorizada. |
-| NotificationDeliveryUpdated.​v1 | Notification | Quotation | Notificación, estado, referencia de proveedor y correlación. |
+| QuotationVersionIssued.v1 | Quotation | Notification | Evento, tenant, versión, destinatario autorizado y correlación. |
+| QuotationExportRequested.v1 | Quotation | Export Worker | Job, versión, formato y hash esperado. |
+| QuotationExportCompleted.v1 | Quotation | Notification | Job, versión y referencia de descarga autorizada. |
+| NotificationDeliveryUpdated.v1 | Notification | Quotation | Notificación, estado, referencia de proveedor y correlación. |
 
-Cada evento incluye eventId, eventType, schemaVersion, occurredAt, tenantId y correlationId. Se evita transportar datos personales y cronogramas completos cuando basta una referencia.
+Cada evento incluye eventId, eventType con la versión en la clave (por ejemplo credit.offer.issued.v1), occurredAt, correlationId y recipientId; no transporta tenantId (ADR-006). Se evita transportar datos personales y cronogramas completos cuando basta una referencia.
 
-#### Entrega e idempotencia
+**Nota de reconciliación (TF1):** solo se emiten credit.offer.issued.v1 y quotation.version.issued.v1, publicados por quotation-deal-service mediante Transactional Outbox y consumidos por communication-notification-service con Idempotent Inbox y DLQ. QuotationExportRequested, QuotationExportCompleted y NotificationDeliveryUpdated quedan en el Roadmap junto con la cola de exportaciones (ADR-003).
+
+**Entrega e idempotencia**
 
 El worker utiliza una clave de negocio como (quotationVersionId, format, templateVersion). Antes de generar un archivo comprueba si ya existe un resultado válido.
 
@@ -2078,7 +2424,7 @@ El consumidor confirma el mensaje después de persistir su efecto. Los fallos tr
 
 El envío de mensajes externos utiliza una clave de idempotencia cuando el proveedor la admite. Si no la admite y un timeout deja el resultado incierto, se registra ese estado y se reconcilia antes de repetir, evitando asumir entrega exactamente una vez.
 
-#### Consistencia de PDF y XLSX
+**Consistencia de PDF y XLSX**
 
 Ambos formatos se generan desde la misma versión. No consultan tasas actuales ni recalculan el préstamo.
 
@@ -2088,48 +2434,35 @@ Como objetivos iniciales de exportación se proponen p95 menor de 15 segundos pa
 
 #### 4.3.3.6. Sketch Views — C4 & UML — and Record Design Decisions
 
-#### Vista de componentes del contexto de cotizaciones
+**Vista de componentes del contexto de cotizaciones**
 
+![Ilustración de CrediCasa](Resources/capitulo-4/figura7_c4_component_quotation.png)
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura7_c4_component_quotation.png" alt="Figura 7 — Vista de componentes del contexto de cotizaciones" width="850">
-</p>
+Figura 7 — Vista C4 de componentes del contexto de cotizaciones (diseño v1.0). Código Mermaid en el Anexo A.
 
-<p align="center"><em>Figura 7 — Vista arquitectónica. Código Mermaid en el Anexo A.</em></p>
+**Secuencia UML de emisión y exportación**
 
-#### Secuencia UML de emisión y exportación
+![Ilustración de CrediCasa](Resources/capitulo-4/figura8a_sequence_quotation_emission.png)
 
+Figura 8a — Emisión transaccional de la cotización.
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura8a_sequence_quotation_emission.png" alt="Figura 8a — Emisión transaccional de la cotización" width="850">
-</p>
+![Ilustración de CrediCasa](Resources/capitulo-4/figura8b_sequence_async_export.png)
 
-<p align="center"><em>Figura 8a — Emisión transaccional de la cotización.</em></p>
+Figura 8b — Publicación y exportación asíncrona. Código completo en el Anexo A.
 
+**Máquina de estados de cotización**
 
-<p align="center">
-  <img src="Resources/capitulo-4/figura8b_sequence_async_export.png" alt="Figura 8b — Publicación y exportación asíncrona" width="850">
-</p>
+![Ilustración de CrediCasa](Resources/capitulo-4/figura9_state_machine_quotation.png)
 
-<p align="center"><em>Figura 8b — Publicación y exportación asíncrona. Código completo en el Anexo A.</em></p>
-
-#### Máquina de estados de cotización
-
-
-<p align="center">
-  <img src="Resources/capitulo-4/figura9_state_machine_quotation.png" alt="Figura 9 — Máquina de estados de cotización" width="850">
-</p>
-
-<p align="center"><em>Figura 9 — Vista arquitectónica. Código Mermaid en el Anexo A.</em></p>
+Figura 9 — Máquina de estados UML de la cotización (diseño v1.0). Código Mermaid en el Anexo A.
 
 Accepted representa aceptación comercial de la propuesta y no aprobación bancaria. Los estados de exportación y entrega se gestionan por separado.
 
-#### ADR-003: Snapshots inmutables y exportación asíncrona
-
+**ADR-003: Snapshots inmutables y exportación asíncrona**
 
 | **Campo** | **Registro** |
 | --- | --- |
-| Estado | Propuesta para adopción en AV2. |
+| Estado | Aceptada con ajuste (TF1): los snapshots inmutables con huella SHA-256 están implementados (quotation\_versions, US21); la exportación PDF/XLSX es síncrona y cada ejecución se registra en export\_jobs (COMPLETED/FAILED). La cola asíncrona queda en el Roadmap. Concurrencia e idempotencia: el bloqueo optimista con @Version (campo version) protege AccountJpaEntity, TwoFactorJpaEntity y CreditOfferJpaEntity; la unicidad e inmutabilidad de las versiones se garantiza con UNIQUE(offer\_id, version\_number) (uk\_quotation\_version) y se prueba en QuotationVersionImmutabilityIT; la idempotencia de eventos se prueba en OutboxRelayIT.publishesPendingEventsInOrderWithIdempotencyKeys() junto con la tabla inbox\_events de communication-notification-service. El encabezado HTTP Idempotency-Key del diseño v1.0 no se implementó. |
 | Contexto | Las condiciones cambian y los proveedores pueden fallar después de emitir una propuesta. |
 | Decisión | Persistir versiones inmutables; confirmar emisión y outbox localmente; generar documentos y notificaciones de forma asíncrona e idempotente. |
 | Alternativas | Actualizar cotizaciones emitidas; exportar con tasas actuales; generar documentos dentro de la transacción; publicar sin outbox. |
@@ -2145,17 +2478,25 @@ La arquitectura distingue la durabilidad de la cotización de la disponibilidad 
 
 **Validación requerida:**
 
-- Emitir versiones concurrentes sin sobrescritura.
-- Repetir una solicitud idempotente.
-- Reiniciar el publicador antes y después de una confirmación.
-- Reentregar mensajes al worker.
-- Fallar después de guardar un archivo y antes de confirmar el job.
-- Cambiar tasas y propiedades sin alterar una versión histórica.
-- Comparar importes entre snapshot, PDF y XLSX.
-- Rechazar descargas y comparticiones no autorizadas.
-- Diferenciar envío pendiente, aceptación del proveedor y entrega.
-#### Kanban de cierre de diseño:
+• Emitir versiones concurrentes sin sobrescritura.
 
+• Repetir una solicitud idempotente.
+
+• Reiniciar el publicador antes y después de una confirmación.
+
+• Reentregar mensajes al worker.
+
+• Fallar después de guardar un archivo y antes de confirmar el job.
+
+• Cambiar tasas y propiedades sin alterar una versión histórica.
+
+• Comparar importes entre snapshot, PDF y XLSX.
+
+• Rechazar descargas y comparticiones no autorizadas.
+
+• Diferenciar envío pendiente, aceptación del proveedor y entrega.
+
+**Kanban de cierre de diseño:**
 
 | **Por hacer** | **En curso** | **En revisión** | **Hecho de diseño** |
 | --- | --- | --- | --- |
@@ -2163,26 +2504,95 @@ La arquitectura distingue la durabilidad de la cotización de la disponibilidad 
 
 **Revisión de la meta:** satisfecha como especificación. La aceptación operativa requiere pruebas de duplicación, concurrencia, recuperación y equivalencia documental.
 
-#### Trazabilidad consolidada de las iteraciones
+**Trazabilidad consolidada de las iteraciones**
 
-
-| **Driver** | **Iteración principal** | **Decisión o mecanismo** | **Evidencia requerida** |
+| **Driver** | **Iteración principal** | **Decisión o mecanismo** | **Evidencia requerida / Verificada** |
 | --- | --- | --- | --- |
-| HU-ARQ-01 | 2 | Motor francés, conversión y políticas. | Casos financieros de referencia. |
-| HU-ARQ-02 | 2 | Flujos del deudor y solver protegido. | Comparación de indicadores y escenarios. |
-| HU-ARQ-03 | 1 y 3 | Autorización y versiones inmutables. | Acceso por objeto y preservación histórica. |
-| HU-ARQ-04 | 3 | Exportación asíncrona y notificación. | Equivalencia PDF/​XLSX y recuperación. |
+| US19 | 2 | Motor francés, conversión y políticas. | Casos financieros de referencia. |
+| US20 | 2 | Flujos del deudor y solver protegido. | Comparación de indicadores y escenarios. |
+| US21 | 1 y 3 | Autorización y versiones inmutables. | Acceso por objeto y preservación histórica. |
+| US22 | 3 | Exportación PDF/XLSX desde snapshot inmutable (export\_jobs) y notificación asíncrona por Outbox/RabbitMQ (ADR-003). | Equivalencia PDF/XLSX, registro de exportaciones y entrega diferida (OfferLifecycleIT, QA-02). |
 | QA-01 | 2 | Núcleo local y camino crítico acotado. | Prueba de carga reproducible. |
 | QA-02 | 1 y 3 | Adaptadores resilientes y outbox. | Inyección de fallos. |
-| QA-03 | 1 y 3 | Políticas por objeto y tenant. | Matriz negativa de acceso. |
-| QA-04 | 2 | RuleSets versionados. | Cambio controlado sin alterar snapshots. |
-| AC-01/​02 | 2 y 3 | Auditoría y conciliación. | Reproducción y balance del cronograma. |
-| AC-03/​05 | 1 y 3 | Aislamiento y evidencia comercial. | Pruebas entre tenants y versiones. |
+| QA-03 | 1 y 3 | Políticas por objeto y propietario/participante (ADR-006) con validación JWT HS256 (ADR-007). | Matriz negativa de acceso (\*AdversarialIT y 20/20 vectores Newman en QA-03). |
+| QA-04 | 2 | Arquitectura Hexagonal verificada con ArchUnit (35/35 reglas); RuleSets versionados en Roadmap (ADR-002). | Mutación arquitectónica bloqueada en 2.34 s (QA-04); snapshots históricos intactos. |
+| AC-01/02 | 2 y 3 | Auditoría y conciliación. | Reproducción y balance del cronograma. |
+| AC-03/05 | 1 y 3 | Aislamiento por propietario/participante (ADR-006) y versiones inmutables con huella SHA-256. | Pruebas cruzadas entre usuarios y verificación criptográfica de versiones (US21). |
 
+**Decisiones registradas durante la implementación (Sprints 3 y 4)**
 
-<div style="page-break-after: always;"></div>
+Las decisiones siguientes se tomaron al implementar el diseño de las tres iteraciones y conservan el formato de los ADR anteriores.
 
-<a id="capítulo-v-product-implementation-validation--deployment"></a>
+**ADR-004: Descomposición en cinco microservicios Maven multi-módulo y librería compartida**
+
+| **Campo** | **Registro** |
+| --- | --- |
+| Estado | Aceptada e implementada en el Sprint 4 (TF1). |
+| Contexto | Hasta el Sprint 3 el backend era un monolito hexagonal con una sola base de datos y claves foráneas entre contextos. El diseño del capítulo IV proponía cinco bounded contexts desplegables por separado y el TB2 consideraba Node.js para el contexto de comunicación. |
+| Decisión | Convertir el backend en un agregador Maven con siete módulos: credicasa-shared-kernel, api-gateway (Spring Cloud Gateway, :8080) y cinco microservicios (identity :8081, catalog :8082, pricing :8083, quotation :8084 y communication :8085), cada uno con su base PostgreSQL. El contexto de comunicación se implementa también en Java 21 / Spring Boot 3.3. |
+| Alternativas | Mantener el monolito modular; repositorios separados por servicio; Node.js para MS-5. |
+| Justificación | Un solo lenguaje permite reutilizar la librería compartida —JWT, errores RFC 7807 (Nottingham & Wilde, 2016; Nottingham et al., 2023), correlación y eventos— y aplicar las mismas reglas ArchUnit en todos los servicios. El agregador conserva un único build reproducible. |
+| Consecuencias | Despliegue, datos y pruebas independientes por servicio (301 pruebas; 91.73 %–100 % de líneas por módulo). Aumenta la operación: diez contenedores, contratos internos y consistencia eventual en las notificaciones. |
+| Criterio de revisión | Revisar si un servicio necesita un ciclo de versiones propio o si el costo operativo supera el beneficio para el equipo. |
+
+**ADR-005: Resiliencia con Resilience4j, mensajería RabbitMQ Outbox/Inbox y nube Microsoft Azure**
+
+| **Campo** | **Registro** |
+| --- | --- |
+| Estado | Aceptada; resiliencia y mensajería implementadas en el Sprint 4, nube definida como IaC pendiente de despliegue. |
+| Contexto | La consulta de tasas depende de un proveedor externo que puede fallar (QA-02) y la emisión de ofertas no debe depender de que el servicio de notificaciones esté disponible. Además se necesita una nube objetivo con costo acotado. |
+| Decisión | Proteger la consulta bancaria con @CircuitBreaker y @TimeLimiter de 1000 ms y responder con la referencia SBS en caché. Publicar los eventos de oferta mediante Transactional Outbox hacia RabbitMQ y consumirlos con Idempotent Inbox y DLQ. Describir el despliegue en Microsoft Azure con Bicep (Container Apps, PostgreSQL Flexible Server, ACR y Key Vault; Microsoft, s.f.-a, s.f.-b). |
+| Alternativas | Reintentos sin circuito; llamada síncrona de quotation a communication; Kubernetes administrado (AKS); AWS o Google Cloud. |
+| Justificación | El circuito evita esperas largas cuando el proveedor cae; el outbox garantiza que un evento confirmado no se pierda. Azure for Students cubre un despliegue acotado a la demostración (costo en 5.4.1) y Container Apps evita administrar un clúster. |
+| Consecuencias | QA-02 verificado (CLOSED → OPEN → HALF\_OPEN → CLOSED; fallback con P95 de 5.3 ms; entrega diferida de exactamente una notificación). Se incorpora un broker más y la IaC aún debe aplicarse con una suscripción activa. Deuda aceptada de la IaC académica (infra/azure/main.bicep): las bases comparten el usuario administrador credicasa\_admin; PostgreSQL Flexible Server tiene acceso público restringido por reglas de firewall; Key Vault no se usa para los secretos; y rabbitmqApp (0.25 vCPU, 0.5 GiB, una réplica) no monta un volumen persistente, por lo que su almacenamiento es efímero. Estos compromisos contradicen parcialmente las tácticas de mínimo privilegio y protección de información de 4.1.7 y se aceptan solo para el despliegue de demostración. |
+| Criterio de revisión | Revisar umbrales del circuito con datos de producción y el costo mensual tras el primer despliegue real. Antes de un piloto: un usuario de base por servicio, red privada para PostgreSQL, secretos en Key Vault y broker con almacenamiento persistente o servicio administrado. |
+
+**ADR-006: Aislamiento por propietario y participante en el MVP (enmienda del modelo multi-tenant)**
+
+| **Campo** | **Registro** |
+| --- | --- |
+| Estado | Aceptada e implementada en el Sprint 4 (TF1). Enmienda el modelo multi-tenant de 4.1.4, AC-03 y el diagrama ER de diseño del Anexo A. |
+| Contexto | El diseño v1.0 definía Tenants, TenantMemberships y Projects, con tenant\_id en todas las tablas, para representar inmobiliarias (B2B) y espacios personales (B2C). El alcance del TF1 (US01–US22) opera con cuentas individuales de comprador y de asesor, sin administración de inmobiliarias ni de proyectos. |
+| Decisión | Aislar los datos por propietario y por participante dentro de la base de cada servicio: owner\_id en properties (property\_db) y en quotations (pricing\_db); issuer\_id y recipient\_id en credit\_offers (quotation\_db); participant\_a\_id y participant\_b\_id en conversations y recipient\_id en offer\_notifications (communication\_db); account\_id en subscriptions (identity\_db). Cada servicio toma el identificador del JWT validado, nunca de un parámetro enviado por el cliente. |
+| Alternativas | Implementar Tenants, TenantMemberships y Projects en el TF1; autorizar solo en el API Gateway; una base compartida con Row-Level Security de PostgreSQL. |
+| Justificación | Ninguna historia del TF1 requiere administrar inmobiliarias ni proyectos. El aislamiento por propietario atiende la amenaza de QA-03 (acceso a objetos ajenos) con menos tablas y sin datos de membresía sin uso. |
+| Consecuencias | QA-03 se verificó con 20 vectores en Newman y con las pruebas E2E de aislamiento entre destinatarios (5.3.4). La jerarquía multi-inmobiliaria aún no existe: el ER de 4.1.4 y el Anexo A describen el diseño objetivo, no el esquema implementado. |
+| Criterio de revisión | Incorporar Tenants, TenantMemberships y Projects, con tenant\_id y migraciones Flyway, cuando se habilite el piloto B2B con varias inmobiliarias (fase 2 del Roadmap). |
+
+**ADR-007: Identidad con JWT HS256 y TOTP propios (enmienda de OIDC/PKCE/JWKS)**
+
+| **Campo** | **Registro** |
+| --- | --- |
+| Estado | Aceptada e implementada en el Sprint 4 (TF1). Enmienda los elementos OIDC/OAuth 2.0 con PKCE, JWKS y consulta de membresías de 4.1.4 y 4.3.1. |
+| Contexto | El diseño v1.0 preveía un Identity Provider OIDC/OAuth 2.0 con PKCE, publicación de claves JWKS y validación de emisor y audiencia en cada servicio. El TF1 tiene un único cliente web propio, sin federación con terceros ni aplicación Android publicada. |
+| Decisión | identity-subscription-service emite un JWT HS256 propio (sujeto UUID, roles, jti, email y expiración, 24 h por defecto) firmado con JWT\_SECRET de al menos 32 bytes. El api-gateway y los cinco servicios lo validan con JwtTokenValidator de credicasa-shared-kernel (firma y expiración) y el gateway consulta al servicio de identidad si el token fue revocado (/api/v1/internal/tokens/status, con caché corta). El segundo factor es TOTP propio (M'Raihi et al., 2011) con secretos cifrados con AES-256-GCM. La SPA guarda el token en sessionStorage. |
+| Alternativas | Identity Provider OIDC externo o autoalojado (Keycloak, Microsoft Entra ID) con PKCE y JWKS; JWT RS256 con clave pública distribuida; token en memoria con renovación por cookie HttpOnly. |
+| Justificación | Las historias US01–US04 se cubren con un solo emisor y un solo cliente, sin el costo de operar un proveedor de identidad adicional en el stack de diez contenedores ni en Azure for Students. |
+| Consecuencias | Todos los servicios comparten el secreto de firma, por lo que uno comprometido podría emitir tokens; no se validan iss ni aud; sessionStorage expone el token a un XSS en la misma pestaña, aunque no persiste entre pestañas ni al cerrar el navegador. JwtTokenProviderTest y QA-03 verifican firma, expiración, manipulación y revocación. |
+| Criterio de revisión | Migrar a OIDC con PKCE y JWKS (o a RS256 con iss/aud) al incorporar la aplicación Android, un segundo cliente o federación con entidades financieras (fase 2 del Roadmap). |
+
+## 4.4. Diseño y prototipado de interfaces
+
+### 4.4.1. Prototipo de aplicación web
+
+![*(<u>https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1</u>)(https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1)*](Resources/tf1/word-e68156f9f462.png)
+
+**[<u>https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1</u>](https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1)**
+
+### 4.4.2. Prototipo de aplicación móvil
+
+![*(<u>https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1</u>)(https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1)*](Resources/tf1/word-25036e34f682.png)
+
+**[<u>https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1</u>](https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1)**
+
+### 4.4.3. User Flow Diagrams
+
+Los flujos de usuario resumen los recorridos implementados para el comprador y el asesor inmobiliario (US01–US22), incluidos los estados de error controlados que la interfaz muestra (401, 402, 403, 404, 409 y 429).
+
+![Figura 10 — User flows de CrediCasa para comprador y asesor inmobiliario.](Resources/tf1/word-094fe6590eb0.png)
+
+*Figura 10 — User flows de CrediCasa para comprador y asesor inmobiliario.*
+
 # Capítulo V: Product Implementation, Validation & Deployment
 
 En este capítulo se formaliza la transición desde las especificaciones arquitectónicas abstractas, diagramas conceptuales C4 y decisiones tácticas modeladas en el Capítulo IV hacia su materialización en código fuente ejecutable, verificable y desplegable. El backend de **CrediCasa** ha sido desarrollado en un repositorio independiente bajo el ecosistema de **Java 21** y **Spring Boot 3.3.4**, aplicando con rigor los principios de la **Arquitectura Hexagonal (Ports & Adapters)** y **Domain-Driven Design (DDD)**.
@@ -2219,7 +2629,7 @@ La estrategia de aseguramiento de calidad del backend de CrediCasa adopta el mod
 ```
 
 1. **Nivel 1 — Pruebas Unitarias de Dominio y Seguridad (Domain & Security Core Unit Tests):**
-   Constituyen la base de la pirámide y se ejecutan de manera ultra-rápida en memoria pura, sin levantar el contenedor de inversión de control de Spring ni dependencias externas. 
+   Constituyen la base de la pirámide y se ejecutan de manera ultra-rápida en memoria pura, sin levantar el contenedor de inversión de control de Spring ni dependencias externas.
    - **Motor Financiero Francés (`FrenchAmortizationEngineTest`):** Valida la corrección del algoritmo de amortización francesa bajo convención bancaria 30/360. Verifica que cada cuota mensual cumpla estrictamente con la ecuación contable `saldoFinal = saldoInicial - amortización`, que la cuota pura iguale a `interés + amortización`, y que la cuota total incorpore con precisión las primas de seguro de desgravamen (calculadas sobre el saldo insoluto inicial del período), seguro multirriesgo de inmueble (sobre el valor comercial del bien) y gastos administrativos (portes fijos). Específicamente, verifica el criterio de aceptación **AC-02**, asegurando que el saldo insoluto en la última cuota (`m == regularMonths`) liquide exactamente a `0.00` sin discrepancias por acumulación de redondeo, tanto en escenarios estándar como en créditos con gracia total, gracia parcial y cuotas balón.
    - **Calculador de Métricas Financieras (`FinancialMetricsCalculator`):** Evalúa la conversión exacta de Tasa Efectiva Anual (TEA) a Tasa Efectiva Mensual (TEM) mediante la equivalencia $(1 + TEA)^{1/12} - 1$, la resolución de la Tasa Interna de Retorno (TIR mensual) mediante un método numérico determinista de bisección con tolerancia $< 10^{-7}$, y la anualización hacia la Tasa de Costo Efectivo Anual (TCEA) conforme a las directivas de la SBS (Resolución SBS N.° 3274-2017).
    - **Proveedor Criptográfico de Tokens JWT (`JwtTokenProviderTest`):** Evalúa la generación segura de tokens firmados mediante clave simétrica HMAC-SHA256 de 256 bits mínimos, la inyección y extracción de claims personalizados (identificador de usuario y roles RBAC `ROLE_CLIENT` / `ROLE_REALTOR`), y el rechazo estricto de tokens con tiempo de expiración vencido (`ExpiredJwtException`), firmas criptográficas forjadas o claves no concordantes (`SignatureException`), y estructuras malformadas (`MalformedJwtException`).
@@ -3136,35 +3546,35 @@ A continuación se presenta el estado de cierre del tablero Kanban para el Sprin
 
 # Conclusiones
 
-1. **Consolidación del Diseño Arquitectónico y Desacoplamiento Hexagonal:**  
+1. **Consolidación del Diseño Arquitectónico y Desacoplamiento Hexagonal:**
    Se materializó con éxito la arquitectura empresarial de **CrediCasa** fundamentada en Domain-Driven Design (DDD) y Clean Architecture (Ports & Adapters). El aislamiento del núcleo determinista de cálculo financiero respecto a los adaptadores de infraestructura, controladores REST y mecanismos de almacenamiento relacional fue formalmente verificado y auditado en tiempo de compilación mediante **ArchUnit 1.3.0**, eliminando el riesgo de erosión arquitectónica frente a futuros cambios de tecnología.
 
-2. **Rigor Matemático Financiero y Cumplimiento Regulatorio SBS:**  
+2. **Rigor Matemático Financiero y Cumplimiento Regulatorio SBS:**
    El motor computacional `FrenchAmortizationEngine` demostró precisión absoluta al resolver cronogramas de amortización mediante el método francés ordinario vencido bajo convención 30/360. El uso de aritmética de precisión arbitraria (`BigDecimal` con redondeo bancario `HALF_EVEN`) erradicó anomalías de punto flotante, asegurando el balance del saldo insoluto a exactamente **0.00** en la cuota final (criterio **AC-02**), al tiempo que el solver numérico de bisección garantizó la convergencia en el cálculo de TIR mensual y TCEA conforme a la Resolución SBS N.° 3274-2017.
 
-3. **Seguridad Integral por Diseño (Security by Design):**  
+3. **Seguridad Integral por Diseño (Security by Design):**
    La implementación de mecanismos de autenticación sin estado con tokens criptográficos JJWT, autorización granular basada en roles (RBAC), autenticación multifactor TOTP conforme a RFC 6238 con almacenamiento cifrado en reposo mediante **AES-256-GCM**, y la revocación persistente de credenciales en base de datos al cerrar sesión mitigaron eficazmente riesgos de elevación de privilegios, suplantación de identidad y vulnerabilidades OWASP API Security (como BOLA/IDOR).
 
-4. **Gobernanza de Datos y Reproducibilidad de Despliegues:**  
+4. **Gobernanza de Datos y Reproducibilidad de Despliegues:**
    La adopción de **Flyway 10** para la gestión inmutable de 7 migraciones de esquema relacional en PostgreSQL 16 (`ddl-auto: validate`) y la contenerización multi-stage con Docker Compose y Nginx garantizaron la portabilidad, auditabilidad y reproducibilidad de los entornos de desarrollo, pruebas y puesta en producción.
 
-5. **Aseguramiento de Calidad Multinivel Basado en Pruebas Automatizadas:**  
+5. **Aseguramiento de Calidad Multinivel Basado en Pruebas Automatizadas:**
    El incremento funcional alcanzó una cobertura exhaustiva gracias a la pirámide de pruebas automatizadas: 4 pruebas de dominio JUnit 5, 5 reglas de arquitectura ArchUnit, 7 escenarios BDD en Gherkin (`sprint2.feature`), 36 pruebas unitarias frontend en Node.js y 6 recorridos de usuario de aceptación E2E con Playwright ejecutados contra el backend real sin simulación de datos.
 
 ---
 
 # Recomendaciones
 
-1. **Evolución hacia Arquitectura Cloud Nativa y Desacoplamiento Asíncrono (Sprint 3):**  
+1. **Evolución hacia Arquitectura Cloud Nativa y Desacoplamiento Asíncrono (Sprint 3):**
    Para la siguiente iteración del proyecto, se recomienda desacoplar la emisión de ofertas y la generación de cronogramas masivos mediante la incorporación de un broker de mensajería asíncrona como **RabbitMQ** o Apache Kafka. Esto permitirá sustituir el sondeo HTTP periódica (polling) del frontend por eventos push en tiempo real (mediante WebSockets o Server-Sent Events), optimizando el consumo de red y la escalabilidad del sistema ante alta concurrencia.
 
-2. **Integración de Pasarelas de Pago Certificadas (US05):**  
+2. **Integración de Pasarelas de Pago Certificadas (US05):**
    Se aconseja implementar la integración del módulo de pagos mediante SDKs oficiales y entornos sandbox de procesadores reconocidos en el mercado peruano (Culqi, Izipay o Stripe), implementando el patrón *Outbox* para garantizar consistencia transaccional eventual entre el cobro de la suscripción y la activación del rol de asesor inmobiliario.
 
-3. **Ampliación de Pruebas de Rendimiento y Resiliencia Bajo Carga:**  
+3. **Ampliación de Pruebas de Rendimiento y Resiliencia Bajo Carga:**
    Se recomienda estructurar pruebas de estrés y rendimiento continuo utilizando herramientas como k6 o Apache JMeter para evaluar la latencia del solver numérico de TCEA y las consultas de catálogo bajo condiciones de carga extrema (más de 500 solicitudes concurrentes), validando las políticas de circuit breaker con Resilience4j.
 
-4. **Pipeline Automatizado de Integración y Despliegue Continuo (CI/CD):**  
+4. **Pipeline Automatizado de Integración y Despliegue Continuo (CI/CD):**
    Se sugiere formalizar workflows de GitHub Actions que ejecuten automáticamente las suites de `mvn verify` (backend), `pnpm test:unit` y `pnpm test:e2e` (frontend) en cada pull request hacia la rama `develop`, bloqueando fusiones que no superen el 100% de aprobación de pruebas y asegurando el escaneo de vulnerabilidades en dependencias mediante `pnpm audit`.
 
 ---
