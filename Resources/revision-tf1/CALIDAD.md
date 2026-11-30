@@ -39,4 +39,4 @@ Fuentes: [instrumento de mutación](https://github.com/FidiaCorp/upc-pre-202620-
 
 ## Estado de la evidencia
 
-Las capturas de [5.3.4.4](../../README.md#5344-execution-evidence-for-sprint-review) ilustran estos registros. Su fecha de ejecución se distingue de las fechas posteriores de commits y de esta revisión documental. Las cuatro brechas se controlan en el [Kanban](KANBAN.md); no se cierran mediante cambios de redacción.
+Las capturas de [5.3.4.4](../../README.md#5344-execution-evidence-for-sprint-review) ilustran estos registros. Su fecha de ejecución se distingue de las fechas posteriores de commits y de esta revisión documental. Las cuatro brechas se controlan en el [registro de seguimiento](KANBAN.md); no se cierran mediante cambios de redacción.

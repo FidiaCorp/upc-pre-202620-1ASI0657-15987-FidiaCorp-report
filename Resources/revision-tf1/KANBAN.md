@@ -1,6 +1,8 @@
-# Kanban del cierre documental de CrediCasa
+# Registro de seguimiento documental de CrediCasa
 
-Corte de revisión: 29 de noviembre de 2026. Este tablero registra el estado comprobable del producto y de la entrega. Las referencias técnicas corresponden al backend `706fbff` y al frontend `e8fbd75`. Los estados describen esta revisión; no reconstruyen movimientos ni reuniones anteriores.
+Corte de revisión: 29 de noviembre de 2026. Este archivo registra el estado comprobable del producto y de la entrega. Las referencias técnicas corresponden al backend `706fbff` y al frontend `e8fbd75`. Los estados describen esta revisión; no reconstruyen movimientos ni reuniones anteriores.
+
+El tablero de trabajo de los sprints corresponde a Trello. El repositorio conserva este registro como anexo documental de la revisión del TF1.
 
 ## Estados y criterio de cierre
 
@@ -11,12 +13,12 @@ Corte de revisión: 29 de noviembre de 2026. Este tablero registra el estado com
 
 Una captura histórica con tarjetas en Done no prueba la aceptación de la historia completa. La atribución personal requiere un registro independiente del autor del commit.
 
-## Tablero actual
+## Estado de la entrega
 
 | ID | Trabajo | Estado | Dependencia | Evidencia y condición de cierre |
 | --- | --- | --- | --- | --- |
 | DOC-BASE | Sincronización del Word a Markdown | Done | Ninguna | [Integración bacd2b8](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/bacd2b8). |
-| DOC-01 | Tablero Markdown versionado | Done | DOC-BASE | Este archivo y enlaces desde los cuatro sprints. |
+| DOC-01 | Registro de seguimiento versionado | Done | DOC-BASE | Este archivo y enlaces desde los cuatro sprints. |
 | PROD-S2 | US01–US04, US07–US08, US10–US11, US13–US14 | To-Review | Registro de aceptación | [Sprint 2](../../README.md#532-sprint-2), código y escenarios de los microservicios. |
 | PROD-S3 | US05–US06, US09, US12, US15–US18 | To-Review | Registro de aceptación | [Sprint 3](../../README.md#533-sprint-3), pruebas Gherkin y recorridos web. |
 | PROD-S4 | US19, US21 y US22 | To-Review | Registro de aceptación por criterio | [Sprint 4](../../README.md#534-sprint-4). |
@@ -31,7 +33,7 @@ Una captura histórica con tarjetas en Done no prueba la aceptación de la histo
 | EXT-VIDEO | Sprint Reviews y About-the-Team | To-do | Grabación y publicación | No hay enlaces de video acreditados para esas revisiones. |
 | EXT-PERF | Performance Reports TB4 y TF1 | To-do | Evaluación y aprobación del equipo | [Anexo C](../../README.md#anexo-c--individual-member-performance-report). |
 | EXT-ACCEPT | Aceptación del incremento por el equipo | To-do | Revisión por criterio | Código y pruebas no sustituyen una decisión de aceptación registrada. |
-| EXT-BOARD | Tablero en la herramienta externa requerida | To-do | Acceso y publicación del tablero real | Este tablero Markdown es operativo en Git; no acredita uso de Trello, Jira o YouTrack. |
+| EXT-BOARD | Tablero de CrediCasa en Trello | To-do | Identificar el tablero del equipo y obtener acceso | Incorporar el enlace de Trello y la captura del sprint al informe. |
 
 No hay ejecución en curso acreditada para las actividades To-do de este corte.
 

@@ -4,7 +4,7 @@ La revisión del 29 de noviembre de 2026 consolida las doce tareas documentales 
 
 | Registro | Contenido |
 | --- | --- |
-| [Kanban](KANBAN.md) | Estado actual, dependencias y cierre de las doce tareas documentales. |
+| [registro de seguimiento](KANBAN.md) | Estado actual, dependencias y cierre de las doce tareas documentales. |
 | [Trazabilidad](TRAZABILIDAD.md) | US01–US22, criterios, escenarios, revisiones y brecha específica de US20. |
 | [Calidad](CALIDAD.md) | Medidas de QA-01 a QA-04, registros comprobados y límites de cada veredicto. |
 | [SCM](SCM.md) | Referencias Git, proceso de integración y fechas locales. |
@@ -17,7 +17,7 @@ La revisión del 29 de noviembre de 2026 consolida las doce tareas documentales 
 
 El informe distingue implementación, prueba versionada, ejecución registrada y aceptación del equipo. Los Story Points son estimaciones y no se presentan como velocidad ni puntos aceptados. Los resultados de laboratorio no se extienden a condiciones no medidas.
 
-Las actividades que requieren trabajo adicional permanecen en el Kanban: diagnóstico de US20, condiciones completas de calidad, operación cloud, entrevistas y artefactos externos, videos, aceptación y Performance Reports. No se completan por retirar un marcador editorial.
+Las actividades que requieren trabajo adicional permanecen en el registro de seguimiento: diagnóstico de US20, condiciones completas de calidad, operación cloud, entrevistas y artefactos externos, videos, aceptación y Performance Reports. No se completan por retirar un marcador editorial.
 
 ## Verificación documental
 

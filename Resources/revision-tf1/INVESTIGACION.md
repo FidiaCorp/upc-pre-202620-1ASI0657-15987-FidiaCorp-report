@@ -38,7 +38,7 @@ El User Task Matrix, los mapas de empatía y los escenarios As-Is/To-Be conserva
 | Preparación de una propuesta en menos de cinco minutos | Flujo de cotización y exportación; sin tarea cronometrada con asesores | No se declara reducción respecto de 45 minutos. |
 | Uso recurrente de comparación de escenarios | Comparador y pruebas técnicas; sin analítica de uso recurrente | No se declara cumplimiento del 70 %. |
 
-El piloto y las entrevistas adicionales se controlan como actividades externas en el [Kanban](KANBAN.md). El código demuestra capacidades del producto; el resultado en usuarios requiere observación propia.
+El piloto y las entrevistas adicionales se controlan como actividades externas en el [registro de seguimiento](KANBAN.md). El código demuestra capacidades del producto; el resultado en usuarios requiere observación propia.
 
 ## Referencias internas
 

@@ -18,7 +18,7 @@ El historial concentra determinados cambios bajo una misma identidad Git. Esa co
 
 ## Evidencia organizativa no acreditada
 
-No se encontró un registro suficiente para establecer revisores y aprobadores por historia, actas de retrospectiva, reuniones realizadas ni calificaciones individuales. No se reconstruyen esos hechos a partir de nombres de archivos o mensajes de commit. La aceptación se mantiene como actividad separada en el [Kanban](KANBAN.md).
+No se encontró un registro suficiente para establecer revisores y aprobadores por historia, actas de retrospectiva, reuniones realizadas ni calificaciones individuales. No se reconstruyen esos hechos a partir de nombres de archivos o mensajes de commit. La aceptación se mantiene como actividad separada en el [registro de seguimiento](KANBAN.md).
 
 El Performance Report constituye una evaluación del equipo que debe contar con respaldo propio; el [Anexo C](../../README.md#anexo-c--individual-member-performance-report) identifica esos entregables sin atribuir calificaciones.
 

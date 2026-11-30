@@ -86,4 +86,4 @@ Los 36 escenarios están distribuidos entre los cinco servicios. Una historia pu
 
 US20 tiene evidencia de comparación normal, historial y prepago. El escenario 2 exige explicar un indicador no calculable sin presentar un valor engañoso: ni rechazar entradas inválidas ni lanzar una excepción de solver acreditan por sí solos ese recorrido. No se computa esta historia como aceptada integralmente.
 
-Los criterios de US22 se refieren a exportación y control de acceso. El historial de exportaciones acredita generación y fallo; no acredita envío por correo ni recepción humana del documento. Todos los registros de aceptación del equipo se mantienen separados de las pruebas técnicas en el [Kanban](KANBAN.md).
+Los criterios de US22 se refieren a exportación y control de acceso. El historial de exportaciones acredita generación y fallo; no acredita envío por correo ni recepción humana del documento. Todos los registros de aceptación del equipo se mantienen separados de las pruebas técnicas en el [registro de seguimiento](KANBAN.md).
