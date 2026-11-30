@@ -1062,7 +1062,7 @@ Criterios de aceptación:**
 
 **Ampliación propuesta del catálogo**
 
-US01–US18 conservan su alcance original. US19–US22 representan las cuatro capacidades financieras descritas en el capítulo IV; se implementaron y verificaron en el Sprint 4 (sección 5.3.4).
+US01–US18 conservan su alcance original. US19–US22 representan las cuatro capacidades financieras del capítulo IV, desarrolladas en el Sprint 4. La evidencia se revisa por criterio y US20 conserva una brecha en el diagnóstico de indicadores no calculables.
 
 **E07 — Simulación y comparación financiera**
 
@@ -1163,9 +1163,9 @@ La ejecución debe resolver las dependencias antes de entregar el recorrido comp
 | 21 | US17 | Bloquear contactos | Como usuario, quiero tener la opción de bloquear a otros usuarios en la mensajería, para evitar comunicaciones no deseadas o molestas. | 3 |
 | 22 | US15 | Asistencia mediante IA | Como usuario, quiero interactuar con una IA de apoyo en la búsqueda, para recibir recomendaciones personalizadas y resolver dudas sobre los inmuebles. | 8 |
 
-**Prioridad y sprint son campos distintos.** El número de orden representa el valor esperado para el producto, mientras que la clasificación MoSCoW indica necesidad funcional. La matriz siguiente documenta el sprint planificado y, cuando difiere, el sprint en que la historia se cerró: US01, US07 y US13 se cerraron en el Sprint 2, y US05 y US16 en el Sprint 3 (5.3.1 a 5.3.3). US19–US22 se planificaron y cerraron en el Sprint 4.
+**Prioridad y sprint son campos distintos.** El número de orden representa el valor esperado para el producto, mientras que la clasificación MoSCoW indica necesidad funcional. La matriz siguiente documenta el sprint planificado y, cuando difiere, el sprint que aporta evidencia técnica: US01, US07 y US13 en Sprint 2, y US05 y US16 en Sprint 3 (5.3.1 a 5.3.3). US19–US22 se planificaron para Sprint 4; su aceptación se evalúa por criterio y no se deduce de esta asignación.
 
-| **ID** | **Prioridad MoSCoW** | **Sprint planificado → cierre** |
+| **ID** | **Prioridad MoSCoW** | **Sprint planificado → evidencia técnica** |
 | --- | --- | --- |
 | US19 | Must | Sprint 4 |
 | US11 | Should | Sprint 2 |
@@ -1190,9 +1190,9 @@ La ejecución debe resolver las dependencias antes de entregar el recorrido comp
 | US17 | Could | Sprint 3 |
 | US15 | Could | Sprint 3 |
 
-**Story Points por sprint:** planificados 21 / 27 / 28 / 29 y cerrados 0 / 38 / 38 / 29 en los Sprints 1 a 4. El Sprint 1 no registró aceptación de historias; sus cinco historias (21 SP) se cerraron en los Sprints 2 y 3. Ambos repartos suman los 105 Story Points del Product Backlog.
+**Distribución nominal del alcance por sprint:** planificación 21 / 27 / 28 / 29 SP y ubicación de la evidencia técnica 0 / 38 / 38 / 29 SP. Ambos repartos suman 105 SP; describen la estimación del catálogo, no puntos aceptados ni velocidad. Las cinco historias originales del Sprint 1 tienen evidencia posterior en Sprints 2 y 3. US20 conserva una brecha de criterio y no se computa como historia aceptada.
 
-Estado al cierre del Sprint 4 (25 de noviembre de 2026): las 22 historias del Product Backlog (US01–US22, 105 Story Points según la estimación de la tabla anterior) quedaron implementadas y verificadas con pruebas automatizadas en los cinco microservicios y con recorridos E2E en el navegador. Las secciones 5.3.3 y 5.3.4 detallan la evidencia de los Sprints 3 y 4.
+Estado técnico del TF1: existen implementaciones y escenarios asociados a US01–US22 en los cinco microservicios y recorridos web de los cuatro sprints. La matriz de trazabilidad identifica el criterio de US20 sin prueba específica; además, no hay un registro de aceptación organizativa por historia. Las secciones 5.3.3 y 5.3.4 conservan los resultados técnicos de cada corte.
 
 # Capítulo IV: Product Architecture Design
 
@@ -1611,7 +1611,7 @@ Para TB2, el resultado arquitectónico comprende límites de servicios, modelos 
 
 ### 4.2.2. Primary Functionality
 
-Las cuatro historias conductoras corresponden a US19–US22 del catálogo 3.2 y del Product Backlog 3.4. Estas capacidades financieras guiaron las tres iteraciones de ADD y fueron implementadas y verificadas en el Sprint 4 (sección 5.3.4). La tabla de equivalencias conserva los antiguos alias (HU-ARQ-01 a HU-ARQ-04) para trazabilidad con entregas previas.
+Las cuatro historias conductoras corresponden a US19–US22 del catálogo 3.2 y del Product Backlog 3.4. Estas capacidades financieras guiaron las tres iteraciones de ADD y se desarrollaron en el Sprint 4; su evidencia y límites se revisan por criterio en la matriz de trazabilidad. La tabla de equivalencias conserva los antiguos alias (HU-ARQ-01 a HU-ARQ-04) para trazabilidad con entregas previas.
 
 | **ID** | **Historia conductora** | **Criterios de aceptación esenciales** | **Relación con el catálogo 3.2** |
 | --- | --- | --- | --- |
@@ -3443,7 +3443,7 @@ Se excluyen pagos de suscripción, mensajería, verificación registral, asisten
 
 Total: 154 horas iniciales propuestas. La referencia EV de cada tarea se consulta en 5.3.2.2; S2-T02 a S2-T11 utilizan EV-S2-01 y EV-S2-04.
 
-**Estado final (TF1):** los estados de esta tabla corresponden al corte del Avance 3 (30 de octubre de 2026). El sprint de cierre de cada historia se registra en la matriz de 3.4 y las 22 historias del Product Backlog quedaron verificadas al cierre del Sprint 4 (5.3.4).
+**Estado final (TF1):** los estados de esta tabla corresponden al corte del Avance 3 (30 de octubre de 2026). El sprint que aporta evidencia técnica se registra en 3.4; esa relación no acredita aceptación integral de las 22 historias. La matriz por criterio registra la brecha de US20 y los límites del cierre.
 
 #### 5.3.2.2. Development Evidence for Sprint Review
 
@@ -3805,7 +3805,7 @@ El tablero siguiente representa el estado documental del corte del 24 de noviemb
 
 ### 5.3.4. Sprint 4
 
-El Sprint 4 corresponde al Trabajo Final (TF1). Transforma el backend en cinco microservicios desplegables por separado, agrega el API Gateway, la mensajería con RabbitMQ y la tolerancia a fallos con Resilience4j, completa las historias US19–US22 y valida empíricamente los cuatro drivers de calidad.
+El Sprint 4 corresponde al Trabajo Final (TF1). Transforma el backend en cinco microservicios desplegables por separado, agrega el API Gateway, la mensajería con RabbitMQ y la tolerancia a fallos con Resilience4j, incorpora las capacidades US19–US22 y contrasta los cuatro escenarios de calidad con alcance parcial. La evidencia no cierra el escenario 2 de US20 ni todas las medidas de calidad.
 
 El corte técnico se realiza el 25 de noviembre de 2026. El 27 de noviembre el trabajo se consolidó en la rama feature/tf1-jgs y se volvió a verificar con mvn clean verify en los siete módulos, las pruebas unitarias del frontend y los 15 recorridos E2E contra el stack Docker.
 
@@ -3816,7 +3816,9 @@ El corte técnico se realiza el 25 de noviembre de 2026. El 27 de noviembre el t
 
 #### 5.3.4.1. Sprint Backlog 4
 
-El alcance cierra las historias US19, US20, US21 y US22, que en el backlog inicial no tenían sprint asignado, e incluye la refactorización a microservicios necesaria para cumplir el diseño del capítulo IV.
+**Criterio de cierre:** los estados Done de las tareas técnicas describen artefactos implementados en el corte; no equivalen a aceptación de todas las historias. La revisión por criterio se registra en la [matriz de trazabilidad](Resources/revision-tf1/TRAZABILIDAD.md) y la aceptación organizativa se controla en el [Kanban](Resources/revision-tf1/KANBAN.md).
+
+El alcance desarrolla las historias US19, US20, US21 y US22, que en el backlog inicial no tenían sprint asignado, e incluye la refactorización a microservicios necesaria para cumplir el diseño del capítulo IV.
 
 **Criterios de aceptación del incremento**
 
@@ -3865,7 +3867,7 @@ Repositorios: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCo
 
 #### 5.3.4.3. Testing Suite Evidence for Sprint Review
 
-Cada microservicio ejecuta sus propias pruebas unitarias y de integración, PostgresMigrationIT, siete reglas ArchUnit y un archivo Gherkin. Los cinco archivos cubren en conjunto las 22 historias:
+Cada microservicio ejecuta sus propias pruebas unitarias y de integración, PostgresMigrationIT, siete reglas ArchUnit y un archivo Gherkin. Los cinco archivos contienen etiquetas asociadas a las 22 historias. La distribución de escenarios no acredita por sí sola todos los criterios; US20 conserva el escenario de indicador no calculable sin prueba específica:
 
 El código completo de los cinco archivos .feature, con la relación de cada escenario con sus historias de usuario, se incluye en el Anexo D.
 
@@ -4108,7 +4110,7 @@ Los commits del Sprint 4 figuran bajo el autor Git JGS. Esa autoría identifica 
 
 El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-4) relaciona este corte histórico con el estado actual y sus evidencias.
 
-Estado documental del corte del 25 de noviembre. El Product Backlog queda con las 22 historias implementadas y verificadas.
+Estado documental del corte del 25 de noviembre, reconciliado con la revisión del 29 de noviembre: hay evidencia técnica asociada a las 22 historias; el diagnóstico de US20 y la aceptación por historia permanecen abiertos en el tablero versionado.
 
 | **To-do** | **In-Process** | **To-Review** | **Done técnico** |
 | --- | --- | --- | --- |
@@ -4158,7 +4160,7 @@ La infraestructura cloud está definida como código y el despliegue en Azure no
 
 # Conclusiones
 
-CrediCasa cierra el TF1 con las 22 historias del backlog implementadas y verificadas. La simulación hipotecaria (TEA y TNA, gracia, cuota balón, seguros y saldo final en 0.00), la verificación registral, el asistente con límite DTI, el versionado de cotizaciones y la exportación PDF/XLSX funcionan en una sola plataforma, siempre con ofertas DEMO y referencias bancarias simuladas.
+CrediCasa presenta implementaciones y pruebas asociadas a las 22 historias del backlog. El escenario de indicador no calculable de US20 carece de prueba específica y la aceptación del incremento no está registrada por historia. La simulación hipotecaria (TEA y TNA, gracia, cuota balón, seguros y saldo final en 0.00), la verificación registral, el asistente con límite DTI, el versionado de cotizaciones y la exportación PDF/XLSX funcionan en una sola plataforma, siempre con ofertas DEMO y referencias bancarias simuladas.
 
 La descomposición en cinco microservicios con bases aisladas, API Gateway y librería compartida materializó los bounded contexts del capítulo IV. ArchUnit (35/35 reglas) y 301 pruebas automatizadas, con cobertura de líneas entre 91.73 % y 100 % por módulo, sostienen esa estructura en cada build.
 
