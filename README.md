@@ -3392,7 +3392,7 @@ Los contratos, pruebas y correcciones descritos en este sprint permiten revisar 
 
 #### 5.3.1.8. Kanban Board
 
-La captura histórica versionada muestra 2 tarjetas en To-do, 3 en In-Process, 10 en To-Review y 7 en Done. La imagen permite comprobar esos recuentos. Su correspondencia con el tablero privado, el estado histórico de las tarjetas en Trello y la aceptación por historia quedan sin confirmar. [Registro documental del Sprint 1](Resources/revision-tf1/KANBAN.md#sprint-1)
+La captura histórica versionada muestra 2 tarjetas en To-do, 3 en In-Process, 10 en To-Review y 7 en Done. La imagen permite comprobar esos recuentos. Su correspondencia con el tablero actual, el estado histórico de las tarjetas en Trello y la aceptación por historia quedan sin confirmar. [Registro documental del Sprint 1](Resources/revision-tf1/KANBAN.md#sprint-1)
 
 ![Captura histórica del tablero del Sprint 1 con 22 tarjetas en cuatro columnas](Resources/tf1/word-2b15e99855b8.png)
 
@@ -4114,7 +4114,7 @@ La revisión del TF1 conserva el estado documental del 25 de noviembre, reconcil
 | --- | --- | --- | --- |
 | Despliegue en Azure y publicación de los cambios del informe en GitHub. | Sin actividad en curso acreditada en el corte. | Aceptación organizativa de US19–US22. | S4-T01 a S4-T09; Quality Gate 2 aprobado (7/7 pasos). |
 
-**Tablero del Sprint 4 en Trello (actualizado el 29/11/2026, hora de Lima).** El tablero privado reúne 18 tarjetas con referencias al informe y a las pruebas del TF1. [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp)
+**Tablero del Sprint 4 en Trello (actualizado el 29/11/2026, hora de Lima).** El tablero reúne 18 tarjetas con referencias al informe y a las pruebas del TF1. [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp)
 
 | Columna | Tarjetas activas | Evidencia en Trello |
 | --- | ---: | --- |
@@ -5059,6 +5059,6 @@ La [verificación de enlaces](Resources/revision-tf1/ENLACES.md) registra destin
 | Entrevista INM-01 (YouTube) | [https://youtu.be/THMsHq\_-tks](https://youtu.be/THMsHq_-tks) |
 | Código TF1 del Backend | [Revisión 706fbff](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9) |
 | Código TF1 del Frontend | [Revisión e8fbd75](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/e8fbd7566711090ff63168c521125ed6baec68bf) |
-| Trello | [Kanban FidiaCorp (acceso privado)](https://trello.com/b/fG7FzBvK/kanban-fidiacorp) |
+| Trello | [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp) |
 | Seguimiento documental | [Registro de la revisión TF1](Resources/revision-tf1/KANBAN.md) |
 | Trazabilidad por criterio | [Historias, escenarios y evidencias](Resources/revision-tf1/TRAZABILIDAD.md) |
