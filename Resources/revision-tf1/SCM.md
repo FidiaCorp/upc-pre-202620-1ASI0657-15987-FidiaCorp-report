@@ -32,7 +32,7 @@ La nomenclatura de una rama no demuestra por sí sola protección de ramas, ejec
 
 ## Fechas de los commits
 
-Las tablas del informe usan la fecha de autor de Git convertida a America/Lima (UTC−05:00). No se confunde con la fecha del experimento, del documento ni del merge. Los commits consolidados `15386d3` y `d7c69e3`, así como los ajustes TF1 posteriores, llevan fecha de autor 28/11/2026 en el historial consultado; las capturas de ejecución conservan su corte histórico del 25/11.
+Las tablas del informe usan la fecha de autor de Git convertida a America/Lima (UTC−05:00). No se confunde con la fecha del experimento, del documento ni del merge. Los commits consolidados `15386d3` y `d7c69e3`, así como los ajustes TF1 posteriores, llevan fecha UTC 28/11/2026 y fecha local 27/11/2026 al convertirlos a America/Lima; las capturas de ejecución conservan su corte histórico del 25/11.
 
 ## Fuentes de verificación
 

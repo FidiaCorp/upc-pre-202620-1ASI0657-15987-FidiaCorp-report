@@ -3354,23 +3354,9 @@ En el corte del Sprint 1 no se registraron la salida de docker compose ps, el re
 
 #### 5.3.1.7. Team Collaboration Insights during Sprint
 
-La colaboración se evidencia en los repositorios de código y en la incorporación de documentación y capturas al informe. El historial del backend registra dos commits del autor Git Diego Ramos; el frontend registra los commits iniciales, layout/router y vista Home del autor Olizzy-upc. La autoría de commits es evidencia de integración, pero no permite atribuir de manera exclusiva cada clase o prueba a una persona ni comprobar reuniones o revisiones entre pares.
+La evidencia del Sprint 1 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-Las aportaciones declaradas por los integrantes en Student Outcome se conservan como descripción del equipo. Para acreditarlas en el sprint se requiere relacionarlas con tareas, pull requests o registros de revisión. No se inventan porcentajes de participación, horas trabajadas ni acuerdos de retrospectiva.
-
-Distribución propuesta por integrante en 5.3.1.1, pendiente de confirmar con el equipo. Los siguientes frentes permiten revisar sus entregables:
-
-| **Frente** | **Responsabilidad sugerida** | **Evidencia a entregar** |
-| --- | --- | --- |
-| Contratos e interfaces | Revisar DTOs, validaciones y OpenAPI. Propuesta: Diego P. / Diego R. | Capturas y contrato de los endpoints revisados. |
-| Motor financiero y calidad | Revisar variantes, métricas y dominio. Propuesta: Diego R. / Luis. | Código y resultados de pruebas por escenario. |
-| Seguridad y persistencia | Revisar login, permisos y persistencia. Propuesta: Diego R. / Luis; coordinación US01: Oliver. | Pruebas de acceso y consulta por ID. |
-| Frontend e integración | Integrar recorridos Vue. Propuesta: Oliver / Jesús. | Capturas y recorrido con backend. |
-| Configuración y documentación | Mantener configuración, evidencias y tablero. Propuesta: Jesús / Luis. | Estado del entorno y enlaces de trazabilidad. |
-
-Las fechas propuestas requieren validación del equipo y no prueban reuniones realizadas. Los responsables de las historias siguen por confirmar; la autoría de commits no se utiliza como asignación automática. Para aceptar una historia se deben revisar sus criterios de 3.2, adjuntar evidencia de cada escenario y registrar quién revisó y aprobó el resultado.
-
-Situación de Sprint 1 en el TP1: avance técnico parcial y cierre pendiente de acreditar. US01 dispone de componentes backend que requieren verificación específica y flujo web integrado; US05, US07, US13 y US16 no tienen evidencia de implementación completa. El cálculo financiero aporta una base parcial para US19 y US11 y no demuestra aceptación de las cinco historias del sprint.
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-1) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.1.8. Kanban Board
 
@@ -3418,22 +3404,22 @@ Se excluyen pagos de suscripción, mensajería, verificación registral, asisten
 
 **Descomposición y estimación inicial**
 
-| **ID** | **Historia** | **Tarea y alcance** | **h** | **Assigned To** | **Estado técnico** |
-| --- | --- | --- | --- | --- | --- |
-| S2-T01 | Base web | Estabilizar importaciones, arranque y navegación. | 4 | Oliver Jonseck | Done técnico |
-| S2-T02 | US01 / US02 / US03 | Persistir cuentas e integrar registro, login y rutas protegidas. | 12 | Diego Ramos / Oliver Jonseck | To-Review |
-| S2-T03 | US02 | Consultar y actualizar perfil propio con validación y persistencia. | 8 | Oliver Jonseck | To-Review |
-| S2-T04 | US03 | Activar, comprobar y desactivar TOTP; exigir OTP en el ingreso. | 16 | Diego Ramos / Luis Rubio | To-Review |
-| S2-T05 | US04 | Revocar el JWT presentado y cerrar el acceso web de esa sesión. | 8 | Diego Ramos | To-Review |
-| S2-T06 | US07 / US08 / US14 | Persistir catálogo con propietario, moneda y etiquetas. | 16 | Diego Pumahualcca | To-Review |
-| S2-T07 | US08 | Confirmar eliminación, controlar propiedad y conservar snapshots. | 8 | Diego Pumahualcca | To-Review |
-| S2-T08 | US13 / US14 | Integrar búsqueda literal, etiquetas AND y estados vacíos. | 12 | Oliver Jonseck / Jesús Godoy | To-Review |
-| S2-T09 | US10 / US11 | Registrar ofertas DEMO por destinatario e instantánea del inmueble. | 12 | Diego Ramos | To-Review |
-| S2-T10 | US10 | Integrar avisos privados, polling y lectura idempotente. | 12 | Oliver Jonseck / Jesús Godoy | To-Review |
-| S2-T11 | US11 | Generar, recuperar y mostrar el cronograma persistido de la oferta. | 12 | Diego Ramos / Diego Pumahualcca | To-Review |
-| S2-T12 | Verificación | Ejecutar pruebas de dominio, integración, contrato y aceptación. | 20 | Luis Rubio | Done técnico |
-| S2-T13 | API y despliegue | Documentar contratos, construir artefactos y verificar configuración. | 8 | Diego Pumahualcca | To-Review |
-| S2-T14 | Trazabilidad | Consolidar evidencias, publicar tablero y registrar revisión del equipo. | 6 | Jesús Godoy | To-do |
+| **ID** | **Historia** | **Tarea y alcance** | **h** | **Estado técnico** |
+| --- | --- | --- | --- | --- |
+| S2-T01 | Base web | Estabilizar importaciones, arranque y navegación. | 4 | Done técnico |
+| S2-T02 | US01 / US02 / US03 | Persistir cuentas e integrar registro, login y rutas protegidas. | 12 | To-Review |
+| S2-T03 | US02 | Consultar y actualizar perfil propio con validación y persistencia. | 8 | To-Review |
+| S2-T04 | US03 | Activar, comprobar y desactivar TOTP; exigir OTP en el ingreso. | 16 | To-Review |
+| S2-T05 | US04 | Revocar el JWT presentado y cerrar el acceso web de esa sesión. | 8 | To-Review |
+| S2-T06 | US07 / US08 / US14 | Persistir catálogo con propietario, moneda y etiquetas. | 16 | To-Review |
+| S2-T07 | US08 | Confirmar eliminación, controlar propiedad y conservar snapshots. | 8 | To-Review |
+| S2-T08 | US13 / US14 | Integrar búsqueda literal, etiquetas AND y estados vacíos. | 12 | To-Review |
+| S2-T09 | US10 / US11 | Registrar ofertas DEMO por destinatario e instantánea del inmueble. | 12 | To-Review |
+| S2-T10 | US10 | Integrar avisos privados, polling y lectura idempotente. | 12 | To-Review |
+| S2-T11 | US11 | Generar, recuperar y mostrar el cronograma persistido de la oferta. | 12 | To-Review |
+| S2-T12 | Verificación | Ejecutar pruebas de dominio, integración, contrato y aceptación. | 20 | Done técnico |
+| S2-T13 | API y despliegue | Documentar contratos, construir artefactos y verificar configuración. | 8 | To-Review |
+| S2-T14 | Trazabilidad | Consolidar evidencias, publicar tablero y registrar revisión del equipo. | 6 | To-do |
 
 Total: 154 horas iniciales propuestas. La referencia EV de cada tarea se consulta en 5.3.2.2; S2-T02 a S2-T11 utilizan EV-S2-01 y EV-S2-04.
 
@@ -3636,17 +3622,9 @@ Quedan por adjuntar la URL pública, la versión desplegada, la captura del prov
 
 #### 5.3.2.7. Team Collaboration Insights during Sprint
 
-Los historiales registran commits por capacidad y su integración en develop. Las revisiones funcionales del Sprint 2 examinadas figuran bajo el autor Git Sebastian. Esa autoría identifica el registro del repositorio y no se distribuye automáticamente entre los integrantes del grupo ni acredita quién diseñó, probó o revisó cada cambio.
+La evidencia del Sprint 2 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-Se conserva la distribución propuesta del Sprint 1 como referencia histórica. Para este incremento se requiere que el equipo confirme responsables y revisores por historia, vincule sus aportes con commits o tareas y registre la decisión de aceptación. No se atribuyen reuniones, horas efectivas o porcentajes de participación sin un registro que los sustente.
-
-| **Frente** | **Hallazgo sustentado** | **Acción para la revisión del equipo** |
-| --- | --- | --- |
-| Integración | Backend y frontend evolucionaron por capacidades compatibles. | Revisar cada historia con su contrato y recorrido completo. |
-| Seguridad | TOTP, revocación y permisos cuentan con pruebas específicas. | Revisar resultados negativos y conservar la versión evaluada. |
-| Calidad financiera | El incremento incorpora referencias independientes y cronogramas propios. | Examinar tolerancias, fechas, gracia y el saldo final. |
-| Operación | Existen build y configuración, con publicación aún por acreditar. | Registrar el responsable y evidencia de la puesta en marcha. |
-| Documentación | El informe previo quedó detrás de las ramas develop. | Actualizar el reporte al consolidar cada incremento. |
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-2) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.2.8. Kanban Board
 
@@ -3669,7 +3647,7 @@ El tablero siguiente representa el estado documental del corte del 30 de octubre
 
 El Sprint 3 corresponde al Avance 4 (TB4). Completa las historias de suscripción y pago, legitimidad registral, exportación XLSX, asistente hipotecario y mensajería, y corrige las brechas de autorización detectadas en la revisión del Avance 3. La arquitectura sigue siendo el backend Spring Boot hexagonal y la aplicación Vue; la descomposición en microservicios se realiza en el Sprint 4.
 
-El corte técnico se realiza el 24 de noviembre de 2026. Las historias del sprint se integraron el 15 de noviembre en develop desde las ramas feature del equipo (4b76c06 en el backend y 5b93bc9 en el frontend). La estabilización del 24 de noviembre se consolidó el 28 de noviembre, junto con el Sprint 4, en un único commit por repositorio en la rama feature/tf1-jgs: 15386d3 (backend) y d7c69e3 (frontend).
+El corte técnico se realiza el 24 de noviembre de 2026. Las historias del sprint se integraron el 15 de noviembre en develop desde las ramas feature del equipo (4b76c06 en el backend y 5b93bc9 en el frontend). La estabilización del 24 de noviembre se consolidó el 27 de noviembre, junto con el Sprint 4, en un único commit por repositorio en la rama feature/tf1-jgs: 15386d3 (backend) y d7c69e3 (frontend).
 
 | **Repositorio** | **Rama y revisión** | **Base del contraste** |
 | --- | --- | --- |
@@ -3695,14 +3673,14 @@ El alcance toma las historias asignadas al Sprint 3 en el Product Backlog: US05,
 
 **Descomposición y estimación inicial**
 
-| **ID** | **Historia** | **Tarea y alcance** | **h** | **Assigned To** | **Estado técnico** |
-| --- | --- | --- | --- | --- | --- |
-| S3-T01 | US05 / US06 | Pasarelas sandbox, checkout con rechazo y reintento, verificación con tarifa y pertenencia. | 16 | Diego Ramos / Oliver Jonseck | Done |
-| S3-T02 | US09 | Verificación solo del propietario y certificado SHA-256 persistido (V10). | 14 | Diego Ramos / Diego Pumahualcca | Done |
-| S3-T03 | US12 | Puerto de exportación XLSX y botones en simulación y oferta. | 12 | Diego Ramos / Oliver Jonseck | Done |
-| S3-T04 | US15 | Asistente en BigDecimal, filtrado por moneda y contrato real en la vista. | 14 | Diego Ramos | Done |
-| S3-T05 | US16 / US17 / US18 | Conversaciones con UUID, bandeja, bloqueos y exportación. | 18 | Diego Ramos / Oliver Jonseck | Done |
-| S3-T06 | Transversal | RFC 7807, OpenAPI v1.3.0, pruebas adversariales y E2E del sprint. | 20 | Jesús Godoy / Luis Rubio | Done |
+| **ID** | **Historia** | **Tarea y alcance** | **h** | **Estado técnico** |
+| --- | --- | --- | --- | --- |
+| S3-T01 | US05 / US06 | Pasarelas sandbox, checkout con rechazo y reintento, verificación con tarifa y pertenencia. | 16 | Done |
+| S3-T02 | US09 | Verificación solo del propietario y certificado SHA-256 persistido (V10). | 14 | Done |
+| S3-T03 | US12 | Puerto de exportación XLSX y botones en simulación y oferta. | 12 | Done |
+| S3-T04 | US15 | Asistente en BigDecimal, filtrado por moneda y contrato real en la vista. | 14 | Done |
+| S3-T05 | US16 / US17 / US18 | Conversaciones con UUID, bandeja, bloqueos y exportación. | 18 | Done |
+| S3-T06 | Transversal | RFC 7807, OpenAPI v1.3.0, pruebas adversariales y E2E del sprint. | 20 | Done |
 
 Total: 94 horas iniciales propuestas. El estado técnico se respalda en las pruebas del Quality Gate 1; la aceptación de cada historia corresponde a la revisión del equipo.
 
@@ -3778,14 +3756,9 @@ El incremento agregó la imagen del frontend (Dockerfile multi-stage y deploy/ng
 
 #### 5.3.3.7. Team Collaboration Insights during Sprint
 
-El historial registra commits de Diego Ramos el 15 de noviembre (implementaciones iniciales del Sprint 3 en backend, frontend e informe) y commits de estabilización del 24 de noviembre bajo el autor Git JGS. Como en el sprint anterior, la autoría Git no distribuye automáticamente el trabajo entre los integrantes.
+La evidencia del Sprint 3 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-| **Frente** | **Hallazgo sustentado** | **Acción para la revisión del equipo** |
-| --- | --- | --- |
-| Seguridad | La revisión del Avance 3 encontró accesos de terceros en SUNARP, pagos y mensajería. | Mantener una prueba adversarial por cada corrección. |
-| Integración | Varios contratos del frontend no coincidían con el backend real. | Validar las vistas contra contratos capturados del servidor. |
-| Calidad | ArchUnit detectó dependencias del dominio hacia la capa de aplicación. | Corregir la estructura antes de añadir funcionalidades. |
-| Documentación | El informe quedó detrás del código durante el sprint. | Actualizar el informe al cerrar cada incremento. |
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-3) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.3.8. Kanban Board
 
@@ -3801,7 +3774,7 @@ El tablero siguiente representa el estado documental del corte del 24 de noviemb
 
 El Sprint 4 corresponde al Trabajo Final (TF1). Transforma el backend en cinco microservicios desplegables por separado, agrega el API Gateway, la mensajería con RabbitMQ y la tolerancia a fallos con Resilience4j, incorpora las capacidades US19–US22 y contrasta los cuatro escenarios de calidad con alcance parcial. La evidencia no cierra el escenario 2 de US20 ni todas las medidas de calidad.
 
-El corte técnico se realiza el 25 de noviembre de 2026. El 28 de noviembre el trabajo se consolidó en la rama feature/tf1-jgs y se volvió a verificar con mvn clean verify en los siete módulos, las pruebas unitarias del frontend y los 15 recorridos E2E contra el stack Docker.
+El corte técnico se realiza el 25 de noviembre de 2026. El 27 de noviembre el trabajo se consolidó en la rama feature/tf1-jgs y se volvió a verificar con mvn clean verify en los siete módulos, las pruebas unitarias del frontend y los 15 recorridos E2E contra el stack Docker.
 
 | **Repositorio** | **Rama y revisión** | **Base del contraste** |
 | --- | --- | --- |
@@ -3825,17 +3798,17 @@ El alcance desarrolla las historias US19, US20, US21 y US22, que en el backlog i
 
 **Descomposición y estimación inicial**
 
-| **ID** | **Alcance** | **Tarea** | **h** | **Assigned To** | **Estado técnico** |
-| --- | --- | --- | --- | --- | --- |
-| S4-T01 | Arquitectura | POM agregador y credicasa-shared-kernel. | 12 | Jesús Godoy / Diego Ramos | Done |
-| S4-T02 | US01–US06 | Extracción de identity-subscription-service (:8081). | 14 | Jesús Godoy | Done |
-| S4-T03 | US07–US09, US13–US15 | Extracción de property-catalog-service (:8082). | 14 | Diego Ramos / Oliver Jonseck | Done |
-| S4-T04 | US11, US12, US19, US20 | Extracción de mortgage-pricing-service (:8083) con TNA, comparador y circuit breaker. | 18 | Diego Ramos | Done |
-| S4-T05 | US10–US12, US21, US22 | Extracción de quotation-deal-service (:8084) con versiones, PDF/XLSX y outbox. | 18 | Diego Ramos / Jesús Godoy | Done |
-| S4-T06 | US10, US16–US18 | Extracción de communication-notification-service (:8085) con inbox y DLQ. | 14 | Jesús Godoy / Luis Rubio | Done |
-| S4-T07 | Infraestructura | api-gateway, docker-compose.yml con diez servicios y CI. | 14 | Jesús Godoy / Diego Pumahualcca | Done |
-| S4-T08 | US19–US22 (web) | Vistas del Sprint 4 y E2E contra el gateway. | 16 | Oliver Jonseck | Done |
-| S4-T09 | QA-01 a QA-04 y nube | Experimentos de calidad e IaC en Azure. | 12 | Luis Rubio / Diego Pumahualcca | Done |
+| **ID** | **Alcance** | **Tarea** | **h** | **Estado técnico** |
+| --- | --- | --- | --- | --- |
+| S4-T01 | Arquitectura | POM agregador y credicasa-shared-kernel. | 12 | Done |
+| S4-T02 | US01–US06 | Extracción de identity-subscription-service (:8081). | 14 | Done |
+| S4-T03 | US07–US09, US13–US15 | Extracción de property-catalog-service (:8082). | 14 | Done |
+| S4-T04 | US11, US12, US19, US20 | Extracción de mortgage-pricing-service (:8083) con TNA, comparador y circuit breaker. | 18 | Done |
+| S4-T05 | US10–US12, US21, US22 | Extracción de quotation-deal-service (:8084) con versiones, PDF/XLSX y outbox. | 18 | Done |
+| S4-T06 | US10, US16–US18 | Extracción de communication-notification-service (:8085) con inbox y DLQ. | 14 | Done |
+| S4-T07 | Infraestructura | api-gateway, docker-compose.yml con diez servicios y CI. | 14 | Done |
+| S4-T08 | US19–US22 (web) | Vistas del Sprint 4 y E2E contra el gateway. | 16 | Done |
+| S4-T09 | QA-01 a QA-04 y nube | Experimentos de calidad e IaC en Azure. | 12 | Done |
 
 Total: 132 horas iniciales propuestas.
 
@@ -3884,7 +3857,7 @@ Repositorio de pruebas: las suites viven junto al código en FidiaCorp-backend (
 | FidiaCorp-FrontEnd | feature/tf1-jgs | 9c95ed5 | feat(deploy): configuración de Azure Static Web Apps | Incluye tests/staticwebapp-config.test.js: fallback SPA, exclusiones de assets, imágenes y /api, cabeceras de seguridad y caché. | 27/11/2026 |
 | FidiaCorp-FrontEnd | feature/tf1-jgs | e8fbd75 | feat(simulations): indicador de origen de las tasas de referencia (EN VIVO / RESPALDO SBS) | Incluye tests/bank-rates-status.test.js: estado EN VIVO, RESPALDO SBS (fallbackActive o FALLBACK\_CACHED), respuesta vacía o inválida y error de red silencioso. | 27/11/2026 |
 
-Resultado del Quality Gate 2 (25/11/2026, Figura 5.26): mvn clean verify aprobó los siete módulos con 298 pruebas, sin fallos ni errores; el frontend aprobó 56 pruebas unitarias y 15 recorridos Playwright en Chrome contra http://localhost:8080/api/v1. Tras los commits del 28/11/2026 la misma verificación suma 301 pruebas backend y 68 unitarias del frontend, con los 15 recorridos E2E aprobados.
+Resultado del Quality Gate 2 (25/11/2026, Figura 5.26): mvn clean verify aprobó los siete módulos con 298 pruebas, sin fallos ni errores; el frontend aprobó 56 pruebas unitarias y 15 recorridos Playwright en Chrome contra http://localhost:8080/api/v1. Tras los commits del 27/11/2026 la misma verificación suma 301 pruebas backend y 68 unitarias del frontend, con los 15 recorridos E2E aprobados.
 
 Nota: Las figuras 5.26, 5.29, 5.33, 5.34, 5.35, 5.36 y 5.39 presentan la salida textual exacta de los registros generados durante el Quality Gate 2 y de los experimentos de experiments/ en el repositorio del backend, formateada para facilitar su lectura en el informe.
 
@@ -4093,14 +4066,9 @@ docker compose up --build -d construyó las imágenes y levantó los diez conten
 
 #### 5.3.4.7. Team Collaboration Insights during Sprint
 
-Los commits del Sprint 4 figuran bajo el autor Git JGS. Esa autoría identifica el registro del repositorio y no acredita por sí sola quién diseñó, probó o revisó cada cambio; los informes de participación se describen en el Anexo C.
+La evidencia del Sprint 4 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-| **Frente** | **Hallazgo sustentado** | **Acción para la revisión del equipo** |
-| --- | --- | --- |
-| Arquitectura | La descomposición respetó los cinco bounded contexts del capítulo IV sin claves foráneas cruzadas. | Revisar los contratos internos antes de agregar nuevas dependencias entre servicios. |
-| Calidad | Los cuatro drivers se verificaron con experimentos reproducibles. | Repetir los experimentos tras cada cambio relevante de infraestructura. |
-| Operación | El stack local es reproducible con un comando; la nube está descrita como IaC. | Ejecutar el despliegue en Azure y registrar URLs y capturas. |
-| Colaboración | La mayor parte de los commits quedó bajo un mismo autor Git. | Registrar PRs individuales y revisiones cruzadas en el siguiente ciclo. |
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-4) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.4.8. Kanban Board
 
