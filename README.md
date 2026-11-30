@@ -3056,7 +3056,7 @@ La gestión de configuración de CrediCasa comprende tres repositorios independi
 
 Arranque local del stack: desde FidiaCorp-backend se ejecuta docker compose up --build -d y luego docker compose ps; el FrontEnd se construye dentro del mismo Compose. Para desarrollo de la SPA se usa pnpm dev con VITE_API_BASE_URL apuntando a http://localhost:8080/api/v1.
 
-Sitios oficiales de las herramientas: Java/OpenJDK (https://openjdk.org), Apache Maven (https://maven.apache.org), Spring Boot (https://spring.io/projects/spring-boot), Spring Cloud Gateway (https://spring.io/projects/spring-cloud-gateway), Resilience4j (https://resilience4j.readme.io), springdoc (https://springdoc.org), Node.js (https://nodejs.org), pnpm (https://pnpm.io), Vue (https://vuejs.org), Vite (https://vite.dev), Tailwind CSS (https://tailwindcss.com), PostgreSQL (https://www.postgresql.org), RabbitMQ (https://www.rabbitmq.com), WireMock (https://wiremock.org), Docker (https://www.docker.com), JUnit 5 (https://junit.org/junit5), ArchUnit (https://www.archunit.org), Cucumber (https://cucumber.io), JaCoCo (https://www.jacoco.org), Playwright (https://playwright.dev), k6 (https://k6.io), Newman (https://github.com/postmanlabs/newman), Trello (https://trello.com), GitHub (https://github.com), UXPressia (https://uxpressia.com), LucidChart (https://www.lucidchart.com), Miro (https://miro.com), Figma (https://www.figma.com), Swagger (https://swagger.io), Postman (https://www.postman.com) y Azure Bicep (https://learn.microsoft.com/azure/azure-resource-manager/bicep/).
+Sitios oficiales de las herramientas: Java/OpenJDK (https://openjdk.org), Apache Maven (https://maven.apache.org), Spring Boot (https://spring.io/projects/spring-boot), Spring Cloud Gateway (https://spring.io/projects/spring-cloud-gateway), Resilience4j (https://resilience4j.readme.io), springdoc (https://springdoc.org), Node.js (https://nodejs.org), pnpm (https://pnpm.io), Vue (https://vuejs.org), Vite (https://vite.dev), Tailwind CSS (https://tailwindcss.com), PostgreSQL (https://www.postgresql.org), RabbitMQ (https://www.rabbitmq.com), WireMock (https://wiremock.org), Docker (https://www.docker.com), JUnit 5 (https://docs.junit.org/5.10.3/user-guide/index.html), ArchUnit (https://www.archunit.org), Cucumber (https://cucumber.io), JaCoCo (https://www.jacoco.org), Playwright (https://playwright.dev), k6 (https://k6.io), Newman (https://github.com/postmanlabs/newman), Trello (https://trello.com), GitHub (https://github.com), UXPressia (https://uxpressia.com), LucidChart (https://www.lucidchart.com), Miro (https://miro.com), Figma (https://www.figma.com), Swagger (https://swagger.io), Postman (https://www.postman.com) y Azure Bicep (https://learn.microsoft.com/azure/azure-resource-manager/bicep/).
 
 ### 5.2.2. Source Code Management
 
@@ -5022,6 +5022,8 @@ Then the first client exports the conversation as text and JSON with 1 message
 
 # Links
 
+La [verificación de enlaces](Resources/revision-tf1/ENLACES.md) registra destinos comprobados, restricciones de acceso y URLs que no pudieron recuperarse. Los enlaces locales de ejecución no representan una publicación cloud.
+
 | **Descripción** | **Enlace** |
 | --- | --- |
 | Repositorio del Reporte | [https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report) |
@@ -5031,3 +5033,7 @@ Then the first client exports the conversation as text and JSON with 1 message
 | Prototipo móvil (Figma) | [https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1](https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1) |
 | Entrevista COM-01 (YouTube) | [https://youtu.be/dxpYHIc\_uVc](https://youtu.be/dxpYHIc_uVc) |
 | Entrevista INM-01 (YouTube) | [https://youtu.be/THMsHq\_-tks](https://youtu.be/THMsHq_-tks) |
+| Código TF1 del Backend | [Revisión 706fbff](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9) |
+| Código TF1 del Frontend | [Revisión e8fbd75](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/e8fbd7566711090ff63168c521125ed6baec68bf) |
+| Kanban versionado | [Tablero del cierre documental](Resources/revision-tf1/KANBAN.md) |
+| Trazabilidad por criterio | [Historias, escenarios y evidencias](Resources/revision-tf1/TRAZABILIDAD.md) |
