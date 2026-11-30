@@ -1,0 +1,58 @@
+# Kanban del cierre documental de CrediCasa
+
+Corte de revisión: 29 de noviembre de 2026. Este tablero registra el estado comprobable del producto y de la entrega. Las referencias técnicas corresponden al backend `706fbff` y al frontend `e8fbd75`. Los estados describen esta revisión; no reconstruyen movimientos ni reuniones anteriores.
+
+## Estados y criterio de cierre
+
+- **To-do:** actividad sin resultado acreditado en las fuentes de la entrega.
+- **In-Process:** actividad con ejecución en curso registrada. No se asigna este estado a tareas solo propuestas.
+- **To-Review:** capacidad con código o evidencia técnica que requiere completar criterios o registrar aceptación.
+- **Done:** entregable documental incorporado y comprobado, o actividad con criterio de cierre y aceptación acreditados.
+
+Una captura histórica con tarjetas en Done no prueba la aceptación de la historia completa. La atribución personal requiere un registro independiente del autor del commit.
+
+## Tablero actual
+
+| ID | Trabajo | Estado | Dependencia | Evidencia y condición de cierre |
+| --- | --- | --- | --- | --- |
+| DOC-BASE | Sincronización del Word a Markdown | Done | Ninguna | [Integración bacd2b8](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-report/commit/bacd2b8). |
+| DOC-01 | Tablero Markdown versionado | Done | DOC-BASE | Este archivo y enlaces desde los cuatro sprints. |
+| PROD-S2 | US01–US04, US07–US08, US10–US11, US13–US14 | To-Review | Registro de aceptación | [Sprint 2](../../README.md#532-sprint-2), código y escenarios de los microservicios. |
+| PROD-S3 | US05–US06, US09, US12, US15–US18 | To-Review | Registro de aceptación | [Sprint 3](../../README.md#533-sprint-3), pruebas Gherkin y recorridos web. |
+| PROD-S4 | US19, US21 y US22 | To-Review | Registro de aceptación por criterio | [Sprint 4](../../README.md#534-sprint-4). |
+| GAP-US20 | Escenario de indicador no calculable | To-do | Implementación y prueba específicas | El comparador normal está probado; no se identifica prueba del escenario 2 de US20. |
+| GAP-QA01 | Carga sostenida de 15 minutos en entorno de referencia | To-do | Entorno operativo y registro de recursos | El registro existente cubre 60 segundos. |
+| GAP-QA02 | Indisponibilidad sostenida de 10 minutos | To-do | Entorno controlado | El experimento existente cubre apertura, fallback y recuperación. |
+| GAP-QA03 | Auditoría comprobable por rechazo | To-do | Instrumentación y prueba del evento | Los 20 vectores no acreditan un evento de auditoría por cada rechazo. |
+| GAP-QA04 | Medición del cambio regulatorio | To-do | Cambio representativo y registro de esfuerzo | ArchUnit acredita restricciones de dependencias. |
+| EXT-CLOUD | Operación pública en Azure | To-do | Recursos, credenciales y despliegue | IaC disponible; cierre con URLs públicas, salud y versión operativa. |
+| EXT-INT | COM-02, COM-03, INM-02 e INM-03 | To-do | Participantes y grabaciones reales | [Registro de entrevistas](../../README.md#222-registro-de-entrevistas). |
+| EXT-UX | Artefactos y enlaces de herramientas de investigación | To-do | Acceso a UXPressia y herramientas utilizadas | Se conservan mapas locales; se requiere evidencia de la herramienta exigida. |
+| EXT-VIDEO | Sprint Reviews y About-the-Team | To-do | Grabación y publicación | No hay enlaces de video acreditados para esas revisiones. |
+| EXT-PERF | Performance Reports TB4 y TF1 | To-do | Evaluación y aprobación del equipo | [Anexo C](../../README.md#anexo-c--individual-member-performance-report). |
+| EXT-ACCEPT | Aceptación del incremento por el equipo | To-do | Revisión por criterio | Código y pruebas no sustituyen una decisión de aceptación registrada. |
+| EXT-BOARD | Tablero en la herramienta externa requerida | To-do | Acceso y publicación del tablero real | Este tablero Markdown es operativo en Git; no acredita uso de Trello, Jira o YouTrack. |
+
+No hay ejecución en curso acreditada para las actividades To-do de este corte.
+
+## Sprint 1
+
+Alcance original: US01, US05, US07, US13 y US16. El corte TP1 mostró componentes técnicos, sin aceptación completa registrada. US01, US07 y US13 tienen evidencia posterior en Sprint 2; US05 y US16, en Sprint 3. La captura histórica se conserva en [5.3.1.8](../../README.md#5318-kanban-board).
+
+## Sprint 2
+
+El incremento reúne las siete historias planificadas y las dependencias recuperadas del Sprint 1. Las evidencias técnicas se conservan en [5.3.2](../../README.md#532-sprint-2). La aceptación y el despliegue público se controlan como actividades independientes.
+
+## Sprint 3
+
+La evidencia cubre pagos sandbox, consulta registral simulada, exportación XLSX, asistencia determinista y mensajería. El Quality Gate 1 documentado no equivale a aceptación organizativa ni a publicación remota.
+
+## Sprint 4
+
+La implementación incorpora cinco microservicios, gateway, outbox/inbox y las capacidades financieras ampliadas. El cierre técnico se evalúa por criterio; US20 conserva la brecha específica identificada. Los experimentos de calidad y la operación cloud mantienen estados propios.
+
+## Fuentes
+
+- [Estructura Maven del backend](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9/pom.xml).
+- [Recorridos del Sprint 4](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/blob/e8fbd7566711090ff63168c521125ed6baec68bf/tests/e2e/sprint4-acceptance.spec.js).
+- [Instrumentos y registros de calidad](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9/experiments/README.md).
