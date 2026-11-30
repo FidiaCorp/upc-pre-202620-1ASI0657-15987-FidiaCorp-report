@@ -1126,6 +1126,8 @@ Objetivo: conservar las condiciones de una propuesta por versión y compartir do
 
 ## 3.4. Product Backlog
 
+La [matriz de trazabilidad por criterio](Resources/revision-tf1/TRAZABILIDAD.md) relaciona las 22 historias con los escenarios, las revisiones del código y las brechas específicas identificadas.
+
 **Estado:** el Product Backlog consolida las 22 historias del catálogo 3.2 (105 Story Points en total), ordenadas por valor de negocio. Las historias US19–US22 formalizan las cuatro capacidades financieras conductoras del capítulo IV, ejecutadas en el Sprint 4.
 
 **Priorización por valor de negocio:** primero se consideran la simulación del crédito y la comprensión del cronograma (US19 y US11, BG-01), seguidas por comparación de escenarios (US20, BG-02), cotizaciones versionadas y exportación (US21 y US22, BG-03), y descarga del cronograma (US12). Después se ubican catálogo, búsqueda, contacto y soporte comercial; las capacidades de suscripción, cuenta y asistencia complementan ese flujo. La autenticación y autorización son dependencias transversales obligatorias para las operaciones protegidas y no determinan el primer lugar del backlog.
