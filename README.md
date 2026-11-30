@@ -2688,6 +2688,8 @@ La construcción del sistema responde a los drivers del Capítulo IV (QA-01 a QA
 
 ## 5.1. Testing Suites & General Patterns
 
+El apartado conserva la evolución desde el núcleo monolítico del TP1 hasta los microservicios del TF1. Las menciones a nueve pruebas, ErrorResponse o ausencia de Flyway describen el corte inicial. Las suites y contratos posteriores se documentan en 5.3.2–5.3.4; el [contraste de calidad](Resources/revision-tf1/CALIDAD.md) delimita sus resultados.
+
 ### 5.1.1. Backend Application Core Testing Suite
 
 #### Enfoque de Pruebas: Estrategia de Pirámide de Testing
@@ -3097,6 +3099,8 @@ El backend utiliza principalmente indentación de cuatro espacios; el frontend t
 
 ### 5.2.4. Software Deployment Configuration
 
+**Alcance temporal:** la configuración del backend core que se conserva a continuación pertenece al TP1. El stack local TF1 se contrasta con el código versionado en 5.3.4.6 y la infraestructura cloud en 5.4. La falta de arranque acreditado en el corte inicial no invalida el registro local posterior; ninguno demuestra una publicación en Azure.
+
 **Configuración disponible.** El Dockerfile construye el JAR en una etapa Maven y lo copia a una imagen JRE 21. El proceso se ejecuta con un usuario sin privilegios de administrador. El servicio expone el puerto 8080 y define una comprobación sobre Swagger UI. La construcción del contenedor utiliza -DskipTests; por ello, la aprobación de pruebas debe verificarse por separado antes de publicar el artefacto.
 
 | **Parámetro** | **Uso en la configuración** |
@@ -3135,17 +3139,31 @@ El despliegue local reproducible se define en docker-compose.yml. Cada microserv
 
 ## 5.3. Microservices Implementation
 
+**Lectura de los cortes históricos.** Las secciones de Sprint 1 a Sprint 3 conservan lo que podía demostrarse en cada entrega. Sus carencias no se trasladan automáticamente al TF1. La tabla siguiente identifica dónde aparece la evidencia posterior; la aceptación sigue evaluándose por criterio.
+
+| Capacidad o carencia del corte previo | Corte donde se incorpora evidencia posterior | Referencia |
+| --- | --- | --- |
+| Usuarios en memoria y acceso web sin integrar | Sprint 2: cuentas persistentes y flujo web | [5.3.2](#532-sprint-2) |
+| Registro y búsqueda de inmuebles | Sprint 2: catálogo, validación, búsqueda y filtros | [5.3.2.4](#5324-execution-evidence-for-sprint-review) |
+| Pago y mensajería no implementados en TP1 | Sprint 3: pagos sandbox y conversaciones privadas | [5.3.3](#533-sprint-3) |
+| Solo nueve pruebas en el corte TP1 | Sprints 2–4: suites por capacidad y microservicio | [5.3.4.3](#5343-testing-suite-evidence-for-sprint-review) |
+| Backend único y frontend sin puesta en marcha acreditada | Sprint 4: stack local de cinco microservicios y frontend | [5.3.4.6](#5346-software-deployment-evidence-for-sprint-review) |
+| Docker sin evidencia de ejecución en cortes anteriores | Sprint 4: registro histórico de diez contenedores healthy | [5.3.4.6](#5346-software-deployment-evidence-for-sprint-review) |
+| URL pública y operación cloud | Sin evidencia de ejecución disponible | [5.4.2](#542-cloud-architecture-deployment) |
+
+Las versiones y fechas de pruebas deben leerse junto a sus registros: una captura del 25/11 no acredita automáticamente una ejecución posterior al último commit del código.
+
 **Estado final (TF1):** el backend se descompuso en cinco microservicios (5.3.4, ADR-004). Los apartados 5.3.1 a 5.3.3 conservan el registro histórico de cada corte; el párrafo siguiente describe el corte del TP1.
 
 El avance implementa un backend core ejecutable que reúne cálculo hipotecario, autenticación de demostración, consulta de ofertas simuladas y persistencia de cotizaciones. Aunque la arquitectura objetivo distribuye responsabilidades en varios servicios, el código examinado corresponde a una aplicación Spring Boot. No se contabilizan sus capas o adaptadores como microservicios independientes.
 
 ### 5.3.1. Sprint 1
 
-Para el TP1 se registra el alcance planificado de Sprint 1 y el avance técnico disponible. El objetivo propuesto es habilitar acceso a la plataforma, pago de suscripción, registro y búsqueda de inmuebles y comunicación entre participantes mediante US01, US05, US07, US13 y US16. El período 28/09/2026–08/10/2026, las estimaciones y las asignaciones propuestas requieren confirmación del equipo. La revisión de aceptación se controla por historia; la disponibilidad de componentes backend no basta para cerrar el sprint.
+Para el TP1 se registra el alcance planificado de Sprint 1 y el avance técnico disponible. El objetivo propuesto es habilitar acceso a la plataforma, pago de suscripción, registro y búsqueda de inmuebles y comunicación entre participantes mediante US01, US05, US07, US13 y US16. El período 28/09/2026–08/10/2026 y las estimaciones son una reconstrucción de planificación, sin registro suficiente para presentarlos como ejecución real. La revisión de aceptación se controla por historia; la disponibilidad de componentes backend no basta para cerrar el sprint.
 
 #### 5.3.1.1. Sprint Backlog 1
 
-Plan de revisión propuesto. Todas las fechas requieren confirmación; las actividades y la revisión de cierre no se registran como eventos ya realizados.
+Planificación histórica reconstruida: las fechas siguientes describen el alcance previsto y no se presentan como reuniones o revisiones efectivamente realizadas.
 
 | **Hito** | **Fecha de planificación** | **Objetivo** |
 | --- | --- | --- |
@@ -3641,7 +3659,7 @@ El tablero siguiente representa el estado documental del corte del 30 de octubre
 | Aceptación US02/03/04/08/10/11/14 | Revisión de los siete criterios y resultados vinculados. | Decisión registrada por el equipo. |
 | Publicación operativa | URL, salud y versión real; Compose/Nginx si se usan. | Recorrido comprobado en el entorno publicado. |
 | Tablero y colaboración | URL o exportación del tablero y responsables confirmados. | Tareas y evidencias relacionadas de forma trazable. |
-| Dependencias y alcance | US01/07/13 recuperadas; pagos y mensajería pendientes. | No contabilizar trabajo heredado como historia nueva ni cerrar historias incompletas. |
+| Dependencias y alcance | Corte Avance 3: US01/07/13 recuperadas; pagos y mensajería aún sin evidencia. Sprint 3 aporta evidencia posterior. | No contabilizar trabajo heredado como historia nueva ni cerrar historias incompletas. |
 
 ### 5.3.3. Sprint 3
 
