@@ -51,6 +51,7 @@
 | 2.3.0 | 28/11/2026 | Grupo FidiaCorp | Cierre documental del TF1 (versiones v4 y v5 del informe): Capítulo I reescrito con fuentes verificables (BID, BCRP, Agencia Andina, El Peruano y SBS) y cifras sin respaldo reformuladas como hipótesis; restauración de las 53 ecuaciones; corrección de las figuras 1b, 2c y 6b; retiro de la imagen ArchiMate, de las capturas de interfaz del Sprint 1 y de las capturas duplicadas 5.12 a 5.19; notas de reconciliación con el diseño v1.0 en 4.1.2, 4.1.7, 4.3.1.5, 4.3.2.5 y 4.3.3.5; mapa de vistas 4+1; veredictos de QA-01 a QA-04 acotados a lo medido; drivers del Capítulo V alineados con QA-01 a QA-04; ADR-002, ADR-003 y ADR-005 actualizados (solver, concurrencia e idempotencia, deuda de la IaC); análisis preliminar de entrevistas (n = 1 por segmento); matriz de sprint planificado y de cierre; citas APA en todos los capítulos y metadatos del documento. |
 | 2.3.1 | 29/11/2026 | Grupo FidiaCorp | Sincronización del reporte Markdown con TF_final_v6: incorporación del cierre técnico TF1, correcciones documentales, evidencias e imágenes; normalización de tablas, fórmulas e índice y retiro de instrucciones de edición. |
 | 2.4.0 | 29/11/2026 | Grupo FidiaCorp | Revisión documental TF1: Kanban versionado; trazabilidad por criterio; delimitación de aceptación y calidad; registros SCM y de colaboración; reconciliación histórica y arquitectónica; alcance de investigación; verificación de enlaces y revisión de conclusiones, roadmap, tablas e índice. |
+| 2.4.1 | 29/11/2026 | Grupo FidiaCorp | Identificación de Trello como tablero del sprint y ajuste de las referencias al registro documental. |
 
 # Contenido
 
@@ -3272,7 +3273,7 @@ Las horas estiman el trabajo restante, incluida la revisión de componentes exis
 
 **Registro de evidencias y control del tablero**
 
-El seguimiento versionado de esta revisión se encuentra en el Kanban Markdown. No se incorpora un archivo Excel de control del Sprint 1 ni se utiliza su mención en fuentes previas para acreditar tareas, responsables o movimientos históricos.
+El registro de seguimiento de esta revisión se conserva en Markdown. No se incorpora un archivo Excel de control del Sprint 1 ni se utiliza su mención en fuentes previas para acreditar tareas, responsables o movimientos históricos.
 
 | **Referencia** | **US** | **Evidencia requerida para aceptación** | **Enlace / estado** |
 | --- | --- | --- | --- |
@@ -3387,11 +3388,11 @@ En el corte del Sprint 1 no se registraron la salida de docker compose ps, el re
 
 La evidencia del Sprint 1 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-1) conserva por separado la aceptación y las actividades externas.
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-1) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.1.8. Kanban Board
 
-El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-1) relaciona este corte histórico con el estado actual y sus evidencias.
+El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-1) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
 
 Se conserva la captura aportada del tablero del Sprint 1 como registro de seguimiento. Sus estados visibles deben contrastarse con las tareas y evidencias de aceptación. El tablero del capítulo IV pertenece al diseño arquitectónico y no sustituye este seguimiento de implementación. La publicación del enlace operativo y la revisión de responsables siguen sujetas a confirmación del equipo.
 
@@ -3655,11 +3656,11 @@ Quedan por adjuntar la URL pública, la versión desplegada, la captura del prov
 
 La evidencia del Sprint 2 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-2) conserva por separado la aceptación y las actividades externas.
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-2) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.2.8. Kanban Board
 
-El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-2) relaciona este corte histórico con el estado actual y sus evidencias.
+El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-2) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
 
 El tablero siguiente representa el estado documental del corte del 30 de octubre. Su función es organizar la revisión del Avance 3 con base en código y verificaciones reproducidas; no se presenta como captura de un tablero externo ni como historial de movimientos durante el sprint.
 
@@ -3789,11 +3790,11 @@ El incremento agregó la imagen del frontend (Dockerfile multi-stage y deploy/ng
 
 La evidencia del Sprint 3 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-3) conserva por separado la aceptación y las actividades externas.
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-3) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.3.8. Kanban Board
 
-El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-3) relaciona este corte histórico con el estado actual y sus evidencias.
+El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-3) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
 
 El tablero siguiente representa el estado documental del corte del 24 de noviembre.
 
@@ -4099,13 +4100,13 @@ docker compose up --build -d construyó las imágenes y levantó los diez conten
 
 La evidencia del Sprint 4 se organiza en el [registro de colaboración e integración](Resources/revision-tf1/COLABORACION.md), con enlaces a commits y sus límites. Los cambios se presentan como resultados del equipo; el autor Git no determina la distribución de responsabilidades ni acredita revisión entre pares.
 
-Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [Kanban versionado](Resources/revision-tf1/KANBAN.md#sprint-4) conserva por separado la aceptación y las actividades externas.
+Los contratos, pruebas y correcciones descritos en este sprint permiten revisar el trabajo técnico. No se dispone de decisiones de aceptación por historia ni de registros suficientes para afirmar reuniones, horas efectivas o porcentajes individuales. El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-4) conserva por separado la aceptación y las actividades externas.
 
 #### 5.3.4.8. Kanban Board
 
-El [tablero versionado del cierre documental](Resources/revision-tf1/KANBAN.md#sprint-4) relaciona este corte histórico con el estado actual y sus evidencias.
+El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md#sprint-4) relaciona este corte histórico con las evidencias disponibles. El tablero de trabajo del equipo corresponde a Trello.
 
-Estado documental del corte del 25 de noviembre, reconciliado con la revisión del 29 de noviembre: hay evidencia técnica asociada a las 22 historias; el diagnóstico de US20 y la aceptación por historia permanecen abiertos en el tablero versionado.
+Estado documental del corte del 25 de noviembre, reconciliado con la revisión del 29 de noviembre: hay evidencia técnica asociada a las 22 historias; el diagnóstico de US20 y la aceptación por historia permanecen abiertos en el registro de seguimiento documental.
 
 | **To-do** | **In-Process** | **To-Review** | **Done técnico** |
 | --- | --- | --- | --- |
@@ -4191,9 +4192,9 @@ El cierre de la entrega y la evolución del producto tienen condiciones distinta
 | Investigación y artefactos | Cuatro sesiones restantes, fichas completas y evidencia de las herramientas requeridas. | EXT-INT y EXT-UX. |
 | Evidencias audiovisuales | Sprint Reviews y About-the-Team publicados con resumen y tiempos reales. | EXT-VIDEO. |
 | Participación y aceptación | Performance Reports respaldados y decisiones de aceptación por historia. | EXT-PERF y EXT-ACCEPT. |
-| Gestión externa y liberación | Tablero externo si lo exige la entrega; revisión e integración del código TF1 y release cuando corresponda. | EXT-BOARD y registro SCM. |
+| Gestión externa y liberación | Enlace y captura del tablero de Trello; revisión e integración del código TF1 y release cuando corresponda. | EXT-BOARD y registro SCM. |
 
-El [Kanban](Resources/revision-tf1/KANBAN.md) mantiene el estado de esas actividades. Los cambios documentales no ejecutan un despliegue, no sustituyen entrevistas y no crean decisiones humanas de aceptación.
+El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md) mantiene el estado de esas actividades. Los cambios documentales no ejecutan un despliegue, no sustituyen entrevistas y no crean decisiones humanas de aceptación.
 
 ## Roadmap del producto
 
@@ -5044,5 +5045,5 @@ La [verificación de enlaces](Resources/revision-tf1/ENLACES.md) registra destin
 | Entrevista INM-01 (YouTube) | [https://youtu.be/THMsHq\_-tks](https://youtu.be/THMsHq_-tks) |
 | Código TF1 del Backend | [Revisión 706fbff](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9) |
 | Código TF1 del Frontend | [Revisión e8fbd75](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/e8fbd7566711090ff63168c521125ed6baec68bf) |
-| Kanban versionado | [Tablero del cierre documental](Resources/revision-tf1/KANBAN.md) |
+| Seguimiento documental | [Registro de la revisión TF1](Resources/revision-tf1/KANBAN.md) |
 | Trazabilidad por criterio | [Historias, escenarios y evidencias](Resources/revision-tf1/TRAZABILIDAD.md) |
