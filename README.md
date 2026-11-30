@@ -50,8 +50,11 @@
 | 2.2.0 | 28/11/2026 | Grupo FidiaCorp | Revisión integral de formato y trazabilidad del TF1: completado del cuadro Student Outcome (ABET SO-7) con acciones individuales y conclusiones grupales independientes para TB2, TP1 y TB3 (nomenclatura TB1–TF1); formalización de perfiles del equipo (1.1.2); incorporación de pregunta guía, marketing/costos y matriz SWOT comparativa de los cuatro actores (2.1.1); migración de User Stories al formato de cinco columnas y actualización del estado del Product Backlog (3.2 y 3.4); adición de notas de alcance y trazabilidad verificada en el Capítulo IV (PA-04, AC-03, Repository Pattern e iteraciones ADD); actualización del Nivel 3, matriz de pruebas (18/18 aprobadas) y tabla de trazabilidad en 5.1; incorporación de herramientas SaaS (5.2.1), Semantic Versioning 2.0.0 (5.2.2), tabla de commits de pruebas del Sprint 1 (5.3.1.3) y actualización de la Tabla de Contenidos. |
 | 2.3.0 | 28/11/2026 | Grupo FidiaCorp | Cierre documental del TF1 (versiones v4 y v5 del informe): Capítulo I reescrito con fuentes verificables (BID, BCRP, Agencia Andina, El Peruano y SBS) y cifras sin respaldo reformuladas como hipótesis; restauración de las 53 ecuaciones; corrección de las figuras 1b, 2c y 6b; retiro de la imagen ArchiMate, de las capturas de interfaz del Sprint 1 y de las capturas duplicadas 5.12 a 5.19; notas de reconciliación con el diseño v1.0 en 4.1.2, 4.1.7, 4.3.1.5, 4.3.2.5 y 4.3.3.5; mapa de vistas 4+1; veredictos de QA-01 a QA-04 acotados a lo medido; drivers del Capítulo V alineados con QA-01 a QA-04; ADR-002, ADR-003 y ADR-005 actualizados (solver, concurrencia e idempotencia, deuda de la IaC); análisis preliminar de entrevistas (n = 1 por segmento); matriz de sprint planificado y de cierre; citas APA en todos los capítulos y metadatos del documento. |
 | 2.3.1 | 29/11/2026 | Grupo FidiaCorp | Sincronización del reporte Markdown con TF_final_v6: incorporación del cierre técnico TF1, correcciones documentales, evidencias e imágenes; normalización de tablas, fórmulas e índice y retiro de instrucciones de edición. |
+| 2.4.0 | 29/11/2026 | Grupo FidiaCorp | Revisión documental TF1: Kanban versionado; trazabilidad por criterio; delimitación de aceptación y calidad; registros SCM y de colaboración; reconciliación histórica y arquitectónica; alcance de investigación; verificación de enlaces y revisión de conclusiones, roadmap, tablas e índice. |
 
 # Contenido
+
+El [índice de la revisión documental TF1](Resources/revision-tf1/README.md) reúne el tablero y los registros de respaldo. Las actividades externas y las brechas técnicas conservan su estado real.
 
 - [Student Outcome](#student-outcome)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
@@ -89,7 +92,7 @@
   - [3.3. Impact Map](#33-impact-map)
   - [3.4. Product Backlog](#34-product-backlog)
 - [Capítulo IV: Product Architecture Design](#capítulo-iv-product-architecture-design)
-  - [4.1 Design Concepts, ViewPoints & ER Diagrams](#41-design-concepts-viewpoints--er-diagrams)
+  - [4.1. Design Concepts, ViewPoints & ER Diagrams](#41-design-concepts-viewpoints--er-diagrams)
     - [4.1.1. Principles Statements](#411-principles-statements)
     - [4.1.2. Approaches Statements Architectural Styles & Patterns](#412-approaches-statements-architectural-styles--patterns)
       - [Estilo arquitectónico de microservicios](#estilo-arquitectónico-de-microservicios)
@@ -778,7 +781,7 @@ Las fichas relacionan las necesidades candidatas HC-01 a HC-03 con el Comprador 
 
 **Persona 1: Lucía Torres — Comprador**
 
-![*Persona 2: Daniel Rojas — Inmobiliaria/Banca*](Resources/tf1/word-b790e9d375ab.png)
+![Persona 2: Daniel Rojas — Inmobiliaria/Banca](Resources/tf1/word-b790e9d375ab.png)
 
 **Persona 2: Daniel Rojas — Inmobiliaria/Banca**
 
@@ -835,7 +838,7 @@ Los recorridos describen la experiencia actual supuesta, previa a CrediCasa. Las
 
 **Mapa de empatía preliminar — Comprador**
 
-![*Mapa de empatía preliminar — Inmobiliaria/Banca*](Resources/tf1/word-eafb776d5e4b.png)
+![Mapa de empatía preliminar — Inmobiliaria/Banca](Resources/tf1/word-eafb776d5e4b.png)
 
 **Mapa de empatía preliminar — Inmobiliaria/Banca**
 
@@ -847,7 +850,7 @@ Los recorridos describen la experiencia actual supuesta, previa a CrediCasa. Las
 
 **Segmento 1 — Comprador**
 
-![*Segmento 2 — Inmobiliaria/Banca*](Resources/tf1/word-ac21a12a2c4b.png)
+![Segmento 2 — Inmobiliaria/Banca](Resources/tf1/word-ac21a12a2c4b.png)
 
 **Segmento 2 — Inmobiliaria/Banca**
 
@@ -964,7 +967,7 @@ Los escenarios proponen cómo Lucía y Daniel realizarían sus tareas con CrediC
 | Thinking | ¿Tengo los datos suficientes para una propuesta referencial? | ¿Puedo explicar de dónde salen estas condiciones y reconstruir el cálculo? | ¿El comprador comprende los pagos y el carácter referencial de la propuesta? | ¿Qué envié, a quién y qué falta para que la entidad lo evalúe? |
 | Feeling | Mayor orden al iniciar la atención. | Confianza condicionada a parámetros verificables. | Claridad para explicar y responder preguntas. | Mayor control del seguimiento, sin anticipar la decisión bancaria. |
 
-![*Cambios propuestos frente al As-Is*](Resources/tf1/word-5e3383d6748f.png)
+![Cambios propuestos frente al As-Is](Resources/tf1/word-5e3383d6748f.png)
 
 **Cambios propuestos frente al As-Is**
 
@@ -976,7 +979,7 @@ Los escenarios proponen cómo Lucía y Daniel realizarían sus tareas con CrediC
 | Daniel: atender y preparar | Reingresa información y pierde referencia de parámetros. | Reutiliza datos y conserva fuente, fecha y versión. | Medir preparación y comprobar si recupera el contexto de la cotización. |
 | Daniel: explicar y derivar | Comunica un resultado aislado y comparte documentos dispersos. | Explica el detalle y comparte una versión identificada con autorización. | Revisar comprensión del comprador e integridad de la información compartida. |
 
-![*Excepciones que deben contemplarse:*](Resources/tf1/word-d76cba7a1a27.png)
+![Excepciones que deben contemplarse:](Resources/tf1/word-d76cba7a1a27.png)
 
 **Excepciones que deben contemplarse:** datos incompletos o incompatibles requieren corrección antes del cálculo; condiciones sin fecha o fuente se señalan como pendientes de confirmación; modificar un escenario guardado genera una nueva versión; un envío sin acuse no se presenta como recibido; ninguna simulación representa una aprobación bancaria. El canal de derivación y los parámetros financieros concretos requieren definición posterior con los responsables correspondientes.
 
@@ -1124,7 +1127,7 @@ Objetivo: conservar las condiciones de una propuesta por versión y compartir do
 | **BG-03** | **Daniel — Asesor inmobiliario** | **Reutiliza información y revisa parámetros antes de emitir la cotización.** | **D-05: preparación de cotizaciones con reutilización de datos y procedencia de parámetros.** | **US07: registro de propiedades; US19: cálculo de escenarios; US21: emisión y conservación de cotizaciones.** |
 | **BG-03** | **Daniel — Asesor inmobiliario** | **Explica y comparte una versión reconocible para evitar reconstruir la propuesta.** | **D-06: cotización exportable con versión, autor, fecha y condiciones.** | **US21: versiones de cotización; US22: exportación y envío PDF/XLSX; US12: descarga de cronograma; US18: respaldo de conversaciones.** |
 
-![*Estado del entregable:*](Resources/tf1/word-0bc60e9ee4aa.png)
+![Impact Map de CrediCasa](Resources/tf1/word-0bc60e9ee4aa.png)
 
 **Estado del entregable:** el mapa dispone de relaciones con las historias del catálogo 3.2, incluidas las cuatro capacidades financieras incorporadas como propuesta. Falta trasladarlo a UXPressia, incorporar la captura y validar las relaciones con el equipo. D-01 a D-06 identifican entregables del mapa y no sustituyen IDs de historias.
 
@@ -1202,7 +1205,7 @@ Estado técnico del TF1: existen implementaciones y escenarios asociados a US01�
 
 La [matriz de reconciliación arquitectónica](Resources/revision-tf1/ARQUITECTURA.md) contrasta las figuras y ADR con las revisiones TF1 del código. Distingue diseño objetivo, implementación local e infraestructura cloud definida como código.
 
-## 4.1 Design Concepts, ViewPoints & ER Diagrams
+## 4.1. Design Concepts, ViewPoints & ER Diagrams
 
 La arquitectura propuesta utiliza microservicios delimitados mediante Domain-Driven Design (Newman, 2021; Richardson, 2018). Cada servicio posee sus reglas de negocio, contratos de integración y almacenamiento. Dentro de los servicios se aplica Clean Architecture para separar el dominio de los mecanismos de comunicación, persistencia y despliegue.
 
@@ -1601,17 +1604,17 @@ El propósito del diseño es establecer una arquitectura implementable que permi
 
 El diseño debe proporcionar:
 
-1\. Un núcleo financiero independiente de presentación y persistencia.
+1. Un núcleo financiero independiente de presentación y persistencia.
 
-2\. Contratos explícitos entre capacidades de negocio.
+2. Contratos explícitos entre capacidades de negocio.
 
-3\. Protección de información personal y comercial.
+3. Protección de información personal y comercial.
 
-4\. Conservación de la evidencia utilizada en cada propuesta.
+4. Conservación de la evidencia utilizada en cada propuesta.
 
-5\. Adaptación controlada a cambios de reglas y condiciones.
+5. Adaptación controlada a cambios de reglas y condiciones.
 
-6\. Criterios medibles para evaluar rendimiento, seguridad y recuperación.
+6. Criterios medibles para evaluar rendimiento, seguridad y recuperación.
 
 Para TB2, el resultado arquitectónico comprende límites de servicios, modelos de datos, interfaces, decisiones ADR y criterios de validación. La arquitectura no demuestra por sí misma que las métricas se hayan alcanzado; estas se comprueban con la implementación.
 
@@ -1619,17 +1622,21 @@ Para TB2, el resultado arquitectónico comprende límites de servicios, modelos 
 
 Las cuatro historias conductoras corresponden a US19–US22 del catálogo 3.2 y del Product Backlog 3.4. Estas capacidades financieras guiaron las tres iteraciones de ADD y se desarrollaron en el Sprint 4; su evidencia y límites se revisan por criterio en la matriz de trazabilidad. La tabla de equivalencias conserva los antiguos alias (HU-ARQ-01 a HU-ARQ-04) para trazabilidad con entregas previas.
 
-| **ID** | **Historia conductora** | **Criterios de aceptación esenciales** | **Relación con el catálogo 3.2** |
+| ID | Historia conductora | Criterios esenciales de diseño | Relación con el catálogo 3.2 |
 | --- | --- | --- | --- |
-| **Alias anterior** | **ID del catálogo** | **Capacidad financiera propuesta** |  |
 | US19 | Como comprador, deseo simular un crédito en PEN o USD con tasa nominal o efectiva, para conocer su cronograma y pago total. | Conversión de tasas explícita; método francés; desglose de seguros; rechazo de entradas incompatibles; saldo final conciliado. | E07 / US19: cálculo financiero; US11 mantiene la visualización del crédito ofrecido. |
 | US20 | Como comprador, deseo comparar escenarios con gracia y pagos extraordinarios utilizando TCEA, VAN y TIR, para evaluar su costo desde mi perspectiva. | Mismas bases temporales; moneda identificada; flujos completos; diagnóstico de indicadores no calculables; reglas visibles. | E07 / US20: comparación financiera; US13 y US14 mantienen búsqueda y filtros de inmuebles. |
 | US21 | Como asesor inmobiliario, deseo emitir y versionar una cotización vinculada a una propiedad, para conservar las condiciones propuestas a cada cliente. | Snapshot inmutable; autor y fecha; vigencia; cambio mediante nueva versión; aislamiento de tenant. | E08 / US21: propuesta versionada; US07 mantiene el registro del inmueble. |
 | US22 | Como asesor inmobiliario, deseo exportar y compartir una versión de cotización en PDF y XLSX, para explicar la propuesta y dar seguimiento a su entrega. | Ambos formatos usan el mismo snapshot; estados de exportación y envío; reintentos sin duplicar versiones; acceso autorizado. | E08 / US22: cotización en PDF y XLSX y seguimiento; US12 mantiene descarga del cronograma XLSX. |
-| HU-ARQ-01 | US19 | Simular crédito |  |
-| HU-ARQ-02 | US20 | Comparar escenarios |  |
-| HU-ARQ-03 | US21 | Versionar cotización |  |
-| HU-ARQ-04 | US22 | Exportar y compartir cotización |  |
+
+**Equivalencias históricas**
+
+| Alias anterior | ID del catálogo | Capacidad |
+| --- | --- | --- |
+| HU-ARQ-01 | US19 | Simular crédito |
+| HU-ARQ-02 | US20 | Comparar escenarios |
+| HU-ARQ-03 | US21 | Versionar cotización |
+| HU-ARQ-04 | US22 | Exportar y compartir cotización |
 
 La identidad y la autorización son dependencias transversales de estas historias. Otras capacidades del TB1 pueden conservarse en el product backlog sin convertirse en drivers de las tres iteraciones desarrolladas.
 
@@ -2225,17 +2232,17 @@ r_{q + 1} = r_{q} - \frac{f(r_{q})}{f'(r_{q})}
 
 El solver:
 
-1\. Verifica flujos y cambios de signo.
+1. Verifica flujos y cambios de signo.
 
-2\. Busca un intervalo permitido con cambio de signo.
+2. Busca un intervalo permitido con cambio de signo.
 
-3\. Ejecuta Newton-Raphson dentro de límites válidos.
+3. Ejecuta Newton-Raphson dentro de límites válidos.
 
-4\. Sustituye pasos inseguros por bisección.
+4. Sustituye pasos inseguros por bisección.
 
-5\. Evalúa convergencia y residual.
+5. Evalúa convergencia y residual.
 
-6\. Devuelve un estado explícito si no encuentra una solución admisible.
+6. Devuelve un estado explícito si no encuentra una solución admisible.
 
 Se propone una tolerancia de tasa de $`10^{- 12}`$, residual monetario máximo de 0.01 y límite de 100 iteraciones, sujetos a verificación con casos de referencia.
 
@@ -2656,13 +2663,13 @@ Las decisiones siguientes se tomaron al implementar el diseño de las tres itera
 
 ### 4.4.1. Prototipo de aplicación web
 
-![*(<u>https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1</u>)(https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1)*](Resources/tf1/word-e68156f9f462.png)
+![(<u>https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1</u>)(https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1)](Resources/tf1/word-e68156f9f462.png)
 
 **[<u>https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1</u>](https://www.figma.com/design/hCSWmAPqCy2fG0OpIAcXba/2?node-id=0-1&t=8kfWC15PKdmgYLVR-1)**
 
 ### 4.4.2. Prototipo de aplicación móvil
 
-![*(<u>https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1</u>)(https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1)*](Resources/tf1/word-25036e34f682.png)
+![(<u>https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1</u>)(https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1)](Resources/tf1/word-25036e34f682.png)
 
 **[<u>https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1</u>](https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1)**
 
@@ -2684,13 +2691,13 @@ Este capítulo presenta la implementación disponible del backend de CrediCasa y
 
 La construcción del sistema responde a los drivers del Capítulo IV (QA-01 a QA-04, CON-01 a CON-06 y AC-01 a AC-05). En este capítulo se usan las equivalencias ASR-PERF = QA-01, ASR-AVL = QA-02, ASR-SEC = QA-03 y ASR-MOD = QA-04/CON-06:
 
-1\. Seguridad (ASR-SEC / QA-03): Se implementan autenticación sin estado con JWT y restricciones de acceso por roles CLIENT y REALTOR en Spring Security. JwtTokenProviderTest (TC-SEC-01 a TC-SEC-04), JwtAuthenticationFilterTest y las suites \*AdversarialIT de cada servicio verifican tokens, permisos y acceso a recursos de otros usuarios; el experimento QA-03 lo contrasta con 20 vectores (5.3.4.4).
+1. Seguridad (ASR-SEC / QA-03): Se implementan autenticación sin estado con JWT y restricciones de acceso por roles CLIENT y REALTOR en Spring Security. JwtTokenProviderTest (TC-SEC-01 a TC-SEC-04), JwtAuthenticationFilterTest y las suites \*AdversarialIT de cada servicio verifican tokens, permisos y acceso a recursos de otros usuarios; el experimento QA-03 lo contrasta con 20 vectores (5.3.4.4).
 
-2\. Rendimiento y exactitud numérica (ASR-PERF / QA-01; AC-01, AC-02 y CON-04): El motor francés calcula solo con BigDecimal en MathContext.DECIMAL128 y redondea los importes con HALF_EVEN a dos decimales. La TEM se obtiene por iteración de Newton sobre la raíz duodécima (tolerancia 10⁻³², hasta 100 iteraciones) y la TIR por bisección acotada (tolerancia 10⁻²⁸). FinanceReferenceTest contrasta cronogramas y métricas con nueve casos de referencia independientes. QA-01 midió un P95 de 155.88 ms bajo carga sostenida (5.3.4.4).
+2. Rendimiento y exactitud numérica (ASR-PERF / QA-01; AC-01, AC-02 y CON-04): El motor francés calcula solo con BigDecimal en MathContext.DECIMAL128 y redondea los importes con HALF_EVEN a dos decimales. La TEM se obtiene por iteración de Newton sobre la raíz duodécima (tolerancia 10⁻³², hasta 100 iteraciones) y la TIR por bisección acotada (tolerancia 10⁻²⁸). FinanceReferenceTest contrasta cronogramas y métricas con nueve casos de referencia independientes. QA-01 midió un P95 de 155.88 ms bajo carga sostenida (5.3.4.4).
 
-3\. Disponibilidad y resiliencia (ASR-AVL / QA-02): Los adaptadores bancarios se protegen con circuit breaker y TimeLimiter de Resilience4j y responden con la referencia SBS en caché cuando el proveedor falla; la emisión de ofertas publica sus eventos mediante Transactional Outbox y communication-notification-service los consume con Idempotent Inbox y DLQ. El experimento QA-02 verificó la apertura y recuperación del circuito y la entrega diferida de exactamente una notificación (5.3.4.4).
+3. Disponibilidad y resiliencia (ASR-AVL / QA-02): Los adaptadores bancarios se protegen con circuit breaker y TimeLimiter de Resilience4j y responden con la referencia SBS en caché cuando el proveedor falla; la emisión de ofertas publica sus eventos mediante Transactional Outbox y communication-notification-service los consume con Idempotent Inbox y DLQ. El experimento QA-02 verificó la apertura y recuperación del circuito y la entrega diferida de exactamente una notificación (5.3.4.4).
 
-4\. Modificabilidad e interoperabilidad (ASR-MOD / QA-04, CON-06): Los puertos aíslan el dominio de los adaptadores BCP, Interbank y SBS. Estos adaptadores trabajan con datos de demostración construidos en el código; no se acredita consumo de APIs bancarias reales ni tasas comerciales vigentes. Las reglas ArchUnit (cinco en el TP1, ampliadas a siete por microservicio en el TF1, 35/35) verifican dependencias concretas entre paquetes.
+4. Modificabilidad e interoperabilidad (ASR-MOD / QA-04, CON-06): Los puertos aíslan el dominio de los adaptadores BCP, Interbank y SBS. Estos adaptadores trabajan con datos de demostración construidos en el código; no se acredita consumo de APIs bancarias reales ni tasas comerciales vigentes. Las reglas ArchUnit (cinco en el TP1, ampliadas a siete por microservicio en el TF1, 35/35) verifican dependencias concretas entre paquetes.
 
 ## 5.1. Testing Suites & General Patterns
 
@@ -2714,7 +2721,7 @@ La pirámide de pruebas organiza la cobertura del backend. En el corte del TP1 e
 /-----------------------\\\
 JWT: JwtTokenProviderTest (TF1)
 
-1\. Nivel 1 — Pruebas Unitarias de Dominio y Cobertura de Seguridad Propuesta:
+1. Nivel 1 — Pruebas Unitarias de Dominio y Cobertura de Seguridad Propuesta:
 
 Las cuatro pruebas existentes de FrenchAmortizationEngineTest ejercitan el motor y sus métricas en memoria, sin iniciar el contexto de Spring ni una base de datos. Las pruebas del proveedor JWT se añadieron en el TF1 (JwtTokenProviderTest).
 
@@ -2728,7 +2735,7 @@ Las cuatro pruebas existentes de FrenchAmortizationEngineTest ejercitan el motor
 
 Figura 5.1. Aprobación de casos de prueba del motor financiero francés determinista en JUnit 5.
 
-2\. **Nivel 2 — Pruebas de Arquitectura como Código (ArchUnit Automated Governance):**
+2. **Nivel 2 — Pruebas de Arquitectura como Código (ArchUnit Automated Governance):**
 
 HexagonalArchitectureTest contiene cinco reglas ArchUnit 1.3.0 que analizan el bytecode compilado. La evidencia aportada muestra su aprobación en el corte documentado. Las reglas comprueban las siguientes restricciones; su alcance no equivale a verificar todas las propiedades de Clean Architecture ni todos los frameworks posibles:
 
@@ -2744,7 +2751,7 @@ HexagonalArchitectureTest contiene cinco reglas ArchUnit 1.3.0 que analizan el b
 
 Figura 5.2. Evidencia aportada de las cinco reglas de arquitectura hexagonal con ArchUnit.
 
-3\. Nivel 3 — Pruebas de Integración y Contrato de API:
+3. Nivel 3 — Pruebas de Integración y Contrato de API:
 
 En el corte histórico del TP1 no existían suites @SpringBootTest ni MockMvc. Para el cierre del TF1, este nivel fue implementado en los cinco microservicios y en api-gateway mediante MockMvc, WebTestClient, WireMock 3.9.1, OpenApiContractTest y pruebas de migración con PostgreSQL 16 (PostgresMigrationIT).
 
@@ -2853,7 +2860,7 @@ AuthController, OpenApiConfig)
 
 Figura 5.6. Estructura de paquetes bajo Arquitectura Hexagonal en Spring Boot.
 
-1\. **Patrón Ports & Adapters (Arquitectura Hexagonal):**
+1. **Patrón Ports & Adapters (Arquitectura Hexagonal):**
 
 > - **Puertos de Entrada (domain.ports.in):** Definen las capacidades que ofrece el núcleo de negocio al mundo exterior. Por ejemplo, CalculateScheduleUseCase declara el método Quotation calculateAndIssue(CalculateScheduleCommand command). La capa de aplicación (CalculateCreditSimulationService) implementa este puerto y orquesta la ejecución sin acoplarse a protocolos de transporte como HTTP o gRPC.
 >
@@ -2865,19 +2872,19 @@ Figura 5.6. Estructura de paquetes bajo Arquitectura Hexagonal en Spring Boot.
 
 Figura 5.7. Traducción de una respuesta bancaria simulada al modelo canónico (BcpBankingAdapter.java).
 
-2\. **Patrón Repository:**
+2. **Patrón Repository:**
 
 > - QuotationRepositoryPort separa el dominio de la persistencia. PostgreSQL está configurado para la ejecución del backend; H2 figura como dependencia, sin evidencia de un perfil de pruebas activo. El puerto declara save(Quotation) y findById(UUID) con tipos de dominio.
 >
 > - La clase QuotationRepositoryAdapter implementa dicho puerto en la capa de infraestructura, inyectando QuotationJpaRepository (Spring Data JPA). Este adaptador asume la responsabilidad de traducir entre los agregados de dominio inmutables y las entidades mutables de persistencia relacional (QuotationJpaEntity y sus hijas InstallmentJpaEntity), gestionando transacciones atómicas mediante @Transactional y aislando el dominio de anotaciones de base de datos como @Entity, @Table o @Column.
 
-3\. **Patrón Factory / Builder / Command Object:**
+3. **Patrón Factory / Builder / Command Object:**
 
 > - **Command Object (CalculateScheduleCommand):** Encapsula todos los parámetros requeridos para el cómputo de la simulación crediticia de forma inmutable y validada, agrupando el monto del préstamo, plazo, tasa de interés, período de gracia, cuota balón, primas de seguros y datos del prestatario en un solo objeto cohesivo.
 >
 > - Domain Factory (FrenchAmortizationEngine.generateQuotation): Valida entradas, genera cuotas y métricas e instancia Quotation. Las pruebas disponibles verifican cuatro escenarios financieros; no permiten afirmar que toda combinación de parámetros haya sido validada.
 
-4\. **Patrón Strategy y Motor Computacional Determinista:**
+4. **Patrón Strategy y Motor Computacional Determinista:**
 
 > - Separación de responsabilidades de cálculo: FrenchAmortizationEngine genera el cronograma y FinancialMetricsCalculator calcula TEM, TIR, TCEA y VAN. Ambos operan solo con BigDecimal (MathContext.DECIMAL128). La TEM se obtiene por iteración de Newton y la TIR por bisección acotada; FinanceReferenceTest contrasta las métricas con referencias independientes.
 >
@@ -2887,11 +2894,11 @@ Figura 5.7. Traducción de una respuesta bancaria simulada al modelo canónico (
 
 Figura 5.8. Implementación en código Java del ajuste determinista de balance a cero (criterio AC-02 en FrenchAmortizationEngine.java).
 
-5\. **Patrón Cache-Aside:**
+5. **Patrón Cache-Aside:**
 
 > - SbsAdapter.fetchOfficialBenchmarks utiliza @Cacheable(value = "sbsRates", key = "#currency"), con caché habilitada en la aplicación. GetBankRatesService delega la consulta; no contiene esa anotación. Se almacenan referencias simuladas por moneda. En el TF1 (sección 5.3.4.4, experimento QA-02), el fallback sobre la caché SBS registró un P95 de 5.3 ms (\< 100 ms).
 
-6\. **Patrón Interceptor / Filter (Spring Security 6):**
+6. **Patrón Interceptor / Filter (Spring Security 6):**
 
 > - JwtAuthFilter extiende OncePerRequestFilter y procesa el Bearer Token mediante JwtTokenProvider, estableciendo la autenticación en SecurityContextHolder. SecurityConfig declara sesiones STATELESS y restricciones por roles CLIENT/REALTOR. Se documenta la implementación; en el TF1, JwtAuthenticationFilterTest, JwtTokenProviderTest y las suites \*AdversarialIT verifican el rechazo de tokens inválidos y la autorización por recurso.
 
@@ -2939,7 +2946,7 @@ Los patrones del TP1 se mantienen dentro de cada microservicio. La descomposici�
 
 Con la finalidad de promover la reutilización de código, evitar redundancias y unificar las respuestas a través de los diferentes componentes de la plataforma CrediCasa, el backend implementa componentes transversales estandarizados:
 
-1\. Gestor de errores HTTP con contrato ErrorResponse:
+1. Gestor de errores HTTP con contrato ErrorResponse:
 
 RestExceptionHandler utiliza @RestControllerAdvice y un ErrorResponse propio, definido como record con los campos status, error, message, timestamp y validationErrors. No utiliza ProblemDetail ni implementa el formato RFC 7807 como contrato de respuesta. El manejador convierte IllegalArgumentException en HTTP 400 y trata errores de validación; la consistencia de los errores y los fallos de seguridad requiere las pruebas de API propuestas.
 
@@ -2947,11 +2954,11 @@ Consulta por ID: GET /api/v1/simulations/{id} devuelve 200 cuando la cotización
 
 **Nota:** esta incidencia del corte TP1 fue resuelta en los Sprints 2 y 3 al adoptar excepciones específicas 404 y respuestas RFC 7807 centralizadas en credicasa-shared-kernel, como se detalla en la actualización inferior.
 
-2\. **Configuración Global Reutilizable de OpenAPI 3.0 (OpenApiConfig):**
+2. **Configuración Global Reutilizable de OpenAPI 3.0 (OpenApiConfig):**
 
 OpenApiConfig define la información del backend core y el esquema HTTP Bearer. Springdoc genera la documentación de los controladores y Swagger UI permite enviar tokens de autenticación. Esto documenta los contratos disponibles; no acredita una separación operativa en varios microservicios.
 
-3\. **Value Objects Financieros Inmutables:**
+3. **Value Objects Financieros Inmutables:**
 
 Las clases BalloonPayment, GracePeriod, Installment y FinancialMetrics han sido diseñadas bajo el principio de inmutabilidad (Effective Java Item 17). Los métodos factoría estáticos (como GracePeriod.none(), GracePeriod.of(type, months), BalloonPayment.none()) centralizan la lógica de creación y garantizan la validez del estado interno antes de ser manipulados por el motor de cálculo.
 
@@ -3178,7 +3185,7 @@ Planificación histórica reconstruida: las fechas siguientes describen el alcan
 | Verificación y consolidación | 07/10/2026 | Revisar contratos, pruebas y trazabilidad documental. |
 | Sprint Review y revisión de cierre propuestas | 08/10/2026 | Revisar el incremento y registrar aceptación o pendientes; el cierre no está acreditado. |
 
-El trabajo observado se concentra en el backend financiero y sus límites arquitectónicos. La tabla siguiente conserva los 21 Story Points propuestos para las cinco historias originalmente asignadas a Sprint 1. Su prioridad de producto se consulta en 3.4 y no se deduce de esta lista de sprint. La planificación histórica requiere validación y las estimaciones no representan capacidad ni velocidad medida:
+El trabajo observado se concentra en el backend financiero y sus límites arquitectónicos. La tabla siguiente conserva los 21 Story Points propuestos para las cinco historias originalmente asignadas a Sprint 1. Su prioridad de producto se consulta en 3.4 y no se deduce de esta lista de sprint. Las estimaciones históricas no representan capacidad ni velocidad medida:
 
 | **Historia** | **Story Points propuestos** | **Consideración para el acuerdo del equipo** |
 | --- | --- | --- |
@@ -3187,7 +3194,7 @@ El trabajo observado se concentra en el backend financiero y sus límites arquit
 | US07 | 5 | Registro y validación de información de inmuebles. |
 | US13 | 3 | Búsqueda y conexión con el catálogo. |
 | US16 | 5 | Mensajería, permisos y almacenamiento de conversaciones. |
-| **Total de alcance propuesto** | **21** | **Debe reestimarse y ajustarse antes de adoptarlo como compromiso.** |
+| **Total de alcance propuesto** | **21** | **Estimación inicial; no acredita compromiso ni aceptación del sprint.** |
 
 | **User Story ID** | **Alcance asignado a Sprint 1 en 3.4** | **Evidencia disponible** | **Estado en el corte TP1** |
 | --- | --- | --- | --- |
@@ -3209,7 +3216,7 @@ El trabajo observado se concentra en el backend financiero y sus límites arquit
 
 **Descomposición técnica y horas propuestas**
 
-Las horas estiman el trabajo restante, incluida la revisión de componentes existentes. Se conservan 104 h para historias y 6 h transversales (110 h propuestas), sin convertir Story Points en horas ni atribuir ejecución a las fechas del sprint. La capacidad del equipo debe revisarse antes de comprometer el alcance. Las estimaciones no acreditan horas efectivas ni aceptación de las tareas.
+Las horas estiman el trabajo restante, incluida la revisión de componentes existentes. Se conservan 104 h para historias y 6 h transversales (110 h propuestas), sin convertir Story Points en horas ni atribuir ejecución a las fechas del sprint. No hay una medición de capacidad que convierta esta estimación en compromiso de ejecución. Las estimaciones no acreditan horas efectivas ni aceptación de las tareas.
 
 **US01 — Inicio de sesión (15 h propuestas)**
 
@@ -3265,7 +3272,7 @@ Las horas estiman el trabajo restante, incluida la revisión de componentes exis
 
 **Registro de evidencias y control del tablero**
 
-Tablero local de control: Tablero_CrediCasa_Sprint1.xlsx, creado para registrar tareas y criterios de aceptación. Contiene 22 tareas, diez casos CA, responsables propuestos y campos editables para responsable confirmado, estado real, resultado, evidencia, versión y revisión. El enlace público y la captura en Trello, Jira o YouTrack quedan pendientes de publicación. El tablero local documenta la preparación del control y no reconstruye estados históricos ni reuniones del período propuesto.
+El seguimiento versionado de esta revisión se encuentra en el Kanban Markdown. No se incorpora un archivo Excel de control del Sprint 1 ni se utiliza su mención en fuentes previas para acreditar tareas, responsables o movimientos históricos.
 
 | **Referencia** | **US** | **Evidencia requerida para aceptación** | **Enlace / estado** |
 | --- | --- | --- | --- |
