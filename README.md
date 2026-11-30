@@ -552,6 +552,8 @@ El énfasis en explicar el costo se sustenta en la orientación de la SBS: la TC
 
 ## 2.2. Entrevistas
 
+El [registro consolidado de investigación](Resources/revision-tf1/INVESTIGACION.md) diferencia las dos fichas disponibles, las cuatro sesiones no incorporadas y los supuestos de diseño. Las paráfrasis de las fichas no se presentan como transcripciones ni como resultados de mercado.
+
 ### 2.2.1. Diseño de entrevistas
 
 **Objetivo general:** comprender cómo ambos segmentos buscan, elaboran, comparan y explican propuestas hipotecarias, identificando obstáculos y criterios de decisión antes de validar CrediCasa.
@@ -678,7 +680,7 @@ El registro reúne las fichas de Carlos y Wen con enlaces de video. Su incorpora
 | INM-02 | Inmobiliaria/Banca | 1 prevista | Pendiente de ejecución | Sin ficha desarrollada en este corte. |
 | INM-03 | Inmobiliaria/Banca — ejecutivo hipotecario | 1 prevista | Pendiente | Sin ficha desarrollada en este corte. |
 
-Por sesión se registrarán código, nombres y apellidos autorizados, edad, distrito, fecha, entrevistador, duración, rol, consentimiento, captura de un cuadro del video, URL de YouTube y tiempo de inicio de la entrevista. También se redactará un resumen descriptivo de las principales respuestas y se conservarán marcas de tiempo para cada hallazgo. Los datos de contacto se mantendrán separados del informe público.
+El protocolo de registro contempla código, nombres autorizados, edad, distrito, fecha, entrevistador, duración, rol, consentimiento, captura del video, URL y tiempo de inicio. Las fichas disponibles no completan todos esos campos. También se redactará un resumen descriptivo de las principales respuestas y se conservarán marcas de tiempo para cada hallazgo. Los datos de contacto se mantendrán separados del informe público.
 
 **Entrevistado \#1 – segmento 1**
 
@@ -716,7 +718,7 @@ El registro disponible comprende dos entrevistas con enlaces de video. Las sesio
 
 ### 2.2.3. Análisis de entrevistas
 
-Se aplicará codificación temática y agrupación por afinidad sobre notas y transcripciones. Cada hallazgo tendrá evidencia identificable, distinguirá declaraciones de conductas observadas e incluirá casos contradictorios. La recurrencia se expresará como número de participantes y porcentaje sobre el total de respuestas válidas del segmento para esa pregunta: porcentaje = participantes con la característica / participantes con respuesta válida × 100. Se indicarán las no respuestas y, dentro de Inmobiliaria/Banca, los resultados por rol. Los porcentajes describirán únicamente la muestra entrevistada, sin extrapolar al mercado.
+El protocolo de análisis contempla codificación temática y agrupación por afinidad sobre notas y transcripciones; la evidencia incorporada se limita a los resúmenes de las dos fichas disponibles. Cada hallazgo tendrá evidencia identificable, distinguirá declaraciones de conductas observadas e incluirá casos contradictorios. La recurrencia se expresará como número de participantes y porcentaje sobre el total de respuestas válidas del segmento para esa pregunta: porcentaje = participantes con la característica / participantes con respuesta válida × 100. Se indicarán las no respuestas y, dentro de Inmobiliaria/Banca, los resultados por rol. Los porcentajes describirán únicamente la muestra entrevistada, sin extrapolar al mercado.
 
 **Comprador — hipótesis por contrastar**
 
@@ -763,6 +765,8 @@ Estas observaciones orientan la priorización de US19 a US22, pero no validan la
 Cada hallazgo posterior incluirá identificador, evidencia, rol, interpretación, necesidad, prioridad y vínculo con las historias de usuario del capítulo III. Las hipótesis podrán confirmarse, modificarse o descartarse.
 
 ## 2.3. Needfinding
+
+Los modelos de esta sección se consideran proto-personas y artefactos de diseño. Su [alcance de evidencia](Resources/revision-tf1/INVESTIGACION.md#personas-mapas-e-hipótesis) no equivale a validación con seis entrevistas ni a medición del comportamiento posterior al uso de CrediCasa.
 
 Los siguientes artefactos sintetizan el capítulo I como modelos preliminares. Los perfiles son ficticios y sus comportamientos, emociones y frecuencias deberán contrastarse mediante entrevistas.
 
