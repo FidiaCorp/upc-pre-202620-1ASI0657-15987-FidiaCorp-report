@@ -52,6 +52,7 @@
 | 2.3.1 | 29/11/2026 | Grupo FidiaCorp | Sincronización del reporte Markdown con TF_final_v6: incorporación del cierre técnico TF1, correcciones documentales, evidencias e imágenes; normalización de tablas, fórmulas e índice y retiro de instrucciones de edición. |
 | 2.4.0 | 29/11/2026 | Grupo FidiaCorp | Revisión documental TF1: Kanban versionado; trazabilidad por criterio; delimitación de aceptación y calidad; registros SCM y de colaboración; reconciliación histórica y arquitectónica; alcance de investigación; verificación de enlaces y revisión de conclusiones, roadmap, tablas e índice. |
 | 2.4.1 | 29/11/2026 | Grupo FidiaCorp | Identificación de Trello como tablero del sprint y ajuste de las referencias al registro documental. |
+| 2.4.2 | 30/11/2026 | Grupo FidiaCorp | Incorporación de la evidencia del despliegue ejecutado en Microsoft Azure (`chilecentral`): URLs públicas HTTPS del frontend, API Gateway y Swagger UI, verificación de salud (`/actuator/health`) y flujos autenticados con JWT, seis capturas de soporte en `Resources/revision-tf1/` y actualización de 5.4.2, `# Links` y la fila `EXT-CLOUD` de `KANBAN.md`. |
 
 # Contenido
 
@@ -4174,7 +4175,55 @@ La infraestructura está descrita como código en FidiaCorp-backend/infra/azure 
 
 La base del catálogo se denomina property_db en todo el stack: docker-compose, migraciones Flyway, application.yml del servicio e IaC Bicep.
 
-La infraestructura cloud está definida como código y el despliegue en Azure no se ha ejecutado. Esta versión acredita el stack local; no incluye URLs públicas ni evidencias de operación en Azure.
+#### Evidencia del despliegue ejecutado en Microsoft Azure (`chilecentral`, 30/11/2026)
+
+El despliegue se ejecutó sobre la suscripción **Azure for Students** (`rg-credicasa-prod`, región `chilecentral`), incorporando en `infra/azure/` (commit `76652d5` en `feature/tf1-jgs`) tres ajustes derivados de las políticas reales de la suscripción académica:
+
+- **Región habilitada (`chilecentral`):** la política de la suscripción restringe el aprovisionamiento a cinco regiones permitidas (`chilecentral`, `brazilsouth`, `northcentralus`, `canadacentral` y `ukwest`). Al quedar bloqueadas las regiones de Azure Static Web Apps, la plantilla Bicep habilita condicionalmente **Azure Storage Static Website (`$web`)** con documento de error `index.html` para el enrutamiento SPA y configura el origen exacto en el CORS del `api-gateway`.
+- **Límite de 32 caracteres en Azure Container Apps:** el nombre del recurso Container App de MS-5 se ajustó a `communication-notif-service` (27 caracteres), conservando la imagen `credicasa/communication-notification-service:2.0.0` en el Container Registry.
+- **Orden de dependencias en PostgreSQL:** se declaró explícitamente la regla de firewall `AllowAzureServices` en `dependsOn` de los cinco microservicios Java para garantizar la ejecución limpia de las migraciones Flyway desde el primer arranque.
+
+**URLs públicas y recursos aprovisionados**
+
+| **Componente** | **Recurso / Endpoint verificado** | **Estado** |
+| --- | --- | --- |
+| Frontend SPA (HTTPS) | [https://credicasaweb7j6h75.z47.web.core.windows.net](https://credicasaweb7j6h75.z47.web.core.windows.net) | `HTTP 200` (`$web` sobre `credicasaweb7j6h75`) |
+| API Gateway (HTTPS) | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io) | `GET /actuator/health` → `HTTP 200` (`{"status":"UP","groups":["liveness","readiness"]}`) |
+| Swagger UI público | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html) | `HTTP 200` (especificación OpenAPI de MS-1 a MS-5 operativa) |
+| Entorno Container Apps | `credicasa-aca-env-7j6h75` (VNet `credicasa-vnet-7j6h75`, `10.40.0.0/16`) | 7/7 Container Apps `Running` (`api-gateway` externo; 5 microservicios y `rabbitmq` internos) |
+| PostgreSQL 16 Flexible Server | `credicasa-pg-7j6h75.postgres.database.azure.com` (`Standard_B1ms`, SSL) | `Ready` con 5 BDs aisladas (`identity_db`, `property_db`, `pricing_db`, `quotation_db`, `communication_db`) |
+| Container Registry / Key Vault / Logs | `credicasaacr5224ec.azurecr.io`, `credicasakv7j6h75`, `credicasa-logs-7j6h75` | `Succeeded` (6 imágenes `:2.0.0` publicadas en ACR) |
+
+**Resumen de verificación funcional sobre HTTPS público**
+
+- **Salud y CORS:** `GET /actuator/health` devolvió `HTTP 200` (`UP`), y la verificación `OPTIONS /api/v1/properties` desde `https://credicasaweb7j6h75.z47.web.core.windows.net` devolvió `HTTP 200` con `Access-Control-Allow-Origin` exacto al origen del frontend.
+- **Autenticación JWT y catálogo (MS-1 y MS-2):** inicio de sesión con `POST /api/v1/auth/login` (`lucia.torres@credicasa.pe`, `ROLE_CLIENT`) y cuenta asesora promovida mediante `REALTOR_BOOTSTRAP_EMAILS` (`asesor.demo@credicasa.pe`, `ROLE_REALTOR`); `GET /api/v1/properties` devolvió los 6 inmuebles de Lima, 4 con certificación registral `VERIFIED_GENUINE` y huella SHA-256.
+- **Simulación financiera y benchmarks (MS-3):** `GET /api/v1/banking/benchmarks?currency=PEN` devolvió `HTTP 200` (`X-Data-Source: FALLBACK_CACHED`, cinco entidades peruanas: BCP, Interbank, BBVA, Scotiabank y BanBif); la simulación US19 a 240 meses en TNA (`8.50 %`, `quotationId: 88855b31-9da5-4f8c-986d-b458bca9a810`) obtuvo `TEA: 0.08839091`, `TCEA: 0.10067878` y `finalBalance: 0.00`.
+- **Oferta DEMO, exportación y mensajería asíncrona RabbitMQ (MS-4 y MS-5):** la oferta `cc924b5c-c048-4c84-9273-4dd1f24376ea` (`BCP`, origen `DEMO`) generó exportación PDF (`HTTP 200`, `25,082` bytes, encabezado `%PDF`) y XLSX (`HTTP 200`, `16,231` bytes, encabezado `PK`), y publicó el evento consumido por `communication-notif-service` vía RabbitMQ (`GET /api/v1/notifications` → `HTTP 200`, notificación `7a611423-31b9-4daf-ab1f-10c5bb8e6983`, tipo `CREDIT_OFFER`).
+
+![Figura 5.41. Entorno de Azure Container Apps credicasa-aca-env-7j6h75 en rg-credicasa-prod con las siete aplicaciones desplegadas.](Resources/revision-tf1/azure-container-apps-running.png)
+
+*Figura 5.41. Entorno de Azure Container Apps credicasa-aca-env-7j6h75 en rg-credicasa-prod con las siete aplicaciones desplegadas.*
+
+![Figura 5.42. Servidor Azure Database for PostgreSQL Flexible Server credicasa-pg-7j6h75 en estado Ready en Chile Central.](Resources/revision-tf1/azure-postgres-overview.png)
+
+*Figura 5.42. Servidor Azure Database for PostgreSQL Flexible Server credicasa-pg-7j6h75 en estado Ready en Chile Central.*
+
+![Figura 5.43. Inventario de los catorce recursos aprovisionados en rg-credicasa-prod, estado Running de los siete Container Apps y cinco bases de datos aisladas en PostgreSQL (Azure CLI).](Resources/revision-tf1/azure-rg-and-dbs-cli.png)
+
+*Figura 5.43. Inventario de los catorce recursos aprovisionados en rg-credicasa-prod, estado Running de los siete Container Apps y cinco bases de datos aisladas en PostgreSQL (Azure CLI).*
+
+![Figura 5.44. Aplicación web CrediCasa operando sobre HTTPS público en Azure con sesión autenticada, catálogo de seis inmuebles, distintivo SUNARP SHA-256 y aviso asíncrono en Mensajes y Avisos.](Resources/revision-tf1/azure-frontend-spa-live.png)
+
+*Figura 5.44. Aplicación web CrediCasa operando sobre HTTPS público en Azure con sesión autenticada, catálogo de seis inmuebles, distintivo SUNARP SHA-256 y aviso asíncrono en Mensajes y Avisos.*
+
+![Figura 5.45. Swagger UI público expuesto por api-gateway en Azure con ejecución Try it out sobre GET /api/v1/banking/benchmarks respondiendo HTTP 200.](Resources/revision-tf1/azure-swagger-try-it-out.png)
+
+*Figura 5.45. Swagger UI público expuesto por api-gateway en Azure con ejecución Try it out sobre GET /api/v1/banking/benchmarks respondiendo HTTP 200.*
+
+![Figura 5.46. Verificación de extremo a extremo por HTTPS público: salud de frontend y gateway, CORS, autenticación JWT, catálogo, benchmarks, simulación TNA con saldo final 0.00, exportación PDF/XLSX y notificación RabbitMQ.](Resources/revision-tf1/azure-health-api-proof.png)
+
+*Figura 5.46. Verificación de extremo a extremo por HTTPS público: salud de frontend y gateway, CORS, autenticación JWT, catálogo, benchmarks, simulación TNA con saldo final 0.00, exportación PDF/XLSX y notificación RabbitMQ.*
 
 # Conclusiones
 
@@ -5065,8 +5114,11 @@ La [verificación de enlaces](Resources/revision-tf1/ENLACES.md) registra destin
 | Prototipo móvil (Figma) | [https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1](https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1) |
 | Entrevista COM-01 (YouTube) | [https://youtu.be/dxpYHIc\_uVc](https://youtu.be/dxpYHIc_uVc) |
 | Entrevista INM-01 (YouTube) | [https://youtu.be/THMsHq\_-tks](https://youtu.be/THMsHq_-tks) |
-| Código TF1 del Backend | [Revisión 706fbff](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9) |
+| Código TF1 del Backend | [Revisión 76652d5](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/76652d55650d32c5a8a1116b3edd3072a810eeec) |
 | Código TF1 del Frontend | [Revisión e8fbd75](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/e8fbd7566711090ff63168c521125ed6baec68bf) |
 | Trello | [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp) |
 | Seguimiento documental | [Registro de la revisión TF1](Resources/revision-tf1/KANBAN.md) |
 | Trazabilidad por criterio | [Historias, escenarios y evidencias](Resources/revision-tf1/TRAZABILIDAD.md) |
+| Frontend desplegado en Azure (HTTPS) | [https://credicasaweb7j6h75.z47.web.core.windows.net](https://credicasaweb7j6h75.z47.web.core.windows.net) |
+| API Gateway en Azure (HTTPS) | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/actuator/health](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/actuator/health) |
+| Swagger UI público en Azure | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html) |
