@@ -52,6 +52,8 @@
 | 2.3.1 | 29/11/2026 | Grupo FidiaCorp | Sincronización del reporte Markdown con TF_final_v6: incorporación del cierre técnico TF1, correcciones documentales, evidencias e imágenes; normalización de tablas, fórmulas e índice y retiro de instrucciones de edición. |
 | 2.4.0 | 29/11/2026 | Grupo FidiaCorp | Revisión documental TF1: Kanban versionado; trazabilidad por criterio; delimitación de aceptación y calidad; registros SCM y de colaboración; reconciliación histórica y arquitectónica; alcance de investigación; verificación de enlaces y revisión de conclusiones, roadmap, tablas e índice. |
 | 2.4.1 | 29/11/2026 | Grupo FidiaCorp | Identificación de Trello como tablero del sprint y ajuste de las referencias al registro documental. |
+| 2.4.2 | 30/11/2026 | Grupo FidiaCorp | Incorporación de la evidencia del despliegue ejecutado en Microsoft Azure (`chilecentral`): URLs públicas HTTPS del frontend, API Gateway y Swagger UI, verificación de salud (`/actuator/health`) y flujos autenticados con JWT, seis capturas de soporte en `Resources/revision-tf1/` y actualización de 5.4.2, `# Links` y la fila `EXT-CLOUD` de `KANBAN.md`. |
+| 2.4.3 | 30/11/2026 | Grupo FidiaCorp | Verificación técnica de US20 y QA-01 a QA-04, conciliación del despliegue Azure ya verificado y publicación de `v2.0.0` en backend y frontend. |
 
 # Contenido
 
@@ -1070,7 +1072,7 @@ Criterios de aceptación:**
 
 **Ampliación propuesta del catálogo**
 
-US01–US18 conservan su alcance original. US19–US22 representan las cuatro capacidades financieras del capítulo IV, desarrolladas en el Sprint 4. La evidencia se revisa por criterio y US20 conserva una brecha en el diagnóstico de indicadores no calculables.
+US01–US18 conservan su alcance original. US19–US22 representan las cuatro capacidades financieras del capítulo IV, desarrolladas en el Sprint 4. US20 incluye diagnóstico de indicadores no calculables mediante `POST /api/v1/simulations/diagnostics/indicators`. Cuando TIR o TCEA no tienen un valor defendible, la API devuelve `NON_CALCULABLE`, `value: null` y la causa. Ver [escenario @US20](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/823ef5ff9606bad57190c5b07638a5b932115d5b/mortgage-pricing-service/src/test/resources/features/mortgage-pricing.feature) y [IndicatorDiagnosticTest](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/823ef5ff9606bad57190c5b07638a5b932115d5b/mortgage-pricing-service/src/test/java/com/fidiacorp/credicasa/pricing/domain/service/IndicatorDiagnosticTest.java).
 
 **E07 — Simulación y comparación financiera**
 
@@ -2337,7 +2339,7 @@ Figura 6 — Clases UML de Strategy y Factory Method en el simulador (diseño v1
 
 | **Campo** | **Registro** |
 | --- | --- |
-| Estado | Aceptada parcialmente (TF1): el núcleo decimal determinista con BigDecimal está implementado en mortgage-pricing-service; el versionado formal de reglas (RuleSets) no se implementó en el MVP y queda en el Roadmap. Ajuste del solver: la TIR, y con ella la TCEA, se resuelve por bisección acotada en BigDecimal (MathContext.DECIMAL128, tolerancia 10⁻²⁸, hasta 256 iteraciones), y FinancialMetricsCalculator.solveIrr lanza IllegalArgumentException cuando los flujos no cambian de signo o no convergen; Newton se usa solo para la raíz duodécima de la TEM. Se priorizó la robustez sobre la velocidad de convergencia y QA-01 se cumple igualmente. No existe todavía una prueba automatizada del caso «indicador no calculable» (US20, Escenario 2); queda en el Roadmap. |
+| Estado | Aceptada (TF1). El motor usa `BigDecimal` y bisección acotada para TIR y TCEA. El diagnóstico de US20 devuelve `NON_CALCULABLE` y `value: null` cuando los flujos no admiten una raíz defendible o tienen múltiples cambios de signo. El RuleSet `SBS-2026.1` se versiona en Pricing y preserva las cotizaciones históricas. Ver [IndicatorDiagnosticTest](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/823ef5ff9606bad57190c5b07638a5b932115d5b/mortgage-pricing-service/src/test/java/com/fidiacorp/credicasa/pricing/domain/service/IndicatorDiagnosticTest.java) y [CALIDAD.md](Resources/revision-tf1/CALIDAD.md). |
 | Contexto | Tasas, gracia y redondeo pueden afectar materialmente el costo y el saldo. |
 | Decisión | Implementar un núcleo puro con BigDecimal, estrategias y políticas versionadas; resolver indicadores con Newton-Raphson acotado y respaldo por bisección. |
 | Alternativas | Aritmética double; cálculo en el cliente; fórmulas ligadas al controlador; Newton-Raphson sin protección. |
@@ -2604,7 +2606,7 @@ La arquitectura distingue la durabilidad de la cotización de la disponibilidad 
 | QA-01 | 2 | Núcleo local y camino crítico acotado. | Prueba de carga reproducible. |
 | QA-02 | 1 y 3 | Adaptadores resilientes y outbox. | Inyección de fallos. |
 | QA-03 | 1 y 3 | Políticas por objeto y propietario/participante (ADR-006) con validación JWT HS256 (ADR-007). | Matriz negativa de acceso (\*AdversarialIT y 20/20 vectores Newman en QA-03). |
-| QA-04 | 2 | Arquitectura Hexagonal verificada con ArchUnit (35/35 reglas); RuleSets versionados en Roadmap (ADR-002). | Mutación arquitectónica bloqueada en 2.34 s (QA-04); snapshots históricos intactos. |
+| QA-04 | 2 | Arquitectura Hexagonal verificada con ArchUnit (35/35 reglas); RuleSet `SBS-2026.1` versionado en Pricing (ADR-002). | Mutación bloqueada en 1.931 s en la suite de Pricing. El cambio regulatorio preserva las cotizaciones históricas. |
 | AC-01/02 | 2 y 3 | Auditoría y conciliación. | Reproducción y balance del cronograma. |
 | AC-03/05 | 1 y 3 | Aislamiento por propietario/participante (ADR-006) y versiones inmutables con huella SHA-256. | Pruebas cruzadas entre usuarios y verificación criptográfica de versiones (US21). |
 
@@ -2633,7 +2635,7 @@ Las decisiones siguientes se tomaron al implementar el diseño de las tres itera
 | Decisión | Proteger la consulta bancaria con @CircuitBreaker y @TimeLimiter de 1000 ms y responder con la referencia SBS en caché. Publicar los eventos de oferta mediante Transactional Outbox hacia RabbitMQ y consumirlos con Idempotent Inbox y DLQ. Describir el despliegue en Microsoft Azure con Bicep (Container Apps, PostgreSQL Flexible Server, ACR y Key Vault; Microsoft, s.f.-a, s.f.-b). |
 | Alternativas | Reintentos sin circuito; llamada síncrona de quotation a communication; Kubernetes administrado (AKS); AWS o Google Cloud. |
 | Justificación | El circuito evita esperas largas cuando el proveedor cae; el outbox garantiza que un evento confirmado no se pierda. Azure for Students cubre un despliegue acotado a la demostración (costo en 5.4.1) y Container Apps evita administrar un clúster. |
-| Consecuencias | QA-02 verificado (CLOSED → OPEN → HALF\_OPEN → CLOSED; fallback con P95 de 5.3 ms; entrega diferida de exactamente una notificación). Se incorpora un broker más y la IaC aún debe aplicarse con una suscripción activa. Deuda aceptada de la IaC académica (infra/azure/main.bicep): las bases comparten el usuario administrador credicasa\_admin; PostgreSQL Flexible Server tiene acceso público restringido por reglas de firewall; Key Vault no se usa para los secretos; y rabbitmqApp (0.25 vCPU, 0.5 GiB, una réplica) no monta un volumen persistente, por lo que su almacenamiento es efímero. Estos compromisos contradicen parcialmente las tácticas de mínimo privilegio y protección de información de 4.1.7 y se aceptan solo para el despliegue de demostración. |
+| Consecuencias | QA-02 verificado (CLOSED → OPEN → HALF\_OPEN → CLOSED; fallback con P95 de 5.3 ms; entrega diferida de exactamente una notificación). Se incorpora un broker y la IaC se aplicó en el entorno de demostración documentado en 5.4.2. Deuda aceptada de la IaC académica (infra/azure/main.bicep): las bases comparten el usuario administrador credicasa\_admin; PostgreSQL Flexible Server tiene acceso público restringido por reglas de firewall; Key Vault no se usa para los secretos; y rabbitmqApp (0.25 vCPU, 0.5 GiB, una réplica) no monta un volumen persistente, por lo que su almacenamiento es efímero. Estos compromisos contradicen parcialmente las tácticas de mínimo privilegio y protección de información de 4.1.7 y se aceptan solo para el despliegue de demostración. |
 | Criterio de revisión | Revisar umbrales del circuito con datos de producción y el costo mensual tras el primer despliegue real. Antes de un piloto: un usuario de base por servicio, red privada para PostgreSQL, secretos en Key Vault y broker con almacenamiento persistente o servicio administrado. |
 
 **ADR-006: Aislamiento por propietario y participante en el MVP (enmienda del modelo multi-tenant)**
@@ -3457,7 +3459,7 @@ Se excluyen pagos de suscripción, mensajería, verificación registral, asisten
 
 Total: 154 horas iniciales propuestas. La referencia EV de cada tarea se consulta en 5.3.2.2; S2-T02 a S2-T11 utilizan EV-S2-01 y EV-S2-04.
 
-**Estado final (TF1):** los estados de esta tabla corresponden al corte del Avance 3 (30 de octubre de 2026). El sprint que aporta evidencia técnica se registra en 3.4; esa relación no acredita aceptación integral de las 22 historias. La matriz por criterio registra la brecha de US20 y los límites del cierre.
+**Estado final (TF1):** los estados de esta tabla corresponden al corte del Avance 3 (30 de octubre de 2026). El sprint que aporta evidencia técnica se registra en 3.4; esa relación no acredita aceptación integral de las 22 historias. La matriz por criterio registra el diagnóstico de US20 y los límites del cierre.
 
 #### 5.3.2.2. Development Evidence for Sprint Review
 
@@ -3868,15 +3870,15 @@ Repositorios: https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCo
 
 #### 5.3.4.3. Testing Suite Evidence for Sprint Review
 
-Cada microservicio ejecuta sus propias pruebas unitarias y de integración, PostgresMigrationIT, siete reglas ArchUnit y un archivo Gherkin. Los cinco archivos contienen etiquetas asociadas a las 22 historias. La distribución de escenarios no acredita por sí sola todos los criterios; US20 conserva el escenario de indicador no calculable sin prueba específica:
+Cada microservicio ejecuta sus propias pruebas unitarias y de integración, PostgresMigrationIT, siete reglas ArchUnit y un archivo Gherkin. Los cinco archivos contienen etiquetas asociadas a las 22 historias. El [escenario @US20](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/823ef5ff9606bad57190c5b07638a5b932115d5b/mortgage-pricing-service/src/test/resources/features/mortgage-pricing.feature) y las pruebas de dominio acreditan el tratamiento del indicador no calculable. El último registro de Maven verifica 310 pruebas sin fallos y 37 escenarios Gherkin.
 
-El código completo de los cinco archivos .feature, con la relación de cada escenario con sus historias de usuario, se incluye en el Anexo D.
+El Anexo D conserva el corte documental anterior de las cinco especificaciones. El criterio añadido de US20 consta en el [escenario @US20](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/823ef5ff9606bad57190c5b07638a5b932115d5b/mortgage-pricing-service/src/test/resources/features/mortgage-pricing.feature).
 
 | **Archivo .feature** | **Historias** | **Escenarios** |
 | --- | --- | --- |
 | identity-subscription.feature | US01–US06 | 8 |
 | property-catalog.feature | US07–US09, US13–US15 | 10 |
-| mortgage-pricing.feature | US11, US12, US19, US20 | 7 |
+| mortgage-pricing.feature | US11, US12, US19, US20 | 8 |
 | quotation-deal.feature | US10–US12, US21, US22 | 6 |
 | communication-notification.feature | US10, US16–US18 | 5 |
 
@@ -3935,10 +3937,12 @@ Los experimentos se ejecutaron el 25 de noviembre de 2026 sobre el stack local (
 
 | **Experimento** | **Estímulo** | **Resultado medido** | **Veredicto** |
 | --- | --- | --- | --- |
-| QA-01 Rendimiento y exactitud (k6) | Calentamiento de 5 iteraciones/s por 15 s y carga sostenida de 20 iteraciones/s por 60 s; simulaciones de 360 cuotas con gracia total, balón y seguros vía gateway. | 1277 simulaciones; 5108/5108 checks; 0.00 % de errores. Fase sostenida (1201 solicitudes): P50 114.27 ms, P95 155.88 ms (umbral 350 ms), máximo 491.71 ms; el resumen no exporta p99 numérico. Saldo final 0.00 en todas. | Umbrales aprobados en laboratorio durante 60 s; escenario completo no acreditado. |
-| QA-02 Disponibilidad (caos) | docker stop de external-bank-mock y, en una segunda parte, de communication-notification-service. | Circuito CLOSED → OPEN con 60 % de fallos; fallback FALLBACK\_CACHED con P95 de 5.3 ms; simulación 201 en 76.8 ms durante la caída; recuperación OPEN → HALF\_OPEN → CLOSED. Oferta emitida con MS-5 detenido (201, 125 ms) y exactamente una notificación entregada al reiniciarlo. 8/8 comprobaciones. | Degradación y recuperación comprobadas; caída de 10 min no acreditada. |
-| QA-03 Seguridad (Newman) | 20 vectores adversariales: BOLA/IDOR, BFLA, JWT inválido o revocado, API interna y path traversal. | 20/20 solicitudes y 21/21 aserciones aprobadas; tiempo total 721 ms (promedio 19.4 ms); sin fugas de datos ni trazas de pila. | 20 vectores aprobados; auditoría por cada rechazo no acreditada. |
-| QA-04 Modificabilidad (ArchUnit) | Inyección de una dependencia ilegal del dominio hacia application.dto en FrenchAmortizationEngine. | Línea base 35/35 reglas; la mutación hizo fallar la regla en 2.34 s (2 violaciones) y el build terminó en FAILURE (11.45 s); tras restaurar, 7/7 reglas aprobadas. | Restricción estructural comprobada; cambio regulatorio y plazo no medidos. |
+| QA-01 Rendimiento y exactitud (k6) | 15 min a 20 solicitudes/s tras calentamiento de 15 s. Servicio Pricing limitado a 2 vCPU y 4 GiB. | 17998 solicitudes en la fase sostenida, 0 fallos HTTP, 89990/89990 comprobaciones aprobadas y 3 iteraciones descartadas por k6. HTTP por gateway P95 119.31 ms, P99 169.11 ms. Pricing interno P95 108.64 ms, P99 146.04 ms. | Umbrales del laboratorio aprobados. [Registro de mediciones](Resources/revision-tf1/CALIDAD.md) |
+| QA-02 Disponibilidad (caos) | WireMock lento bajo cinco llamadas concurrentes, caída sostenida del proveedor y parada de MS-5. | 600.014 s de caída, 285 respuestas `FALLBACK_CACHED`, P95 en `OPEN` de 7.1 ms y 19/19 simulaciones HTTP 201 con saldo final `0.00`. El proveedor lento de 3000 ms produjo 2 eventos TimeLimiter y un máximo HTTP de 1074.3 ms. Recuperación `OPEN → HALF_OPEN → CLOSED` y 1 notificación tras reiniciar MS-5. 9/9 controles aprobados. | Degradación y recuperación verificadas. [Registro de mediciones](Resources/revision-tf1/CALIDAD.md) |
+| QA-03 Seguridad (Newman) | Contraste de respuestas y eventos de auditoría correlacionados en Docker local. | 20/20 solicitudes Newman y 21/21 aserciones aprobadas. Los 20 identificadores `X-Correlation-Id` se encontraron en los eventos `SECURITY-AUDIT` del mismo intervalo en Docker local. | Auditoría verificada para los 20 casos de la corrida. [Registro de mediciones](Resources/revision-tf1/CALIDAD.md) |
+| QA-04 Modificabilidad (ArchUnit) | Cambio versionado de reglas en Pricing y comprobación estructural con ArchUnit. | Cambio `SBS-2026.1` en 7 min 8 s. Los 13 archivos de [f0b64aa](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/commit/f0b64aaff0653b008d516b7991e0d4ec9a0fcc20) pertenecen a Pricing. ArchUnit obtuvo 35/35 en línea base y 35/35 tras restaurar. La ejecución de pruebas de arquitectura de Pricing con la mutación quedó bloqueada en 1.931 s. | Cambio aislado dentro del plazo y preservación histórica acreditada. [Registro de mediciones](Resources/revision-tf1/CALIDAD.md) |
+
+Las figuras 5.33 a 5.36 conservan el corte de ensayos anterior. Los enlaces de la tabla llevan a las evidencias del cierre.
 
 ![Figura 5.33. Resultado del experimento QA-01 con k6.](Resources/tf1/word-afbfe7133f8d.png)
 
@@ -4174,21 +4178,69 @@ La infraestructura está descrita como código en FidiaCorp-backend/infra/azure 
 
 La base del catálogo se denomina property_db en todo el stack: docker-compose, migraciones Flyway, application.yml del servicio e IaC Bicep.
 
-La infraestructura cloud está definida como código y el despliegue en Azure no se ha ejecutado. Esta versión acredita el stack local; no incluye URLs públicas ni evidencias de operación en Azure.
+#### Evidencia del despliegue ejecutado en Microsoft Azure (`chilecentral`, 30/11/2026)
+
+El despliegue se ejecutó sobre la suscripción **Azure for Students** (`rg-credicasa-prod`, región `chilecentral`), incorporando en `infra/azure/` (commit `76652d5` en `feature/tf1-jgs`) tres ajustes derivados de las políticas reales de la suscripción académica:
+
+- **Región habilitada (`chilecentral`):** la política de la suscripción restringe el aprovisionamiento a cinco regiones permitidas (`chilecentral`, `brazilsouth`, `northcentralus`, `canadacentral` y `ukwest`). Al quedar bloqueadas las regiones de Azure Static Web Apps, la plantilla Bicep habilita condicionalmente **Azure Storage Static Website (`$web`)** con documento de error `index.html` para el enrutamiento SPA y configura el origen exacto en el CORS del `api-gateway`.
+- **Límite de 32 caracteres en Azure Container Apps:** el nombre del recurso Container App de MS-5 se ajustó a `communication-notif-service` (27 caracteres), conservando la imagen `credicasa/communication-notification-service:2.0.0` en el Container Registry.
+- **Orden de dependencias en PostgreSQL:** se declaró explícitamente la regla de firewall `AllowAzureServices` en `dependsOn` de los cinco microservicios Java para garantizar la ejecución limpia de las migraciones Flyway desde el primer arranque.
+
+**URLs públicas y recursos aprovisionados**
+
+| **Componente** | **Recurso / Endpoint verificado** | **Estado** |
+| --- | --- | --- |
+| Frontend SPA (HTTPS) | [https://credicasaweb7j6h75.z47.web.core.windows.net](https://credicasaweb7j6h75.z47.web.core.windows.net) | `HTTP 200` (`$web` sobre `credicasaweb7j6h75`) |
+| API Gateway (HTTPS) | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io) | `GET /actuator/health` → `HTTP 200` (`{"status":"UP","groups":["liveness","readiness"]}`) |
+| Swagger UI público | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html) | `HTTP 200` (especificación OpenAPI de MS-1 a MS-5 operativa) |
+| Entorno Container Apps | `credicasa-aca-env-7j6h75` (VNet `credicasa-vnet-7j6h75`, `10.40.0.0/16`) | 7/7 Container Apps `Running` (`api-gateway` externo; 5 microservicios y `rabbitmq` internos) |
+| PostgreSQL 16 Flexible Server | `credicasa-pg-7j6h75.postgres.database.azure.com` (`Standard_B1ms`, SSL) | `Ready` con 5 BDs aisladas (`identity_db`, `property_db`, `pricing_db`, `quotation_db`, `communication_db`) |
+| Container Registry / Key Vault / Logs | `credicasaacr5224ec.azurecr.io`, `credicasakv7j6h75`, `credicasa-logs-7j6h75` | `Succeeded` (6 imágenes `:2.0.0` publicadas en ACR) |
+
+**Resumen de verificación funcional sobre HTTPS público**
+
+- **Salud y CORS:** `GET /actuator/health` devolvió `HTTP 200` (`UP`), y la verificación `OPTIONS /api/v1/properties` desde `https://credicasaweb7j6h75.z47.web.core.windows.net` devolvió `HTTP 200` con `Access-Control-Allow-Origin` exacto al origen del frontend.
+- **Autenticación JWT y catálogo (MS-1 y MS-2):** inicio de sesión con `POST /api/v1/auth/login` (`lucia.torres@credicasa.pe`, `ROLE_CLIENT`) y cuenta asesora promovida mediante `REALTOR_BOOTSTRAP_EMAILS` (`asesor.demo@credicasa.pe`, `ROLE_REALTOR`); `GET /api/v1/properties` devolvió los 6 inmuebles de Lima, 4 con certificación registral `VERIFIED_GENUINE` y huella SHA-256.
+- **Simulación financiera y benchmarks (MS-3):** `GET /api/v1/banking/benchmarks?currency=PEN` devolvió `HTTP 200` (`X-Data-Source: FALLBACK_CACHED`, cinco entidades peruanas: BCP, Interbank, BBVA, Scotiabank y BanBif); la simulación US19 a 240 meses en TNA (`8.50 %`, `quotationId: 88855b31-9da5-4f8c-986d-b458bca9a810`) obtuvo `TEA: 0.08839091`, `TCEA: 0.10067878` y `finalBalance: 0.00`.
+- **Oferta DEMO, exportación y mensajería asíncrona RabbitMQ (MS-4 y MS-5):** la oferta `cc924b5c-c048-4c84-9273-4dd1f24376ea` (`BCP`, origen `DEMO`) generó exportación PDF (`HTTP 200`, `25,082` bytes, encabezado `%PDF`) y XLSX (`HTTP 200`, `16,231` bytes, encabezado `PK`), y publicó el evento consumido por `communication-notif-service` vía RabbitMQ (`GET /api/v1/notifications` → `HTTP 200`, notificación `7a611423-31b9-4daf-ab1f-10c5bb8e6983`, tipo `CREDIT_OFFER`).
+
+![Figura 5.41. Entorno de Azure Container Apps credicasa-aca-env-7j6h75 en rg-credicasa-prod con las siete aplicaciones desplegadas.](Resources/revision-tf1/azure-container-apps-running.png)
+
+*Figura 5.41. Entorno de Azure Container Apps credicasa-aca-env-7j6h75 en rg-credicasa-prod con las siete aplicaciones desplegadas.*
+
+![Figura 5.42. Servidor Azure Database for PostgreSQL Flexible Server credicasa-pg-7j6h75 en estado Ready en Chile Central.](Resources/revision-tf1/azure-postgres-overview.png)
+
+*Figura 5.42. Servidor Azure Database for PostgreSQL Flexible Server credicasa-pg-7j6h75 en estado Ready en Chile Central.*
+
+![Figura 5.43. Inventario de los catorce recursos aprovisionados en rg-credicasa-prod, estado Running de los siete Container Apps y cinco bases de datos aisladas en PostgreSQL (Azure CLI).](Resources/revision-tf1/azure-rg-and-dbs-cli.png)
+
+*Figura 5.43. Inventario de los catorce recursos aprovisionados en rg-credicasa-prod, estado Running de los siete Container Apps y cinco bases de datos aisladas en PostgreSQL (Azure CLI).*
+
+![Figura 5.44. Aplicación web CrediCasa operando sobre HTTPS público en Azure con sesión autenticada, catálogo de seis inmuebles, distintivo SUNARP SHA-256 y aviso asíncrono en Mensajes y Avisos.](Resources/revision-tf1/azure-frontend-spa-live.png)
+
+*Figura 5.44. Aplicación web CrediCasa operando sobre HTTPS público en Azure con sesión autenticada, catálogo de seis inmuebles, distintivo SUNARP SHA-256 y aviso asíncrono en Mensajes y Avisos.*
+
+![Figura 5.45. Swagger UI público expuesto por api-gateway en Azure con ejecución Try it out sobre GET /api/v1/banking/benchmarks respondiendo HTTP 200.](Resources/revision-tf1/azure-swagger-try-it-out.png)
+
+*Figura 5.45. Swagger UI público expuesto por api-gateway en Azure con ejecución Try it out sobre GET /api/v1/banking/benchmarks respondiendo HTTP 200.*
+
+![Figura 5.46. Verificación de extremo a extremo por HTTPS público: salud de frontend y gateway, CORS, autenticación JWT, catálogo, benchmarks, simulación TNA con saldo final 0.00, exportación PDF/XLSX y notificación RabbitMQ.](Resources/revision-tf1/azure-health-api-proof.png)
+
+*Figura 5.46. Verificación de extremo a extremo por HTTPS público: salud de frontend y gateway, CORS, autenticación JWT, catálogo, benchmarks, simulación TNA con saldo final 0.00, exportación PDF/XLSX y notificación RabbitMQ.*
 
 # Conclusiones
 
-CrediCasa dispone de implementaciones y escenarios asociados a las 22 historias del catálogo. El alcance se revisa por criterio: el diagnóstico de indicador no calculable de US20 carece de prueba específica y no hay aceptación organizativa registrada por historia. Los 105 Story Points representan estimaciones del backlog y no una medida de trabajo aceptado.
+CrediCasa dispone de implementaciones y escenarios asociados a las 22 historias del catálogo. El alcance se revisa por criterio: el diagnóstico de indicador no calculable de US20 cuenta con prueba de dominio y aceptación automatizada. Sigue pendiente la aceptación organizativa por historia. Los 105 Story Points representan estimaciones del backlog y no una medida de trabajo aceptado.
 
-La arquitectura TF1 se materializa en cinco microservicios de negocio, un gateway y una librería compartida. Los registros de pruebas y de ejecución local respaldan capacidades de acceso, catálogo, simulación, cotizaciones y comunicación. La reconciliación arquitectónica delimita las diferencias con el diseño objetivo, entre ellas el aislamiento por propietario y participante, la exportación síncrona y la ausencia de RuleSets versionados.
+La arquitectura TF1 se materializa en cinco microservicios de negocio, un gateway y una librería compartida. Los registros de pruebas y de ejecución local respaldan capacidades de acceso, catálogo, simulación, cotizaciones y comunicación. La reconciliación arquitectónica delimita las diferencias con el diseño objetivo, entre ellas el aislamiento por propietario y participante, la exportación síncrona y el alcance del RuleSet `SBS-2026.1`, incorporado en el servicio Pricing.
 
-Los experimentos de calidad aportan evidencia acotada. La carga de 60 segundos, la recuperación ante fallos, los vectores adversariales y la mutación de dependencias no acreditan íntegramente todas las condiciones de QA-01 a QA-04. La matriz de calidad conserva los umbrales, los resultados y las condiciones sin medición suficiente.
+Los experimentos cerraron QA-01 a QA-04 sobre las condiciones registradas en Docker local. [Registro de mediciones](Resources/revision-tf1/CALIDAD.md) recoge duración, recursos, latencias, auditoría y esfuerzo de cambio.
 
-El producto opera con ofertas DEMO, pagos sandbox y adaptadores de demostración. La consulta registral simulada no acredita legitimidad real de un inmueble y el indicador de tasas EN VIVO del entorno local no demuestra conexión con una entidad financiera. La plantilla Azure define infraestructura, pero no hay evidencia de operación pública. Las dos entrevistas disponibles orientan el diseño sin validar las hipótesis de adopción o los resultados de negocio.
+El producto opera con ofertas DEMO, pagos sandbox y adaptadores de demostración. La consulta registral simulada no acredita legitimidad real de un inmueble y el indicador de tasas EN VIVO del entorno local no demuestra conexión con una entidad financiera. El despliegue público de demostración en Azure se ejecutó y se verificó por HTTPS. La sección [5.4.2](#542-cloud-architecture-deployment) conserva las URLs, el corte y las capturas. Las dos entrevistas disponibles orientan el diseño sin validar las hipótesis de adopción o los resultados de negocio.
 
 ## Contraste de los resultados con el enfoque Lean UX
 
-El TF1 demuestra que el producto implementa las capacidades que cada enunciado e hipótesis necesitaba. No demuestra todavía el cambio de comportamiento que las hipótesis predicen: para medirlo hace falta el despliegue público y un piloto con usuarios. La tabla separa ambos niveles de evidencia.
+El TF1 demuestra que el producto implementa las capacidades que cada enunciado e hipótesis necesitaba. No demuestra todavía el cambio de comportamiento que las hipótesis predicen: para medirlo hace falta un piloto con usuarios sobre el despliegue público ya acreditado en 5.4.2. La tabla separa ambos niveles de evidencia.
 
 | **Elemento del capítulo I** | **Resultado obtenido en el TF1** | **Estado** |
 | --- | --- | --- |
@@ -4208,13 +4260,13 @@ El cierre de la entrega y la evolución del producto tienen condiciones distinta
 
 | Actividad de cierre | Evidencia o resultado requerido | Seguimiento |
 | --- | --- | --- |
-| Criterio de US20 | Diagnóstico del indicador no calculable y prueba de aceptación específica. | GAP-US20 del Kanban. |
-| Escenarios de calidad | Duración y recursos de QA-01, caída sostenida de QA-02, auditoría por rechazo de QA-03 y medición representativa de QA-04. | GAP-QA01 a GAP-QA04. |
-| Publicación cloud | Despliegue ejecutado, URLs públicas, salud, versión y registros del entorno. | EXT-CLOUD. |
+| Criterio de US20 | Diagnóstico y prueba de aceptación específica acreditados. | [GAP-US20](Resources/revision-tf1/KANBAN.md). |
+| Escenarios de calidad | QA-01 a QA-04 acreditados en las condiciones ensayadas. | [CALIDAD.md](Resources/revision-tf1/CALIDAD.md). |
+| Publicación cloud | Despliegue y verificación HTTPS documentados en 5.4.2. | EXT-CLOUD. |
 | Investigación y artefactos | Cuatro sesiones restantes, fichas completas y evidencia de las herramientas requeridas. | EXT-INT y EXT-UX. |
 | Evidencias audiovisuales | Sprint Reviews y About-the-Team publicados con resumen y tiempos reales. | EXT-VIDEO. |
 | Participación y aceptación | Performance Reports respaldados y decisiones de aceptación por historia. | EXT-PERF y EXT-ACCEPT. |
-| Gestión externa y liberación | Evidencia histórica del tablero por sprint; revisión e integración del código TF1 y release cuando corresponda. | EXT-BOARD y registro SCM. |
+| Gestión externa y liberación | Backend y frontend publicados con `v2.0.0`. La evidencia histórica de Trello sigue pendiente. | EXT-BOARD y [registro SCM](Resources/revision-tf1/SCM.md). |
 
 El [registro de seguimiento documental](Resources/revision-tf1/KANBAN.md) mantiene el estado de esas actividades. Los cambios documentales no ejecutan un despliegue, no sustituyen entrevistas y no crean decisiones humanas de aceptación.
 
@@ -5065,8 +5117,11 @@ La [verificación de enlaces](Resources/revision-tf1/ENLACES.md) registra destin
 | Prototipo móvil (Figma) | [https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1](https://www.figma.com/design/C1HgDiHKhBV1CVAZjd9t46/1?node-id=0-1&t=FQZIyBFrdkra2JBX-1) |
 | Entrevista COM-01 (YouTube) | [https://youtu.be/dxpYHIc\_uVc](https://youtu.be/dxpYHIc_uVc) |
 | Entrevista INM-01 (YouTube) | [https://youtu.be/THMsHq\_-tks](https://youtu.be/THMsHq_-tks) |
-| Código TF1 del Backend | [Revisión 706fbff](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9) |
-| Código TF1 del Frontend | [Revisión e8fbd75](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/e8fbd7566711090ff63168c521125ed6baec68bf) |
+| Código TF1 del Backend | [v2.0.0](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/v2.0.0) |
+| Código TF1 del Frontend | [v2.0.0](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/v2.0.0) |
 | Trello | [Kanban FidiaCorp](https://trello.com/b/fG7FzBvK/kanban-fidiacorp) |
 | Seguimiento documental | [Registro de la revisión TF1](Resources/revision-tf1/KANBAN.md) |
 | Trazabilidad por criterio | [Historias, escenarios y evidencias](Resources/revision-tf1/TRAZABILIDAD.md) |
+| Frontend desplegado en Azure (HTTPS) | [https://credicasaweb7j6h75.z47.web.core.windows.net](https://credicasaweb7j6h75.z47.web.core.windows.net) |
+| API Gateway en Azure (HTTPS) | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/actuator/health](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/actuator/health) |
+| Swagger UI público en Azure | [https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html) |

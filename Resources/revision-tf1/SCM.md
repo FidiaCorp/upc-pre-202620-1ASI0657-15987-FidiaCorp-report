@@ -1,15 +1,15 @@
 # Gestión de configuración y revisiones del TF1
 
-Consulta de referencias remotas realizada el 29 de noviembre de 2026. Los identificadores fijan el corte examinado; las ramas pueden avanzar después de esta revisión.
+Referencias remotas verificadas el 30/11/2026 (America/Lima). Los identificadores fijan el corte de publicación.
 
 ## Estado de los repositorios de implementación
 
-| Repositorio | origin/main | origin/develop | origin/feature/tf1-jgs |
-| --- | --- | --- | --- |
-| Backend | `90e52b6` | `4b76c06` | `706fbff` |
-| Frontend | `81773a4` | `5b93bc9` | `e8fbd75` |
+| Repositorio | origin/main | origin/develop | Etiqueta anotada | Commit etiquetado |
+| --- | --- | --- | --- | --- |
+| Backend | [`da246fbb91752c919b6f727cb489e03adb1768b0`](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/commit/da246fbb91752c919b6f727cb489e03adb1768b0) | [`ddd9f703acd0c658f5c0cf9b5424327fe0f57e53`](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/commit/ddd9f703acd0c658f5c0cf9b5424327fe0f57e53) | [`v2.0.0`](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/v2.0.0) · `cf215c22e3c45c604073359ac213cbc34fca38a2` | `da246fbb91752c919b6f727cb489e03adb1768b0` |
+| Frontend | [`60e5f2ebbf5917379827faa8cf390c0c759e5dc4`](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/commit/60e5f2ebbf5917379827faa8cf390c0c759e5dc4) | [`ae4caa0bf3c58ba9590b133986c43b3360757c44`](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/commit/ae4caa0bf3c58ba9590b133986c43b3360757c44) | [`v2.0.0`](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/v2.0.0) · `3a048587a9e25d478837ac06f0ea5c4519fef047` | `60e5f2ebbf5917379827faa8cf390c0c759e5dc4` |
 
-El contenido TF1 inspeccionado reside en feature/tf1-jgs. No se ha integrado esa rama de backend o frontend mediante la revisión documental. No se encontró una etiqueta v2.0.0 entre las referencias locales sincronizadas. Una versión mencionada en el informe no demuestra una release publicada.
+En ambos repositorios, `feature/tf1-jgs` se integró en `develop` y la rama local `release/2.0.0` se integró en `main`. La etiqueta anotada apunta al commit publicado en `main`. El contenido de la rama de release ya pertenecía a `develop`.
 
 ## Integración del informe
 
@@ -40,4 +40,4 @@ Las tablas del informe usan la fecha de autor de Git convertida a America/Lima (
 - [Backend examinado](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/706fbffcd78e7db5d5e6ea0a7114bb0707223ac9) y [frontend examinado](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/e8fbd7566711090ff63168c521125ed6baec68bf).
 - Referencias consultadas con `git for-each-ref`; fechas obtenidas con `git log --format=%h\|%aI` y convertidas a la zona local.
 
-La publicación final de backend y frontend, sus decisiones de revisión y la eventual release del producto corresponden a actividades independientes de la integración del informe.
+La publicación de código se verificó por ramas y etiquetas remotas. La aceptación del equipo y la integración del informe se registran por separado.
