@@ -1,6 +1,6 @@
 # Registro de seguimiento documental de CrediCasa
 
-Corte de revisión: 29 de noviembre de 2026. Este archivo registra el estado comprobable del producto y de la entrega. Las referencias técnicas corresponden al backend `706fbff` y al frontend `e8fbd75`. Los estados describen esta revisión; no reconstruyen movimientos ni reuniones anteriores.
+Corte de revisión: 30/11/2026. Este archivo registra el estado comprobable del producto y de la entrega. Las referencias de cierre técnico corresponden a backend y frontend `v2.0.0`. Las capturas conservan su corte histórico. Los estados describen esta revisión; no reconstruyen movimientos ni reuniones anteriores.
 
 El tablero de trabajo de los sprints corresponde a Trello. El repositorio conserva este registro como anexo documental de la revisión del TF1.
 
@@ -22,11 +22,11 @@ Una captura histórica con tarjetas en Done no prueba la aceptación de la histo
 | PROD-S2 | US01–US04, US07–US08, US10–US11, US13–US14 | To-Review | Registro de aceptación | [Sprint 2](../../README.md#532-sprint-2), código y escenarios de los microservicios. |
 | PROD-S3 | US05–US06, US09, US12, US15–US18 | To-Review | Registro de aceptación | [Sprint 3](../../README.md#533-sprint-3), pruebas Gherkin y recorridos web. |
 | PROD-S4 | US19, US21 y US22 | To-Review | Registro de aceptación por criterio | [Sprint 4](../../README.md#534-sprint-4). |
-| GAP-US20 | Escenario de indicador no calculable | To-do | Implementación y prueba específicas | El comparador normal está probado; no se identifica prueba del escenario 2 de US20. |
-| GAP-QA01 | Carga sostenida de 15 minutos en entorno de referencia | To-do | Entorno operativo y registro de recursos | El registro existente cubre 60 segundos. |
-| GAP-QA02 | Indisponibilidad sostenida de 10 minutos | To-do | Entorno controlado | El experimento existente cubre apertura, fallback y recuperación. |
-| GAP-QA03 | Auditoría comprobable por rechazo | To-do | Instrumentación y prueba del evento | Los 20 vectores no acreditan un evento de auditoría por cada rechazo. |
-| GAP-QA04 | Medición del cambio regulatorio | To-do | Cambio representativo y registro de esfuerzo | ArchUnit acredita restricciones de dependencias. |
+| GAP-US20 | Escenario de indicador no calculable | Done | Evidencia técnica | [CA-US20-2](TRAZABILIDAD.md) y [escenario @US20](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/823ef5ff9606bad57190c5b07638a5b932115d5b/mortgage-pricing-service/src/test/resources/features/mortgage-pricing.feature). |
+| GAP-QA01 | Carga sostenida de 15 minutos en entorno de referencia | Done | Evidencia técnica | [Resumen de k6](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/5e5521e17dbd7e88520214e2874f25cfae60c840/experiments/qa01-k6/qa01-k6-summary.json) y [medición de recursos](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/5e5521e17dbd7e88520214e2874f25cfae60c840/experiments/qa01-k6/qa01-run.json). |
+| GAP-QA02 | Indisponibilidad sostenida de 10 minutos | Done | Evidencia técnica | [Resultados de resiliencia](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/5e5521e17dbd7e88520214e2874f25cfae60c840/experiments/qa02-resilience/qa02-results.json). |
+| GAP-QA03 | Auditoría comprobable por rechazo | Done | Evidencia técnica | [20/20 correlaciones](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/5e5521e17dbd7e88520214e2874f25cfae60c840/experiments/qa03-security/qa03-audit-correlation-report.json). |
+| GAP-QA04 | Medición del cambio regulatorio | Done | Evidencia técnica | [Registro de modificabilidad](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/blob/5e5521e17dbd7e88520214e2874f25cfae60c840/experiments/qa04-archunit/qa04-mutation-results.txt). |
 | EXT-CLOUD | Operación pública en Azure | Done | Recursos, credenciales y despliegue | Despliegue ejecutado el 30/11/2026 en `rg-credicasa-prod` (`chilecentral`, backend `76652d5`): 7 Container Apps `Running`, PostgreSQL 16 con 5 BDs y SPA pública en [Frontend Azure](https://credicasaweb7j6h75.z47.web.core.windows.net), [API Gateway Health](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/actuator/health) y [Swagger UI](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html). Ver [5.4.2](../../README.md#542-cloud-architecture-deployment). |
 | EXT-INT | COM-02, COM-03, INM-02 e INM-03 | To-do | Participantes y grabaciones reales | [Registro de entrevistas](../../README.md#222-registro-de-entrevistas). |
 | EXT-UX | Artefactos y enlaces de herramientas de investigación | To-do | Acceso a UXPressia y herramientas utilizadas | Se conservan mapas locales; se requiere evidencia de la herramienta exigida. |
@@ -51,7 +51,7 @@ La evidencia cubre pagos sandbox, consulta registral simulada, exportación XLSX
 
 ## Sprint 4
 
-La implementación incorpora cinco microservicios, gateway, outbox/inbox y las capacidades financieras ampliadas. El cierre técnico se evalúa por criterio; US20 conserva la brecha específica identificada. Los experimentos de calidad y la operación cloud mantienen estados propios.
+La implementación incorpora cinco microservicios, gateway, outbox/inbox y las capacidades financieras ampliadas. El cierre técnico se evalúa por criterio. CA-US20-2 y los cuatro experimentos de calidad cuentan con resultados registrados. Los experimentos de calidad y la operación cloud mantienen estados propios.
 
 ## Fuentes
 

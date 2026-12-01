@@ -7,11 +7,21 @@ Para las otras 73 URLs se realizó una solicitud HTTP HEAD: 55 respondieron 200,
 ## Correcciones y límites
 
 - La ruta https://junit.org/junit5 devolvió 404. Se sustituyó por [documentación oficial JUnit 5.10.3](https://docs.junit.org/5.10.3/user-guide/index.html), cuya respuesta fue 200; el portal https://junit.org también respondió 200.
-- Se añadieron enlaces directos a las revisiones TF1 de backend y frontend. La página principal de cada repositorio muestra main y no debe confundirse con la feature que contiene el código contrastado.
+- Se añadieron enlaces directos a las revisiones TF1 de backend y frontend. Para el código liberado del TF1 se fijan los enlaces [Backend v2.0.0](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-backend/tree/v2.0.0) y [Frontend v2.0.0](https://github.com/FidiaCorp/upc-pre-202620-1ASI0657-15987-FidiaCorp-FrontEnd/tree/v2.0.0).
 - Las dos URLs de Figma devolvieron 404 al cliente de comprobación. Se conservan como enlaces consignados por el equipo; no se presentan como archivos recuperados ni se concluye que fueron eliminados. Su acceso requiere verificación desde una cuenta autorizada.
 - Los 403 y los errores de conexión quedan como comprobaciones inconclusas. No se reemplazan citas por páginas distintas sin verificar que sustenten la misma afirmación.
 - Las URLs localhost, host.docker.internal y 127.0.0.1 identifican entornos de ejecución; no son evidencia de publicación pública y no se probaron como sitios externos.
 - No se comprobaron grabaciones viendo su contenido ni se autenticó el acceso a herramientas externas durante esta revisión.
+
+## Despliegue público en Azure
+
+Resultados HTTPS registrados el 30/11/2026 en [5.4.2](../../README.md#542-cloud-architecture-deployment).
+
+| Endpoint | Respuesta registrada |
+| --- | --- |
+| [Frontend SPA](https://credicasaweb7j6h75.z47.web.core.windows.net) | `HTTP 200` |
+| [API Gateway /actuator/health](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/actuator/health) | `HTTP 200` |
+| [Swagger UI](https://api-gateway.nicebeach-6a8bfdb6.chilecentral.azurecontainerapps.io/swagger-ui.html) | `HTTP 200` |
 
 ## Registro de disponibilidad HTTP
 

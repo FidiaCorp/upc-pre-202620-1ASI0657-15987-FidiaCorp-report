@@ -5,7 +5,7 @@ La revisión del 29 de noviembre de 2026 consolida las doce tareas documentales 
 | Registro | Contenido |
 | --- | --- |
 | [registro de seguimiento](KANBAN.md) | Estado actual, dependencias y cierre de las doce tareas documentales. |
-| [Trazabilidad](TRAZABILIDAD.md) | US01–US22, criterios, escenarios, revisiones y brecha específica de US20. |
+| [Trazabilidad](TRAZABILIDAD.md) | US01–US22, criterios, escenarios, revisiones y evidencia del diagnóstico de US20. |
 | [Calidad](CALIDAD.md) | Medidas de QA-01 a QA-04, registros comprobados y límites de cada veredicto. |
 | [SCM](SCM.md) | Referencias Git, proceso de integración y fechas locales. |
 | [Colaboración](COLABORACION.md) | Integraciones comprobables, límites de atribución y aceptación. |
@@ -17,7 +17,7 @@ La revisión del 29 de noviembre de 2026 consolida las doce tareas documentales 
 
 El informe distingue implementación, prueba versionada, ejecución registrada y aceptación del equipo. Los Story Points son estimaciones y no se presentan como velocidad ni puntos aceptados. Los resultados de laboratorio no se extienden a condiciones no medidas.
 
-Las actividades que requieren trabajo adicional permanecen en el registro de seguimiento: diagnóstico de US20, condiciones completas de calidad, operación cloud, entrevistas y artefactos externos, videos, aceptación y Performance Reports. No se completan por retirar un marcador editorial.
+El diagnóstico de US20, las cuatro QA y la liberación técnica de backend y frontend se acreditan en [TRAZABILIDAD.md](TRAZABILIDAD.md), [CALIDAD.md](CALIDAD.md) y [SCM.md](SCM.md). La operación pública en Azure ya está documentada en [5.4.2](../../README.md#542-cloud-architecture-deployment). Siguen pendientes la aceptación del equipo, las entrevistas y artefactos externos, los videos, los Performance Reports y la recuperación de evidencias históricas del tablero.
 
 ## Verificación documental
 
